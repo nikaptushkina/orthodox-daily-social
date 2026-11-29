@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-29",
+  "story": {
+    "date_line": "Sunday · November 29",
+    "title": "26th Sunday after Pentecost",
+    "subtitle": "The Lord's Day · Tone 1",
+    "commemorating": "Martyr Paramon and Companions",
+    "fasting": "Fish allowed",
+    "readings": [
+      {"label": "Readings of the day", "refs": ["Ephesians 5:8–19", "Luke 13:10–17"]}
+    ],
+    "accent": "ordinary"
+  },
+  "feed": {
+    "kind": "week_ahead",
+    "accent": "ordinary",
+    "range_line": "November 29 – December 5",
+    "rows": [
+      {"day": "Sun 29", "title": "26th Sunday after Pentecost", "fast": "Fish allowed", "fast_kind": "fish"},
+      {"day": "Mon 30", "title": "Holy Apostle Andrew the First Called", "fast": "Fish allowed", "fast_kind": "fish"},
+      {"day": "Tue 1", "title": "Prophet Nahum", "fast": "Wine and oil allowed", "fast_kind": "fast"},
+      {"day": "Wed 2", "title": "Prophet Habakkuk", "fast": "Strict fast", "fast_kind": "fast"},
+      {"day": "Thu 3", "title": "Prophet Zephaniah", "fast": "Wine and oil allowed", "fast_kind": "fast"},
+      {"day": "Fri 4", "title": "Greatmartyr Barbara", "fast": "Strict fast", "fast_kind": "fast"},
+      {"day": "Sat 5", "title": "Ven. Sabbas the Sanctified", "fast": "Fish allowed", "fast_kind": "fish"}
+    ],
+    "banner": "Monday: Holy Apostle Andrew the First Called",
+    "end": {
+      "kicker": "Coming next",
+      "title": "St Nicholas the Wonderworker, Abp. of Myra in Lycia",
+      "date": "Sunday, December 6",
+      "line": "The beloved bishop of Myra, who gave his inheritance to the needy in secret.",
+      "accent": "feast"
+    },
+    "caption": "The week ahead, November 29 – December 5 (New Calendar): feasts, saints and fasting at a glance.\n\nWe begin with the 26th Sunday after Pentecost, when we also remember the Martyr Paramon and his companions and our Holy Father Pitirim of Egypt.\n\nOn Monday the Church keeps the feast of the Holy Apostle Andrew the First Called, and on Saturday the feast of the Venerable Sabbas the Sanctified. Through the week we remember the Prophets Nahum, Habakkuk and Zephaniah, and on Friday the Greatmartyr Barbara and St John of Damascus. The Nativity Fast continues: fish is allowed on Sunday, Monday and Saturday, wine and oil on Tuesday and Thursday, and Wednesday and Friday are strict fast days.\n\nComing next: St Nicholas the Wonderworker on Sunday, December 6.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #SaintOfTheDay #OrthodoxFeasts"
+  }
+}

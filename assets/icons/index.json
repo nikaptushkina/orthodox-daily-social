@@ -25,6 +25,11 @@
   "file": null,
   "page": null
  },
+ "Hieromartyr Eleutherius of Illyria and his mother, Martyr Evanthia": {
+  "checked": "2026-11-30",
+  "file": null,
+  "page": null
+ },
  "Hieromartyr Juvenaly, Protomartyr of America": {
   "checked": "2026-11-28",
   "file": null,
@@ -56,7 +61,7 @@
   "page": null
  },
  "Holy Apostles Sosthenes, Apollos, Tychicus and Epaphroditus, Cephas and Caesar": {
-  "checked": "2026-11-26",
+  "checked": "2026-11-30",
   "file": null,
   "page": null
  },
@@ -92,10 +97,23 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%BE%D0%B0%D0%BD%D0%BD_%D0%9A%D0%BE%D1%87%D1%83%D1%80%D0%BE%D0%B2.jpg",
   "is_icon": false
  },
+ "Holy Martyr Bacchus the New (787)": {
+  "checked": "2026-11-30",
+  "file": "assets/icons/holy-martyr-bacchus-the-new-787.jpg",
+  "page": "https://en.wikipedia.org/wiki/Sergius_and_Bacchus",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Sergebac7thcentury.jpg",
+  "is_icon": true
+ },
  "Holy Martyr Barlaam of Antioch (304)": {
   "checked": "2026-11-17",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Barlaam"
+ },
+ "Holy Martyr Eleutherius the Cubicularius (4th c.)": {
+  "checked": "2026-11-30",
+  "file": null,
+  "page": null
  },
  "Holy Martyr Hermengild, Prince of the Visigoths (486)": {
   "checked": "2026-10-28",
@@ -108,7 +126,7 @@
   "page": null
  },
  "Holy Martyr Myrope (Myropea) of Chios (251)": {
-  "checked": "2026-11-26",
+  "checked": "2026-11-30",
   "file": null,
   "page": null
  },
@@ -124,6 +142,11 @@
   "credit": "Icon: Wikimedia Commons · Public domain",
   "file_page": "https://commons.wikimedia.org/wiki/File:Vouet,_Simon_-_Saint_Cecilia_-_c._1626.jpg",
   "is_icon": true
+ },
+ "Holy Martyrs Philemon, Apollonius, Arian and those with them (3rd c.)": {
+  "checked": "2026-11-30",
+  "file": null,
+  "page": null
  },
  "Holy New Martyr Anastasius of Epirus (1750), and Daniel, whom he converted": {
   "checked": "2026-11-18",
@@ -146,7 +169,7 @@
   "page": null
  },
  "Holy Prophet Habbakuk (Abbacum) (7th c. BC).": {
-  "checked": "2026-11-26",
+  "checked": "2026-11-30",
   "file": null,
   "page": null
  },
@@ -169,7 +192,7 @@
   "page": null
  },
  "Holy, Glorious and Illustrious Apostle Andrew the First-Called": {
-  "checked": "2026-11-27",
+  "checked": "2026-11-30",
   "file": null,
   "page": null
  },
@@ -245,6 +268,11 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Bishop_Platon_(Rozhdestvensky).jpg",
   "is_icon": false
  },
+ "Martyrs Thyrsus, Leucis, Callinicus": {
+  "checked": "2026-11-30",
+  "file": null,
+  "page": null
+ },
  "Monk Martyr and Confessor Stephen the New": {
   "checked": "2026-11-14",
   "file": "assets/icons/monk-martyr-and-confessor-stephen-the-new.jpg",
@@ -259,7 +287,7 @@
   "page": null
  },
  "New Martyr Nicolas Karamos of Smyrna (1657)": {
-  "checked": "2026-11-27",
+  "checked": "2026-11-30",
   "file": null,
   "page": null
  },
@@ -279,7 +307,7 @@
   "page": null
  },
  "Our Father among the Saints Nicholas the Wonderworker, Archbishop of Myra (345)": {
-  "checked": "2026-11-27",
+  "checked": "2026-11-30",
   "file": null,
   "page": null
  },
@@ -294,7 +322,7 @@
   "page": null
  },
  "Our Holy Father Athanasius \"the Resurrected,\" Recluse of the Kiev Caves (1176)": {
-  "checked": "2026-11-26",
+  "checked": "2026-11-30",
   "file": null,
   "page": null
  },
@@ -433,7 +461,7 @@
   "is_icon": true
  },
  "Our Venerable Father Luke the New Stylite (979)": {
-  "checked": "2026-11-26",
+  "checked": "2026-11-30",
   "file": null,
   "page": null
  },
@@ -445,8 +473,13 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Paisius.jpg",
   "is_icon": false
  },
+ "Our Venerable Father Tryphon of Kola, apostle of Laponia (1583), and his disciple the Holy Martyr Jonah (1590)": {
+  "checked": "2026-11-30",
+  "file": null,
+  "page": null
+ },
  "Our Venerable, Godbearing Father Sabbas the Sanctified (533)": {
-  "checked": "2026-11-26",
+  "checked": "2026-11-30",
   "file": null,
   "page": null
  },
@@ -501,7 +534,7 @@
   "page": null
  },
  "Saint (Stephen) Uroš, King of Serbia (1367)": {
-  "checked": "2026-11-26",
+  "checked": "2026-11-30",
   "file": null,
   "page": null
  },
@@ -511,7 +544,7 @@
   "page": null
  },
  "Saint Nikon the Dry of the Kiev Caves (1101)": {
-  "checked": "2026-11-26",
+  "checked": "2026-11-30",
   "file": null,
   "page": null
  },
@@ -521,7 +554,7 @@
   "page": null
  },
  "Saint Porphyrios of Kavsokalyvia (1991) (Nov. 19 OC)": {
-  "checked": "2026-11-26",
+  "checked": "2026-11-30",
   "file": null,
   "page": null
  },
@@ -557,7 +590,7 @@
   "page": null
  },
  "St Cosmas the Protos of Mount Athos and his companions (ca. 1274)": {
-  "checked": "2026-11-26",
+  "checked": "2026-11-30",
   "file": null,
   "page": null
  },
@@ -567,7 +600,7 @@
   "page": null
  },
  "St Finian of Clonard (549)": {
-  "checked": "2026-11-27",
+  "checked": "2026-11-30",
   "file": null,
   "page": null
  },
@@ -611,7 +644,7 @@
   "page": "https://en.wikipedia.org/wiki/Joseph_I_of_Constantinople"
  },
  "St Maximus, Metropolitan of Kiev & Vladimir (1305)": {
-  "checked": "2026-11-27",
+  "checked": "2026-11-30",
   "file": null,
   "page": null
  },
@@ -652,7 +685,7 @@
   "is_icon": true
  },
  "St Stephen the New Light (Neolampes) of Constantinople (912)": {
-  "checked": "2026-11-27",
+  "checked": "2026-11-30",
   "file": null,
   "page": null
  },
@@ -667,7 +700,7 @@
   "page": null
  },
  "The Conception of the Most Holy Mother of God": {
-  "checked": "2026-11-27",
+  "checked": "2026-11-30",
   "file": null,
   "page": null
  },
@@ -726,7 +759,7 @@
   "is_icon": true
  },
  "Ven. Patapius of Thebes": {
-  "checked": "2026-11-26",
+  "checked": "2026-11-30",
   "file": null,
   "page": null
  }

@@ -1,0 +1,203 @@
+{
+ "pascha_distance": 247,
+ "julian_day_number": 2461390,
+ "year": 2026,
+ "month": 12,
+ "day": 15,
+ "weekday": 2,
+ "tone": 3,
+ "titles": [
+  "Tuesday of the 29th week after Pentecost"
+ ],
+ "summary_title": "Hieromartyr Eleutherius of Illyria and his mother, Martyr Evanthia; St Stephen of Surozh; Holy Martyr Eleutherius the Cubicularius (4th c.)",
+ "feast_level": 2,
+ "feast_level_description": "Black squigg (6-stich typikon symbol)",
+ "feasts": null,
+ "fast_level": 5,
+ "fast_level_desc": "Nativity Fast",
+ "fast_exception": 1,
+ "fast_exception_desc": "Wine and Oil are Allowed",
+ "fast_abstentions": [
+  "meat",
+  "fish",
+  "dairy",
+  "eggs"
+ ],
+ "saints": [
+  "Hieromartyr Eleutherius of Illyria and his mother, Martyr Evanthia",
+  "St Stephen of Surozh",
+  "Holy Martyr Eleutherius the Cubicularius (4th c.)",
+  "Holy Martyr Bacchus the New (787)",
+  "Our Venerable Father Tryphon of Kola, apostle of Laponia (1583), and his disciple the Holy Martyr Jonah (1590)"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  0,
+  1
+ ],
+ "readings": [
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "Hebrews 4.1-13",
+   "short_display": "Heb 4.1-13",
+   "passage": [
+    {
+     "book": "HEB",
+     "chapter": 4,
+     "verse": 1,
+     "content": "Let’s fear therefore, lest perhaps anyone of you should seem to have come short of a promise of entering into his rest.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 4,
+     "verse": 2,
+     "content": "For indeed we have had good news preached to us, even as they also did, but the word they heard didn’t profit them, because it wasn’t mixed with faith by those who heard.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 4,
+     "verse": 3,
+     "content": "For we who have believed do enter into that rest, even as he has said, “As I swore in my wrath, they will not enter into my rest;” although the works were finished from the foundation of the world.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 4,
+     "verse": 4,
+     "content": "For he has said this somewhere about the seventh day, “God rested on the seventh day from all his works;”",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 4,
+     "verse": 5,
+     "content": "and in this place again, “They will not enter into my rest.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 4,
+     "verse": 6,
+     "content": "Seeing therefore it remains that some should enter into it, and they to whom the good news was preached before failed to enter in because of disobedience,",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 4,
+     "verse": 7,
+     "content": "he again defines a certain day, “today”, saying through David so long a time afterward (just as has been said), “Today if you will hear his voice, don’t harden your hearts.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 4,
+     "verse": 8,
+     "content": "For if Joshua had given them rest, he would not have spoken afterward of another day.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 4,
+     "verse": 9,
+     "content": "There remains therefore a Sabbath rest for the people of God.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 4,
+     "verse": 10,
+     "content": "For he who has entered into his rest has himself also rested from his works, as God did from his.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 4,
+     "verse": 11,
+     "content": "Let’s therefore give diligence to enter into that rest, lest anyone fall after the same example of disobedience.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 4,
+     "verse": 12,
+     "content": "For the word of God is living and active, and sharper than any two-edged sword, piercing even to the dividing of soul and spirit, of both joints and marrow, and is able to discern the thoughts and intentions of the heart.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 4,
+     "verse": 13,
+     "content": "There is no creature that is hidden from his sight, but all things are naked and laid open before the eyes of him to whom we must give an account.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Mark",
+   "description": "",
+   "display": "Mark 8.22-26",
+   "short_display": "Mark 8.22-26",
+   "passage": [
+    {
+     "book": "MRK",
+     "chapter": 8,
+     "verse": 22,
+     "content": "He came to Bethsaida. They brought a blind man to him and begged him to touch him.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 8,
+     "verse": 23,
+     "content": "He took hold of the blind man by the hand, and brought him out of the village. When he had spat on his eyes, and laid his hands on him, he asked him if he saw anything.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 8,
+     "verse": 24,
+     "content": "He looked up, and said, “I see men, but I see them like walking trees.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 8,
+     "verse": 25,
+     "content": "Then again he laid his hands on his eyes. He looked intently, and was restored, and saw everyone clearly.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 8,
+     "verse": 26,
+     "content": "He sent him away to his house, saying, “Don’t enter into the village, nor tell anyone in the village.”",
+     "paragraph_start": false
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Hieromartyr Eleutherius of Illyria and his mother, Martyr Evanthia",
+   "story": "<p>His name is a form of the Greek word for “freedom.” He was a native of Rome whose father died at a young age, leaving him to be brought up by his mother Anthia, a Christian who reared him in the fear of God and the love of holiness. His virtue and ability were so evident that he was ordained a priest at the age of seventeen and at twenty was made Bishop of Illyria, a large see roughly comprising modern-day Serbia.</p>\n<p>The young bishop’s pastoral and evangelistic work was so successful that many pagans were converted to the Faith through him. His growing reputation drew the attention of the Emperor Hadrian, who sent one of his senior officers named Felix to arrest the holy bishop. But when Felix saw and heard Eleutherius, he was captivated by his teaching, believed in Christ, and was baptized. He and the St Eleutherius returned and presented themselves together before the Emperor, fearlessly confessing their faith.</p>\n<p>Eleutherius was subjected to brutal torture, during which the city prefect Coremonus, who had suggested some of the tortures, was enlightened through the Saint’s prayers for his enemies, and proclaimed Christ. He was baptized by Eleutherius and later beheaded. After a time, when it became clear that fire and torture would not move the holy bishop, he was taken to the amphitheater and beheaded. At the moment of his death, his mother Anthia rushed forward and took his body in her arms. There she also was beheaded by the executioners.</p>\n<p>Pregnant women call on St Eleutherius that they may have a safe delivery.</p>"
+  },
+  {
+   "title": "Holy Martyr Eleutherius the Cubicularius (4th c.)",
+   "story": "<p>He was from a noble family in Constantinople, and rose to the rank of <i>Cubicularius</i> (Chamberlain). He was not only a counselor to, but a close friend of, the Emperor (probably Julian the Apostate). But Eleutherius was increasingly moved by a desire to become a Christian; so, obtaining a leave from the Imperial court, he moved to the countryside in Bithynia, where he was baptized. There he built a house that concealed an underground chapel.</p>\n<p>When Eleutherius returned to court, some jealous courtiers denounced him to the Emperor, who visited Eleutherius’ country house and was furious to discover the underground church. When the Saint would not renounce his faith in Christ, the Emperor, ignoring all previous bonds of friendship, had him beheaded.</p>"
+  },
+  {
+   "title": "Holy Martyr Bacchus the New (787)",
+   "story": "<p>During the reign of Constantine VI and Irene, restorers of the holy icons, the Holy Land was under the control of the Muslim Arabs. Many Christians there apostatized, putting honors and security in this world above their eternal joy. One of these was the father of this Saint, who brought up seven children as Muslims. His wife however, never renounced her Faith and prayed constantly for the conversion of her husband and children. Upon the death of the father, her third son Dachak declared that he wished to become a Christian. He was baptized in the Monastery of St Sabas near Jerusalem, receiving the name Bacchus, and determined to be a monk. But the abbot, fearing reprisals against the Monastery, sent him back to his home in Jerusalem. His brothers, seeing his joy and boldness in confessing the Faith, decided to receive holy Baptism, except for one, who denounced Bacchus to the authorities. He was arrested and brought before the judge and, when he proved steadfast in his confession of Christ, was beheaded.</p>"
+  },
+  {
+   "title": "Our Venerable Father Tryphon of Kola, apostle of Laponia (1583), and his disciple the Holy Martyr Jonah (1590)",
+   "story": "<p>Saint Tryphon was the son of a priest from Novgorod. The <i>Synaxarion</i> records that, at the moment of his birth, the verse <i>Blessed is the life of those who dwell in the desert</i> was being sung in the Matins service. In 1525 he was moved by a divine revelation to flee to the far north of Russia and live as a hermit. He settled near the River Kola, where he devoted his nights to prayer, his days to proclaiming the Gospel of Christ to the native peoples there. The pagans were hostile at first, but his patience and humility won them over, and he baptized many. He built them a church with his own hands on the shores of Lake Ladoga, and later founded a monastery there. Saint Tryphon reposed in 1583. He predicted his own death and the coming destruction of the Monastery by the Swedes, which came to pass in 1590. All the monks were massacred. The first victim, Starets Jonah, worked many miracles at the Monastery after its restoration.</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2026/12/15/?translation=lxx2012-web"
+}

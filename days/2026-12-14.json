@@ -1,0 +1,215 @@
+{
+ "pascha_distance": 246,
+ "julian_day_number": 2461389,
+ "year": 2026,
+ "month": 12,
+ "day": 14,
+ "weekday": 1,
+ "tone": 3,
+ "titles": [
+  "Monday of the 29th week after Pentecost"
+ ],
+ "summary_title": "Martyrs Thyrsus, Leucis, Callinicus; Holy Martyrs Philemon, Apollonius, Arian and those with them (3rd c.)",
+ "feast_level": 0,
+ "feast_level_description": "Liturgy",
+ "feasts": null,
+ "fast_level": 5,
+ "fast_level_desc": "Nativity Fast",
+ "fast_exception": 0,
+ "fast_exception_desc": "",
+ "fast_abstentions": [
+  "meat",
+  "fish",
+  "dairy",
+  "eggs",
+  "wine",
+  "oil"
+ ],
+ "saints": [
+  "Martyrs Thyrsus, Leucis, Callinicus",
+  "Holy Martyrs Philemon, Apollonius, Arian and those with them (3rd c.)"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  0,
+  1
+ ],
+ "readings": [
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "Hebrews 3.5-11, 17-19",
+   "short_display": "Heb 3.5-11, 17-19",
+   "passage": [
+    {
+     "book": "HEB",
+     "chapter": 3,
+     "verse": 5,
+     "content": "Moses indeed was faithful in all his house as a servant, for a testimony of those things which were afterward to be spoken,",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 3,
+     "verse": 6,
+     "content": "but Christ is faithful as a Son over his house. We are his house, if we hold fast our confidence and the glorying of our hope firm to the end.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 3,
+     "verse": 7,
+     "content": "Therefore, even as the Holy Spirit says, “Today if you will hear his voice,",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 3,
+     "verse": 8,
+     "content": "don’t harden your hearts as in the rebellion, in the day of the trial in the wilderness,",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 3,
+     "verse": 9,
+     "content": "where your fathers tested me and tried me, and saw my deeds for forty years.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 3,
+     "verse": 10,
+     "content": "Therefore I was displeased with that generation, and said, ‘They always err in their heart, but they didn’t know my ways.’",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 3,
+     "verse": 11,
+     "content": "As I swore in my wrath, ‘They will not enter into my rest.’”",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 3,
+     "verse": 17,
+     "content": "With whom was he displeased forty years? Wasn’t it with those who sinned, whose bodies fell in the wilderness?",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 3,
+     "verse": 18,
+     "content": "To whom did he swear that they wouldn’t enter into his rest, but to those who were disobedient?",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 3,
+     "verse": 19,
+     "content": "We see that they weren’t able to enter in because of unbelief.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Mark",
+   "description": "",
+   "display": "Mark 8.11-21",
+   "short_display": "Mark 8.11-21",
+   "passage": [
+    {
+     "book": "MRK",
+     "chapter": 8,
+     "verse": 11,
+     "content": "The Pharisees came out and began to question him, seeking from him a sign from heaven and testing him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 8,
+     "verse": 12,
+     "content": "He sighed deeply in his spirit and said, “Why does this generation seek a sign? Most certainly I tell you, no sign will be given to this generation.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 8,
+     "verse": 13,
+     "content": "He left them, and again entering into the boat, departed to the other side.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 8,
+     "verse": 14,
+     "content": "They forgot to take bread; and they didn’t have more than one loaf in the boat with them.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 8,
+     "verse": 15,
+     "content": "He warned them, saying, “Take heed: beware of the yeast of the Pharisees and the yeast of Herod.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 8,
+     "verse": 16,
+     "content": "They reasoned with one another, saying, “It’s because we have no bread.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 8,
+     "verse": 17,
+     "content": "Jesus, perceiving it, said to them, “Why do you reason that it’s because you have no bread? Don’t you perceive yet or understand? Is your heart still hardened?",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 8,
+     "verse": 18,
+     "content": "Having eyes, don’t you see? Having ears, don’t you hear? Don’t you remember?",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 8,
+     "verse": 19,
+     "content": "When I broke the five loaves among the five thousand, how many baskets full of broken pieces did you take up?” They told him, “Twelve.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 8,
+     "verse": 20,
+     "content": "“When the seven loaves fed the four thousand, how many baskets full of broken pieces did you take up?” They told him, “Seven.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 8,
+     "verse": 21,
+     "content": "He asked them, “Don’t you understand yet?”",
+     "paragraph_start": true
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Martyrs Thyrsus, Leucis, Callinicus",
+   "story": "<p>These martyrs contested in Asia Minor during the reign of Decius. Thyrsus and Leucis were executed after horrible torture for confessing themselves as Christians and rebuking the Governor for his slaughter of their brethren. Callinicus was a pagan priest, converted by witnessing the martyrdom and miracles of St Thyrsus; he was beheaded.</p>"
+  },
+  {
+   "title": "Holy Martyrs Philemon, Apollonius, Arian and those with them (3rd c.)",
+   "story": "<p>“During the reign of Diocletian (284-305), the Governor of Antinoe in the Thebaid of Upper Egypt was Arian, a fierce persecutor who had sent many Christians to a violent death, among them Saints Timothy and Maura (see May 3) and Saint Sabine (Mar. 16). When he had imprisoned thirty-seven Christians for their confession of faith, one of them, named Apollonius, a reader of the Church, lost his courage at the sight of the instruments of torture, and thought how he might escape torments without denying Christ. He gave money to Philemon, a flute-player and a pagan, that he might put on Apollonius’ clothes and offer sacrifices before Arian, so that all would think Apollonius to have done the Governor’s will, and he might be released. Philemon agreed to this, but when the time came to offer sacrifice, enlightened by divine grace, he declared himself a Christian instead. He and Apollonius, who also confessed Christ when the fraud was exposed, were both beheaded. Before beheading them, Arian had commanded that they be shot with arrows, but while they remained unharmed, Arian himself was wounded by one of the arrows; Saint Philemon foretold that after his martyrdom, Arian would be healed at his tomb. When this came to pass, Arian, the persecutor who had slain so many servants of Christ, himself believed in Christ and was baptized with four of his body-guards. Diocletian heard of this and had Arian and his body-guards brought to him. For their confession of Christ, they were cast into the sea, and received the crown of life everlasting.” <i>(Great Horologion)</i></p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2026/12/14/?translation=lxx2012-web"
+}

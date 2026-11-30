@@ -5,11 +5,23 @@
   "title": "Holy Apostle Andrew the First Called",
   "subtitle": "Nativity Fast · the first to recognize Jesus as the Christ",
   "week_line": "Monday of the 27th week after Pentecost",
-  "commemorating": "St\u00a0Andrew · St\u00a0Frumentius of\u00a0Ethiopia",
+  "commemorating": "St Andrew · St Frumentius of Ethiopia",
   "fasting": "Fish allowed",
   "readings": [
-   {"label": "Readings of the day", "refs": ["1 Timothy 5:1–10", "Luke 19:37–44"]},
-   {"label": "For the saint", "refs": ["1 Corinthians 4:9–16", "John 1:35–51"]}
+   {
+    "label": "Readings of the day",
+    "refs": [
+     "1 Timothy 5:1–10",
+     "Luke 19:37–44"
+    ]
+   },
+   {
+    "label": "For the saint",
+    "refs": [
+     "1 Corinthians 4:9–16",
+     "John 1:35–51"
+    ]
+   }
   ],
   "accent": "ordinary"
  },
@@ -25,7 +37,8 @@
    "After Pentecost he preached around the Black Sea and in Thrace and Macedonia, and later founded a large Christian community at Patras. There the Proconsul Aegeates had him crucified head downwards on an X-shaped cross, and he rejoiced to suffer the same death as his Master."
   ],
   "intercession": "Holy Apostle Andrew, pray to God for us.",
-  "needs": ["icon"],
-  "caption": "Today (November 30, New Calendar) the Church keeps the feast of the Holy Apostle Andrew the First-Called.\n\nThe brother of the Apostle Peter, from Bethsaida on the shore of Lake Gennesaret, Andrew left his fisherman’s trade to become a disciple of St John the Baptist. When the Forerunner said, “Behold, the Lamb of God!”, Andrew followed Jesus, then hurried home to tell his brother Simon Peter, “We have found the Messiah!” For being the first to recognize Jesus as the Christ, he is called the First-Called.\n\nAfter Pentecost he preached around the Black Sea, in Thrace and Macedonia, and throughout Asia Minor, and established a large community of Christians at Patras in the Peloponnese. There the Proconsul Aegeates had him crucified head downwards on a cross in the shape of an “X.” The holy Apostle rejoiced to suffer the same death as his Master. His relics were returned to Patras in 1964, where they are venerated today.\n\nHoly Apostle Andrew, pray to God for us.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #SaintOfTheDay #DailyPrayer"
+  "needs": [],
+  "caption": "Today (November 30, New Calendar) the Church keeps the feast of the Holy Apostle Andrew the First-Called.\n\nThe brother of the Apostle Peter, from Bethsaida on the shore of Lake Gennesaret, Andrew left his fisherman’s trade to become a disciple of St John the Baptist. When the Forerunner said, “Behold, the Lamb of God!”, Andrew followed Jesus, then hurried home to tell his brother Simon Peter, “We have found the Messiah!” For being the first to recognize Jesus as the Christ, he is called the First-Called.\n\nAfter Pentecost he preached around the Black Sea, in Thrace and Macedonia, and throughout Asia Minor, and established a large community of Christians at Patras in the Peloponnese. There the Proconsul Aegeates had him crucified head downwards on a cross in the shape of an “X.” The holy Apostle rejoiced to suffer the same death as his Master. His relics were returned to Patras in 1964, where they are venerated today.\n\nHoly Apostle Andrew, pray to God for us.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #SaintOfTheDay #DailyPrayer",
+  "icon": "icon.jpg"
  }
 }

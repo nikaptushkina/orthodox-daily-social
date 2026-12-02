@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-02",
+ "calendar": "New Calendar",
+ "tradition": "slavic",
+ "items": [
+  {
+   "id": "story",
+   "type": "STORY",
+   "media": [
+    "story.jpg"
+   ]
+  },
+  {
+   "id": "reel",
+   "type": "REEL",
+   "media": [
+    "reel.mp4"
+   ],
+   "cover": "reel-cover.jpg",
+   "caption": "A psalm to pray this Wednesday (December 2, New Calendar): Psalm 5, verses 9–12, the second and final part.\n\n“But let all that trust on you be glad in you: they shall exult for ever, and you shall dwell among them; and all that love your name shall rejoice in you.”\n\n“For you, Lord, shall bless the righteous: you have compassed us as with a shield of favor.” Today we also remember the Holy Prophet Habbakuk.\n\nThis concludes Psalm 5, begun last Wednesday.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #Psalms #DailyPrayer #Scripture",
+   "duration": 54.11,
+   "audio": "pending"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "voice": "am_michael",
+ "speed": 0.9,
+ "music": "the-mountain-quiet-documentary.mp3",
+ "total": 59.163,
+ "screens": [
+  {
+   "text": "Psalm 5, continued.",
+   "starts": 1.0,
+   "length": 4.0
+  },
+  {
+   "text": "For there is no truth in their mouth; their heart is vain; their throat is an open sepulchre; with their tongues they have used deceit.",
+   "starts": 4.8,
+   "length": 10.754
+  },
+  {
+   "text": "Judge them, O God; let them fail of their counsels: cast them out according to the abundance of their ungodliness; for they have provoked you, O Lord.",
+   "starts": 15.554,
+   "length": 12.9
+  },
+  {
+   "text": "But let all that trust on you be glad in you: they shall exult for ever, and you shall dwell among them; and all that love your name shall rejoice in you.",
+   "starts": 28.454,
+   "length": 11.877
+  },
+  {
+   "text": "For you, Lord, shall bless the righteous: you have compassed us as with a shield of favor.",
+   "starts": 40.331,
+   "length": 7.695
+  },
+  {
+   "text": "Glory to the Father, and to the Son, and to the Holy Spirit, now and ever, and unto ages of ages. Amen.",
+   "starts": 48.026,
+   "length": 11.937
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "pascha_distance": 248,
+ "julian_day_number": 2461391,
+ "year": 2026,
+ "month": 12,
+ "day": 16,
+ "weekday": 3,
+ "tone": 3,
+ "titles": [
+  "Wednesday of the 29th week after Pentecost"
+ ],
+ "summary_title": "Prophet Haggai; Holy Empress and Wonderworker Theophano (893)",
+ "feast_level": 0,
+ "feast_level_description": "Liturgy",
+ "feasts": null,
+ "fast_level": 5,
+ "fast_level_desc": "Nativity Fast",
+ "fast_exception": 0,
+ "fast_exception_desc": "",
+ "fast_abstentions": [
+  "meat",
+  "fish",
+  "dairy",
+  "eggs",
+  "wine",
+  "oil"
+ ],
+ "saints": [
+  "Prophet Haggai",
+  "Holy Empress and Wonderworker Theophano (893)"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  0,
+  1
+ ],
+ "readings": [
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "Hebrews 5.11-6.8",
+   "short_display": "Heb 5.11-6.8",
+   "passage": [
+    {
+     "book": "HEB",
+     "chapter": 5,
+     "verse": 11,
+     "content": "About him we have many words to say, and hard to interpret, seeing you have become dull of hearing.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 5,
+     "verse": 12,
+     "content": "For although by this time you should be teachers, you again need to have someone teach you the rudiments of the first principles of the revelations of God. You have come to need milk, and not solid food.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 5,
+     "verse": 13,
+     "content": "For everyone who lives on milk is not experienced in the word of righteousness, for he is a baby.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 5,
+     "verse": 14,
+     "content": "But solid food is for those who are full grown, who by reason of use have their senses exercised to discern good and evil.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 6,
+     "verse": 1,
+     "content": "Therefore leaving the teaching of the first principles of Christ, let’s press on to perfection—not laying again a foundation of repentance from dead works, of faith toward God,",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 6,
+     "verse": 2,
+     "content": "of the teaching of baptisms, of laying on of hands, of resurrection of the dead, and of eternal judgment.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 6,
+     "verse": 3,
+     "content": "This will we do, if God permits.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 6,
+     "verse": 4,
+     "content": "For concerning those who were once enlightened and tasted of the heavenly gift, and were made partakers of the Holy Spirit,",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 6,
+     "verse": 5,
+     "content": "and tasted the good word of God and the powers of the age to come,",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 6,
+     "verse": 6,
+     "content": "and then fell away, it is impossible to renew them again to repentance; seeing they crucify the Son of God for themselves again, and put him to open shame.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 6,
+     "verse": 7,
+     "content": "For the land which has drunk the rain that comes often on it and produces a crop suitable for them for whose sake it is also tilled, receives blessing from God;",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 6,
+     "verse": 8,
+     "content": "but if it bears thorns and thistles, it is rejected and near being cursed, whose end is to be burned.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Mark",
+   "description": "",
+   "display": "Mark 8.30-34",
+   "short_display": "Mark 8.30-34",
+   "passage": [
+    {
+     "book": "MRK",
+     "chapter": 8,
+     "verse": 30,
+     "content": "He commanded them that they should tell no one about him.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 8,
+     "verse": 31,
+     "content": "He began to teach them that the Son of Man must suffer many things, and be rejected by the elders, the chief priests, and the scribes, and be killed, and after three days rise again.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 8,
+     "verse": 32,
+     "content": "He spoke to them openly. Peter took him and began to rebuke him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 8,
+     "verse": 33,
+     "content": "But he, turning around and seeing his disciples, rebuked Peter, and said, “Get behind me, Satan! For you have in mind not the things of God, but the things of men.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 8,
+     "verse": 34,
+     "content": "He called the multitude to himself with his disciples and said to them, “Whoever wants to come after me, let him deny himself, and take up his cross, and follow me.",
+     "paragraph_start": true
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Prophet Haggai",
+   "story": "<p>He was born in Babylon, of the priestly tribe of Levi, during the captivity of the Jews. After their return to Jerusalem, the Jews began to rebuild the Temple and to worship there according to the Law, but were discouraged by opposition from the local population (many of them Jews who had not gone into captivity). So God raised up the holy Prophets Haggai and Zechariah (February 8) to stir the people to complete their sacred work. Haggai’s prophecies reveal that the drought that the Hebrews were suffering was brought about by their failure to complete the rebuilding of Jerusalem, and would only end when they rededicated themselves to their work. He is ranked tenth among the minor Prophets.</p>"
+  },
+  {
+   "title": "Holy Empress and Wonderworker Theophano (893)",
+   "story": "<p>She was born to noble parents in Constantinople. Beautiful and pious, she was chosen by the Emperor Basil (867-886) to be the bride of his son Leo VI the Wise. When Leo ascended the throne, the Empress showed no attraction to the honors and pleasures of the royal life, but devoted her days to prayer and almsgiving. She fulfilled all the duties of her Imperial station while living a life of austerity whenever out of the world’s sight. Beneath her rich garments she wore coarse haircloth, and kept fasts and vigils as if she were living the monastic life. She was humble and respectful to all, and would address even her servants as ‘Master’ or ‘Mistress.’ At night, after her servants had left her alone, she would leave her fine bed and sleep on a mat on the floor, rising often during the night to pray.</p>\n<p>After her daughter Eudocia died in 892, she wished to leave the world and enter a monastery, but her spiritual father St Euthymius (August 5) would not give his blessing. Nonetheless, her time in the world was not long: only three years later she died, before she had reached the age of thirty. Immediately after her funeral in the Church of the Holy Apostles, her holy relics became the source of many miracles and healings, and are venerated to this day in the Ecumenical Patriarchate in Constantinople.</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2026/12/16/?translation=lxx2012-web"
+}

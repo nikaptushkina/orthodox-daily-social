@@ -31,7 +31,7 @@
   "page": null
  },
  "Hieromartyr Juvenaly, Protomartyr of America": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-01",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Juvenaly_of_Alaska"
  },
@@ -72,6 +72,11 @@
   "credit": "Icon: Wikimedia Commons · Public domain",
   "file_page": "https://commons.wikimedia.org/wiki/File:Stachys,_Amplias,_Urban_(Menologion_of_Basil_II).jpg",
   "is_icon": true
+ },
+ "Holy Empress and Wonderworker Theophano (893)": {
+  "checked": "2026-12-01",
+  "file": null,
+  "page": null
  },
  "Holy Great Martyr Barbara (290)": {
   "checked": "2026-11-19",
@@ -228,7 +233,7 @@
   "page": null
  },
  "Martyrs Eustratius, Auxentius, Eugene, Mardarius, and Orestes at Sebaste": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-01",
   "file": null,
   "page": null
  },
@@ -243,7 +248,7 @@
   "page": null
  },
  "Martyrs Menas, Hermogenes, Eugraphus": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-01",
   "file": null,
   "page": null
  },
@@ -414,7 +419,7 @@
   "is_icon": true
  },
  "Our Venerable Father Antony of Siya (1556)": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-01",
   "file": null,
   "page": null
  },
@@ -432,7 +437,7 @@
   "page": null
  },
  "Our Venerable Father Eligius (Eloi), Bishop of Noyon (660)": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-01",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Saint_Eligius"
  },
@@ -488,6 +493,14 @@
   "file": null,
   "page": null
  },
+ "Prophet Haggai": {
+  "checked": "2026-12-01",
+  "file": "assets/icons/prophet-haggai.jpg",
+  "page": "https://en.wikipedia.org/wiki/Haggai",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Haggai-prophet.jpg",
+  "is_icon": true
+ },
  "Prophet Nahum": {
   "checked": "2026-11-16",
   "file": "assets/icons/prophet-nahum.jpg",
@@ -539,7 +552,7 @@
   "page": null
  },
  "Saint Gennadius, Archbishop of Novgorod (1505)": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-01",
   "file": null,
   "page": null
  },
@@ -549,7 +562,7 @@
   "page": null
  },
  "Saint Philaret the Merciful of Constantinople (762)": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-01",
   "file": null,
   "page": null
  },
@@ -710,7 +723,7 @@
   "page": null
  },
  "The Martyrs of Africa, who suffered during the Vandal persecution (429 and following)": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-01",
   "file": null,
   "page": null
  },

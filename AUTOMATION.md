@@ -1,6 +1,6 @@
 # The daily procedure (for the morning task)
 
-This file is the instruction set the 9 am scheduled task follows. A person can follow it too.
+This file is the instruction set the 9 am scheduled task follows. A person can follow it too, and the *Draft the day's posts* workflow follows the same rules in code (`social/draft.py`) when it drafts a day on GitHub. If you change a rule here, change it there too.
 Everything happens in this repository; nothing is posted until the day's pull request is merged, and feed posts then wait for their posting time.
 
 ## 0. Setup
@@ -122,7 +122,7 @@ On days with a Reel, add `-F draft=true`: the pull request stays a draft (it can
 
 Whenever the feed has `needs`, also add `-F draft=true` and put each need near the top of the body:
 - icon: "**Icon needed for <saint>.** Reply in the Claude chat with the image, or on this pull request with `icon:` and a link."
-- write-up: "**Write-up needed for <saint or feast>.** Reply in the Claude chat with the text (from a source you trust); the slides are written only from it."
+- write-up: "**Write-up needed for <saint or feast>.** Reply in the Claude chat with the text (from a source you trust), or comment on this pull request with `write-up:` and the text; the slides are written only from it."
 The pull request becomes ready to approve by itself once everything is in. Then finish with one line naming what's needed, e.g. "Needed for Monday's post: an icon and a write-up for St X. Reply here with them."
 
 Use this body:

@@ -5,7 +5,7 @@ This is a one-time setup, about 30–45 minutes. After it, your only daily job i
 ## How it works
 
 1. **Every night**, the *Fetch calendar days* workflow (GitHub Actions) saves the next 8 days of calendar data from Orthocal, the same source and settings as orthodoxdaily.net (New Calendar, Slavic, Septuagint and World English Bible), into `days/`. On its first run it also downloads the public-domain LXX2012 Psalter (all 151 psalms) for the Wednesday Reels.
-2. **Every morning just before 9 am Pacific**, a scheduled task in Claude follows [AUTOMATION.md](AUTOMATION.md): it writes the day's texts, renders the Story, carousel and Reel in your fonts and colours, and opens a pull request named "Posts for …" with a preview. If Claude hasn't drafted the day by about 10 am, GitHub drafts it by itself (see *Drafting on GitHub, without Claude* below).
+2. **Every morning at about 8:41 am Pacific** (9:41 in summer), the *Draft the day's posts* workflow follows the rules in [AUTOMATION.md](AUTOMATION.md): it writes the day's texts, renders the Story, carousel and Reel in your fonts and colours, and opens a pull request named "Posts for …" with a preview (see *Drafting on GitHub, without Claude* below).
 3. **You review it** in the GitHub app or website. Merge it to approve. Close it to skip the day.
 4. **Approved posts go out on schedule**: the *Publish approved posts* workflow puts the images and video online with GitHub Pages (Instagram needs a public address to fetch them from), posts the Story right away, and posts the feed post at that weekday's posting time (see *Posting times* below) through Instagram's official API. If you approve after the posting time, it goes out right away.
 
@@ -89,7 +89,7 @@ The *Draft the day's posts* workflow does the morning task on GitHub alone. It f
 4. The AI is chosen in `config.json` under `ai`: `"provider": "gemini"` with a Gemini `model` (default `gemini-3.5-flash`, the stable one; a newer or Pro model can be named instead). `anthropic` and `openai` (with any OpenAI-compatible service via `base_url`) work too.
 5. Try it: **Actions → Draft the day's posts → Run workflow**, with tomorrow's date. If the day is already drafted, tick **replace** to redo it.
 
-**When it runs:** every day at 10:07 am Pacific (11:07 in summer). If the day's branch already exists, because the Claude task drafted it, it does nothing. So while Claude runs it only fills in the gaps. When you stop using Claude, change the time in `.github/workflows/draft-day.yml` to the morning (for example `"37 15 * * *"` for 7:37 am in winter, 8:37 in summer).
+**When it runs:** every day at 8:41 am Pacific in winter, 9:41 am in summer (GitHub's schedule is in UTC, and its scheduled runs can start a few minutes late). If the day's branch already exists, because the day was already drafted, it does nothing. To change the time, edit the `cron` line in `.github/workflows/draft-day.yml` (UTC: `"41 16 * * *"` is 16:41 UTC).
 
 **Without the key** it still works, with plain templates: captions are simpler, and the saint's life or the feast's meaning is taken word for word from the calendar's write-up. When the write-up is missing or too short, the post asks for one.
 

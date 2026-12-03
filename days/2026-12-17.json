@@ -1,0 +1,157 @@
+{
+ "pascha_distance": 249,
+ "julian_day_number": 2461392,
+ "year": 2026,
+ "month": 12,
+ "day": 17,
+ "weekday": 4,
+ "tone": 3,
+ "titles": [
+  "Thursday of the 29th week after Pentecost"
+ ],
+ "summary_title": "Holy Prophet Daniel and Three Holy Youths; Our Holy Father Dionysius the New of Zakinthos (1624)",
+ "feast_level": 2,
+ "feast_level_description": "Black squigg (6-stich typikon symbol)",
+ "feasts": null,
+ "fast_level": 5,
+ "fast_level_desc": "Nativity Fast",
+ "fast_exception": 1,
+ "fast_exception_desc": "Wine and Oil are Allowed",
+ "fast_abstentions": [
+  "meat",
+  "fish",
+  "dairy",
+  "eggs"
+ ],
+ "saints": [
+  "Holy Prophet Daniel and Three Holy Youths",
+  "Our Holy Father Dionysius the New of Zakinthos (1624)"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  0,
+  1
+ ],
+ "readings": [
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "Hebrews 7.1-6",
+   "short_display": "Heb 7.1-6",
+   "passage": [
+    {
+     "book": "HEB",
+     "chapter": 7,
+     "verse": 1,
+     "content": "For this Melchizedek, king of Salem, priest of God Most High, who met Abraham returning from the slaughter of the kings and blessed him,",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 7,
+     "verse": 2,
+     "content": "to whom also Abraham divided a tenth part of all (being first, by interpretation, “king of righteousness”, and then also “king of Salem”, which means “king of peace”,",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 7,
+     "verse": 3,
+     "content": "without father, without mother, without genealogy, having neither beginning of days nor end of life, but made like the Son of God), remains a priest continually.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 7,
+     "verse": 4,
+     "content": "Now consider how great this man was, to whom even Abraham the patriarch gave a tenth out of the best plunder.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 7,
+     "verse": 5,
+     "content": "They indeed of the sons of Levi who receive the priest’s office have a commandment to take tithes from the people according to the law, that is, of their brothers, though these have come out of the body of Abraham,",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 7,
+     "verse": 6,
+     "content": "but he whose genealogy is not counted from them has accepted tithes from Abraham, and has blessed him who has the promises.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Mark",
+   "description": "",
+   "display": "Mark 9.10-16",
+   "short_display": "Mark 9.10-16",
+   "passage": [
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 10,
+     "content": "They kept this saying to themselves, questioning what the “rising from the dead” meant.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 11,
+     "content": "They asked him, saying, “Why do the scribes say that Elijah must come first?”",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 12,
+     "content": "He said to them, “Elijah indeed comes first, and restores all things. How is it written about the Son of Man, that he should suffer many things and be despised?",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 13,
+     "content": "But I tell you that Elijah has come, and they have also done to him whatever they wanted to, even as it is written about him.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 14,
+     "content": "Coming to the disciples, he saw a great multitude around them, and scribes questioning them.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 15,
+     "content": "Immediately all the multitude, when they saw him, were greatly amazed, and running to him, greeted him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 16,
+     "content": "He asked the scribes, “What are you asking them?”",
+     "paragraph_start": false
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Holy Prophet Daniel and Three Holy Youths",
+   "story": "<p>Their wonderful story is told in the Book of Daniel, in which the coming of Christ is prophesied and prefigured in several places. Large portions of the book are missing from the protestant Bible: make every effort to obtain and read the full version. The <i>Prayer</i> and <i>Song of the Three Youths in the Furnace</i> have become the Seventh and Eighth of the Old Testament Odes of the Matins Canon; the Odes are sung in full only in monasteries during Lent. The Three Youths’ sojourn in the fiery furnace is prominent in Orthodox hymns and devotions, for their passage through the flames unharmed is a type of the holy Virgin’s incorrupt birth-giving: receiving the divine Fire within her womb, she was not consumed but remained ever-virgin.</p>\n<p>According to the <i>Synaxarion</i>, Daniel reposed in peace at the age of eighty, two years after the return of the Hebrew people from their captivity in Babylon. The Three Youths also reposed in peace. But St Cyril of Alexandria writes that all of them met a martyr’s end, by beheading.</p>\n<p>According to tradition these four were among the righteous dead who rose at Christ’s Crucifixion and were seen by many (Matthew ch. 27).</p>\n<p>The Three Holy Youths were named, in Hebrew, Hananiah, Azariah, and Mishael; the names given above are Greek renderings of the Hebrew names. Their captors also gave them Babylonian names, by which they are also called: Shadrach, Abed-nego, and Meshak, respectively. Daniel was given the Babylonian name Belteshazzar.</p>"
+  },
+  {
+   "title": "Our Holy Father Dionysius the New of Zakinthos (1624)",
+   "story": "<p>He was born to pious and wealthy parents on the island of Zakinthos. Early in life he renounced his wealth and worldly honors to enter monastic life. His virtue became so well known that he was appointed Archbishop of Aegina, where he served for many years. In time, in order to retire to a life of solitude and struggle, he resigned and returned to his homeland where he entered a monastery in the mountains. Here he received the grace of performing miracles, and worked many healing and saving wonders among the people of Zakinthos.</p>\n<p>A story from the <i>Synaxarion</i> reveals his character as one truly united to Christ: “He excelled above all in love of neighbour and in meekness. One day the murderer of the Saint’s own brother, fleeing the law and the members of his victim’s family, arrived at the monastery and begged Dionysius for asylum, little knowing to whom he was speaking. On gathering the reason for his flight and that his own brother was the victim, the man of God resisted with all his strength his natural grief and the temptation to avenge the crime. Imitating Christ, who pardoned his enemies and prayed for his persecutors, he received the fugitive with compassion, comforted him, exhorted him to repent and hid him in an out-of-the-way cell. When his pursuing kinsmen reached the monastery with the dreadful news, the Saint did not reveal that he knew it already, but did his best with words of peace to allay the wrath of his relatives and their desire for vengeance. As soon as they moved off, he let out the murderer (who was amazed and terror-struck before such superhuman goodness) and having provided him with victuals and money for his journey, he sent him away to work freely at the salvation of his soul.”</p>\n<p>The holy bishop reposed in 1622 after a long and painful illness. He has continued to work signs and miracles and to appear from time to time to the people of Zakinthos, who venerate him as their protector and patron.</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2026/12/17/?translation=lxx2012-web"
+}

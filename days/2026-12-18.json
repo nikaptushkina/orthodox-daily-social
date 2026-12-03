@@ -1,0 +1,187 @@
+{
+ "pascha_distance": 250,
+ "julian_day_number": 2461393,
+ "year": 2026,
+ "month": 12,
+ "day": 18,
+ "weekday": 5,
+ "tone": 3,
+ "titles": [
+  "Friday of the 29th week after Pentecost"
+ ],
+ "summary_title": "Martyr Sebastian and Companions at Rome; Holy Hieromartyr Modestus I, Archbishop of Jerusalem (634)",
+ "feast_level": 0,
+ "feast_level_description": "Liturgy",
+ "feasts": null,
+ "fast_level": 5,
+ "fast_level_desc": "Nativity Fast",
+ "fast_exception": 0,
+ "fast_exception_desc": "",
+ "fast_abstentions": [
+  "meat",
+  "fish",
+  "dairy",
+  "eggs",
+  "wine",
+  "oil"
+ ],
+ "saints": [
+  "Martyr Sebastian and Companions at Rome",
+  "Holy Hieromartyr Modestus I, Archbishop of Jerusalem (634)"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  0,
+  1
+ ],
+ "readings": [
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "Hebrews 7.18-25",
+   "short_display": "Heb 7.18-25",
+   "passage": [
+    {
+     "book": "HEB",
+     "chapter": 7,
+     "verse": 18,
+     "content": "For there is an annulling of a foregoing commandment because of its weakness and uselessness",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 7,
+     "verse": 19,
+     "content": "(for the law made nothing perfect), and a bringing in of a better hope, through which we draw near to God.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 7,
+     "verse": 20,
+     "content": "Inasmuch as he was not made priest without the taking of an oath",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 7,
+     "verse": 21,
+     "content": "(for they indeed have been made priests without an oath), but he with an oath by him that says of him, “The Lord swore and will not change his mind, ‘You are a priest forever, according to the order of Melchizedek.’”",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 7,
+     "verse": 22,
+     "content": "By so much, Jesus has become the guarantee of a better covenant.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 7,
+     "verse": 23,
+     "content": "Many, indeed, have been made priests, because they are hindered from continuing by death.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 7,
+     "verse": 24,
+     "content": "But he, because he lives forever, has his priesthood unchangeable.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 7,
+     "verse": 25,
+     "content": "Therefore he is also able to save to the uttermost those who draw near to God through him, seeing that he lives forever to make intercession for them.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Mark",
+   "description": "",
+   "display": "Mark 9.33-41",
+   "short_display": "Mark 9.33-41",
+   "passage": [
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 33,
+     "content": "He came to Capernaum, and when he was in the house he asked them, “What were you arguing among yourselves on the way?”",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 34,
+     "content": "But they were silent, for they had disputed with one another on the way about who was the greatest.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 35,
+     "content": "He sat down and called the twelve; and he said to them, “If any man wants to be first, he shall be last of all, and servant of all.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 36,
+     "content": "He took a little child and set him in the middle of them. Taking him in his arms, he said to them,",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 37,
+     "content": "“Whoever receives one such little child in my name receives me; and whoever receives me, doesn’t receive me, but him who sent me.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 38,
+     "content": "John said to him, “Teacher, we saw someone who doesn’t follow us casting out demons in your name; and we forbade him, because he doesn’t follow us.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 39,
+     "content": "But Jesus said, “Don’t forbid him, for there is no one who will do a mighty work in my name and be able quickly to speak evil of me.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 40,
+     "content": "For whoever is not against us is on our side.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 41,
+     "content": "For whoever will give you a cup of water to drink in my name because you are Christ’s, most certainly I tell you, he will in no way lose his reward.",
+     "paragraph_start": false
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Martyr Sebastian and Companions at Rome",
+   "story": "<p>He grew up in Milan and became an army officer, where he distinguished himself so well that the Emperor Diocletian made him captain of the Praetorian Guard not suspecting that Sebastian was a Christian. In Rome, while fulfilling the duties of a courtier, he used his position to comfort and encourage his imprisoned fellow-Christians. By his labors and example he brought many to faith in Christ, including Chromatius, the Prefect in charge of persecuting the Roman Christians.</p>\n<p>Sebastian had upheld two brothers, Mark and Marcellinus, who were awaiting execution for their faith. When the day of execution came, their father Tranquillinus, who had been a pagan but through Sebastian’s example had converted, presented himself to Chromatius and announced that he too was a Christian. His testimony was so powerful that the hard heart of the Prefect was melted, and he himself resolved to become a Christian.</p>\n<p>Caius, Bishop of Rome, gathered the new brethren (both men and women — not all of Sebastian’s converts have been mentioned here) to embrace them and baptize them, but also to warn them of their coming Martyrdom. He instructed some to flee the city and others, headed by Sebastian, to remain in Rome, devoting their days to fasting, prayer and thanksgiving as they awaited their death. As the “company of Martyrs” did this, many came to them and were healed of ailments, and many joined them in confessing Christ.</p>\n<p>When the time of martyrdom came, each member of the company was subjected to imaginatively cruel tortures before his execution. Sebastian himself was made to witness the deaths of all his companions, then to endure his own trial. He serenely confessed his unshaken faith before Diocletian himself before being taken to the place of execution. There he was tied to a post and made the target of a band of archers until his body bristled with arrows like the quills of a porcupine. He was left for dead, but when Irene, widow of St Castulus, came to bury him, she found him alive and tended his wounds. Amazingly, he recovered, and presented himself once again to the Emperor. Astonished and outraged, the tyrant ordered that Sebastian be beaten to death with clubs and thrown into the city’s sewer. That evening, a pious Christian woman was told in a vision to retrieve his body and bury it in the catacombs. After St Constantine brought peace to the Church, Pope Damasus built a church over the site in the Saint’s honor. For hundreds of years, many miracles were worked there through St Sebastian’s intercessions.</p>"
+  },
+  {
+   "title": "Holy Hieromartyr Modestus I, Archbishop of Jerusalem (634)",
+   "story": "<p>His parents were pious Christians from Sebaste in Asia Minor, who died in prison while Modestus was still an infant. The child was raised by pagans, but when he learned that his parents had died for Christ, he secretly became a Christian also. When his adoptive parents died, he traveled to Athens, where he was taken in by a Christian goldsmith and his wife, and became a Christian at the age of thirteen. Modestus’ almsgiving and love for the poor soon earned him renown, but aroused the envy of the goldsmith’s sons, who sold Modestus into slavery during a trip to Egypt. But Modestus was able to bring his new master to faith in Christ and regain his freedom.</p>\n<p>Some time later he made a pilgrimage to Jerusalem. The doors of the Church of the Holy Sepulchre opened at his prayers, and the people, taking this as a sign from God, chose Modestus as Archbishop of Jerusalem. (Accounts of his life do not mention his having been anything but a layman before this.) He served his flock tenderly and zealously, encouraging all to abound in spiritual gifts, and working many miracles. His prayers were effective not only in healing the faithful, but even in curing the ailments of their cattle and other animals. For this reason, it is still customary on this day to sprinkle animals pens and stables, and even houses in which pets dwell, with holy water, asking the Saint’s protection.</p>\n<p>Saint Modestus served his flock faithfully into old age. According to some accounts he reposed in peace. According to others, in his old age he was delivered up to the pagans by his enemies, and beheaded by them after many torments.</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2026/12/18/?translation=lxx2012-web"
+}

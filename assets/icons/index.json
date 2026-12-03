@@ -26,7 +26,7 @@
   "page": null
  },
  "Hieromartyr Eleutherius of Illyria and his mother, Martyr Evanthia": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "file": null,
   "page": null
  },
@@ -61,7 +61,7 @@
   "page": null
  },
  "Holy Apostles Sosthenes, Apollos, Tychicus and Epaphroditus, Cephas and Caesar": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "file": null,
   "page": null
  },
@@ -102,6 +102,14 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%BE%D0%B0%D0%BD%D0%BD_%D0%9A%D0%BE%D1%87%D1%83%D1%80%D0%BE%D0%B2.jpg",
   "is_icon": false
  },
+ "Holy Hieromartyr Modestus I, Archbishop of Jerusalem (634)": {
+  "checked": "2026-12-03",
+  "file": "assets/icons/holy-hieromartyr-modestus-i-archbishop-of-jerusalem-634.jpg",
+  "page": "https://en.wikipedia.org/wiki/Modestus_of_Jerusalem",
+  "credit": "Icon: Wikimedia Commons · CC0",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Saint_Modestus_1851_Zidarovo.jpg",
+  "is_icon": true
+ },
  "Holy Martyr Bacchus the New (787)": {
   "checked": "2026-11-30",
   "file": "assets/icons/holy-martyr-bacchus-the-new-787.jpg",
@@ -116,7 +124,7 @@
   "page": "https://en.wikipedia.org/wiki/Barlaam"
  },
  "Holy Martyr Eleutherius the Cubicularius (4th c.)": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "file": null,
   "page": null
  },
@@ -149,7 +157,7 @@
   "is_icon": true
  },
  "Holy Martyrs Philemon, Apollonius, Arian and those with them (3rd c.)": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "file": null,
   "page": null
  },
@@ -170,6 +178,11 @@
  },
  "Holy Prince and Passion-Bearer Peter Yaropolk (1086)": {
   "checked": "2026-11-20",
+  "file": null,
+  "page": null
+ },
+ "Holy Prophet Daniel and Three Holy Youths": {
+  "checked": "2026-12-03",
   "file": null,
   "page": null
  },
@@ -221,6 +234,14 @@
   "checked": "2026-11-26",
   "file": null,
   "page": null
+ },
+ "Martyr Sebastian and Companions at Rome": {
+  "checked": "2026-12-03",
+  "file": "assets/icons/martyr-sebastian-and-companions-at-rome.jpg",
+  "page": "https://en.wikipedia.org/wiki/Saint_Sebastian_(Reni%2C_Rome)",
+  "credit": "Image: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Guido_Reni_-_Saint_Sebastian_-_Google_Art_Project_(430907).jpg",
+  "is_icon": false
  },
  "Martyrs Acepsimus, Joseph, Aithalas": {
   "checked": "2026-11-03",
@@ -274,7 +295,7 @@
   "is_icon": false
  },
  "Martyrs Thyrsus, Leucis, Callinicus": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "file": null,
   "page": null
  },
@@ -292,7 +313,7 @@
   "page": null
  },
  "New Martyr Nicolas Karamos of Smyrna (1657)": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "file": null,
   "page": null
  },
@@ -312,7 +333,7 @@
   "page": null
  },
  "Our Father among the Saints Nicholas the Wonderworker, Archbishop of Myra (345)": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "file": null,
   "page": null
  },
@@ -328,6 +349,11 @@
  },
  "Our Holy Father Athanasius \"the Resurrected,\" Recluse of the Kiev Caves (1176)": {
   "checked": "2026-11-30",
+  "file": null,
+  "page": null
+ },
+ "Our Holy Father Dionysius the New of Zakinthos (1624)": {
+  "checked": "2026-12-03",
   "file": null,
   "page": null
  },
@@ -466,7 +492,7 @@
   "is_icon": true
  },
  "Our Venerable Father Luke the New Stylite (979)": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "file": null,
   "page": null
  },
@@ -479,12 +505,12 @@
   "is_icon": false
  },
  "Our Venerable Father Tryphon of Kola, apostle of Laponia (1583), and his disciple the Holy Martyr Jonah (1590)": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "file": null,
   "page": null
  },
  "Our Venerable, Godbearing Father Sabbas the Sanctified (533)": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "file": null,
   "page": null
  },
@@ -557,7 +583,7 @@
   "page": null
  },
  "Saint Nikon the Dry of the Kiev Caves (1101)": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "file": null,
   "page": null
  },
@@ -603,7 +629,7 @@
   "page": null
  },
  "St Cosmas the Protos of Mount Athos and his companions (ca. 1274)": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "file": null,
   "page": null
  },
@@ -613,7 +639,7 @@
   "page": null
  },
  "St Finian of Clonard (549)": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "file": null,
   "page": null
  },
@@ -657,7 +683,7 @@
   "page": "https://en.wikipedia.org/wiki/Joseph_I_of_Constantinople"
  },
  "St Maximus, Metropolitan of Kiev & Vladimir (1305)": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "file": null,
   "page": null
  },
@@ -698,7 +724,7 @@
   "is_icon": true
  },
  "St Stephen the New Light (Neolampes) of Constantinople (912)": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "file": null,
   "page": null
  },
@@ -713,7 +739,7 @@
   "page": null
  },
  "The Conception of the Most Holy Mother of God": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "file": null,
   "page": null
  },
@@ -772,7 +798,7 @@
   "is_icon": true
  },
  "Ven. Patapius of Thebes": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "file": null,
   "page": null
  }

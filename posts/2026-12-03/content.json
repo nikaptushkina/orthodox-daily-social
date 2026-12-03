@@ -8,7 +8,13 @@
   "commemorating": "Prophet Zephaniah · St Savva of Zvenigorod",
   "fasting": "Wine and oil allowed",
   "readings": [
-   {"label": "Readings of the day", "refs": ["1 Timothy 6:17–21", "Luke 20:9–18"]}
+   {
+    "label": "Readings of the day",
+    "refs": [
+     "1 Timothy 6:17–21",
+     "Luke 20:9–18"
+    ]
+   }
   ],
   "accent": "ordinary"
  },
@@ -20,13 +26,13 @@
   "dates": "Dec 3 New Calendar · Dec 16 Old Calendar",
   "heading": "Who he was",
   "life": [
-   "Write-up needed: reply in the Claude chat with this saint's life.",
-   ""
+   "He was from the tribe of Simeon, and was the ninth of the Twelve Minor Prophets of the Old Testament. He was a contemporary of the Prophet Jeremiah and the Prophetess Oldama.",
+   "He lived at the royal court, where he preached repentance and helped King Josiah eliminate idol-worship. He prophesied the calamities to come for Judea and the regions around it: Gaza, Ascalon, Crete, the Moabites, the Ammonites and the Ninevites."
   ],
   "intercession": "Holy Prophet Zephaniah, pray to God for us.",
-  "needs": ["write-up"],
+  "needs": [],
   "icon": "assets/icons/prophet-zephaniah.jpg",
   "icon_credit": "Icon: Wikimedia Commons · Public domain",
-  "caption": "Today (December 3, New Calendar) the Church remembers the Holy Prophet Zephaniah.\n\nHe is ranked ninth among the Minor Prophets. He lived in Jerusalem in the reign of King Josiah, and according to some was the great-grandson of King Hezekiah.\n\nHis name means “The Lord Protects” or “The Lord’s watch-post.”\n\nHoly Prophet Zephaniah, pray to God for us.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #SaintOfTheDay #Scripture"
+  "caption": "Today (December 3, New Calendar) the Church remembers the Holy Prophet Zephaniah.\n\nHe was from the tribe of Simeon, the ninth of the Twelve Minor Prophets, and a contemporary of the Prophet Jeremiah. His name means “The Lord Protects” or “The Lord’s watch-post.”\n\nHe lived at the royal court in Jerusalem, where he preached repentance and helped King Josiah eliminate idol-worship. He prophesied the calamities that were to come for Judea and the surrounding regions.\n\nHoly Prophet Zephaniah, pray to God for us.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #SaintOfTheDay #Scripture"
  }
 }

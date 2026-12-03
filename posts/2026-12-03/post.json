@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-03",
+ "calendar": "New Calendar",
+ "tradition": "slavic",
+ "items": [
+  {
+   "id": "story",
+   "type": "STORY",
+   "media": [
+    "story.jpg"
+   ]
+  },
+  {
+   "id": "feed",
+   "type": "CAROUSEL",
+   "media": [
+    "feed-slide-1.jpg",
+    "feed-slide-2.jpg",
+    "feed-slide-3.jpg"
+   ],
+   "caption": "Today (December 3, New Calendar) the Church remembers the Holy Prophet Zephaniah.\n\nHe is ranked ninth among the Minor Prophets. He lived in Jerusalem in the reign of King Josiah, and according to some was the great-grandson of King Hezekiah.\n\nHis name means “The Lord Protects” or “The Lord’s watch-post.”\n\nHoly Prophet Zephaniah, pray to God for us.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #SaintOfTheDay #Scripture"
+  }
+ ]
+}

@@ -5,7 +5,7 @@ This is a one-time setup, about 30–45 minutes. After it, your only daily job i
 ## How it works
 
 1. **Every night**, the *Fetch calendar days* workflow (GitHub Actions) saves the next 8 days of calendar data from Orthocal, the same source and settings as orthodoxdaily.net (New Calendar, Slavic, Septuagint and World English Bible), into `days/`. On its first run it also downloads the public-domain LXX2012 Psalter (all 151 psalms) for the Wednesday Reels.
-2. **Every morning just before 9 am Pacific**, a scheduled task in Claude follows [AUTOMATION.md](AUTOMATION.md): it writes the day's texts, renders the Story, carousel and Reel in your fonts and colours, and opens a pull request named "Posts for …" with a preview.
+2. **Every morning just before 9 am Pacific**, a scheduled task in Claude follows [AUTOMATION.md](AUTOMATION.md): it writes the day's texts, renders the Story, carousel and Reel in your fonts and colours, and opens a pull request named "Posts for …" with a preview. If Claude hasn't drafted the day by about 10 am, GitHub drafts it by itself (see *Drafting on GitHub, without Claude* below).
 3. **You review it** in the GitHub app or website. Merge it to approve. Close it to skip the day.
 4. **Approved posts go out on schedule**: the *Publish approved posts* workflow puts the images and video online with GitHub Pages (Instagram needs a public address to fetch them from), posts the Story right away, and posts the feed post at that weekday's posting time (see *Posting times* below) through Instagram's official API. If you approve after the posting time, it goes out right away.
 
@@ -77,6 +77,34 @@ Instagram tokens expire after 60 days. The *Refresh Instagram token* workflow re
 
 Without it, repeat Step 5.5 and Step 6 every 60 days.
 
+## Drafting on GitHub, without Claude
+
+The *Draft the day's posts* workflow does the morning task on GitHub alone. It follows the same rules as [AUTOMATION.md](AUTOMATION.md), written into `social/draft.py`: what to post that weekday, which saint, feast, reading or psalm, the dates, fasting, references and icons. Scripture is never written by anyone: it is taken word for word from the day's data. Only the wording (captions, the saint's life, the feast's meaning, short subtitles) is written by an AI, and only from the day's own write-ups and readings. Every AI text is checked before it's used: every quotation must appear word for word in the sources, and lengths, names and hashtags must follow the rules. Anything that fails gets one retry, then falls back to a plain template. A second AI pass lists any statement it can't find in the write-ups, and those go at the top of the pull request under "Please check these before approving".
+
+**Setting it up (5 minutes):**
+
+1. Get an API key for the AI. For Gemini: [Google AI Studio](https://aistudio.google.com/apikey) → **Create API key**.
+2. Repository **Settings → Secrets and variables → Actions → New repository secret**: name `AI_API_KEY`, value the key.
+3. Repository **Settings → Actions → General → Workflow permissions**: tick **Allow GitHub Actions to create and approve pull requests** and save. (Without it the workflow can't open the pull request.)
+4. The AI is chosen in `config.json` under `ai`: `"provider": "gemini"` with a Gemini `model` (default `gemini-3.5-flash`, the stable one; a newer or Pro model can be named instead). `anthropic` and `openai` (with any OpenAI-compatible service via `base_url`) work too.
+5. Try it: **Actions → Draft the day's posts → Run workflow**, with tomorrow's date. If the day is already drafted, tick **replace** to redo it.
+
+**When it runs:** every day at 10:07 am Pacific (11:07 in summer). If the day's branch already exists, because the Claude task drafted it, it does nothing. So while Claude runs it only fills in the gaps. When you stop using Claude, change the time in `.github/workflows/draft-day.yml` to the morning (for example `"37 15 * * *"` for 7:37 am in winter, 8:37 in summer).
+
+**Without the key** it still works, with plain templates: captions are simpler, and the saint's life or the feast's meaning is taken word for word from the calendar's write-up. When the write-up is missing or too short, the post asks for one.
+
+**On the pull request, instead of replying to Claude:**
+
+| To | Do this |
+| --- | --- |
+| Send a missing write-up | Comment `write-up:` and then the text, from a source you trust. The slides are written only from it, rebuilt, and the pull request is marked ready |
+| Send a missing or better icon | Comment `icon:` with a link, or paste the image with the word icon (as before) |
+| Change any text | **Files changed → `posts/<date>/content.json` → ⋯ → Edit file**, commit to the same branch. The images are rebuilt by themselves (*Rebuild a day's images*) |
+| Redo the whole day | **Actions → Draft the day's posts → Run workflow** with the date and **replace** ticked (tick **Leave the Reel out** to drop the Reel) |
+| Write a day entirely yourself | Create the branch `posts/<date>` with `posts/<date>/content.json` (copy a past day's and change it). The images are built and the pull request opens by itself |
+
+If the workflow can't draft a day, it opens an issue that says what went wrong and what to do.
+
 ## Your daily routine
 
 - Around 9 am, open the "Posts for …" pull request (the GitHub app notifies you).
@@ -120,7 +148,8 @@ To post a day by hand, use **Actions → Publish approved posts → Run workflow
 | What | Where |
 | --- | --- |
 | Which psalm on Wednesdays | `psalm-plan.json`: the rotation goes through the whole Psalter, Psalm 1 to 151, one each Wednesday, splitting long psalms into parts. Pin a psalm to a date under `dates` |
-| What each weekday posts, tone, caption rules | `AUTOMATION.md` |
+| What each weekday posts, tone, caption rules | `AUTOMATION.md` (and `social/draft.py` for the GitHub drafts) |
+| Which AI writes the GitHub drafts | `config.json` under `ai`, key in the `AI_API_KEY` secret |
 | Calendar, tradition, translation | `config.json` |
 | Fonts | `fonts/` (Crimson Text and Geist, SIL Open Font License) |
 | Designs | `social/templates.py` |

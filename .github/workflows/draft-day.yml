@@ -1,0 +1,139 @@
+name: Draft the day's posts
+
+# Drafts the day on GitHub, without Claude: follows AUTOMATION.md in code (social/draft.py),
+# has the AI set in config.json "ai" write the wording only from the day's write-ups and
+# readings (key: the AI_API_KEY secret), builds the images and opens the "Posts for …" pull
+# request. Nothing is posted until you merge it, as always.
+#
+# By itself it runs once a day after the Claude morning task's time and does nothing if that
+# day's branch already exists, so while the Claude task runs it only fills in on days it didn't.
+# To have it draft every morning instead, move the time below earlier (e.g. "37 15 * * *").
+# By hand: Actions > Draft the day's posts > Run workflow (any date; tick "replace" to redo a day).
+on:
+  schedule:
+    - cron: "7 18 * * *"   # 18:07 UTC = 10:07 am Pacific in winter, 11:07 am in summer
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Date (YYYY-MM-DD). Leave empty for today (Pacific time)."
+        required: false
+      replace:
+        description: "Redo the day even if it was already drafted (replaces its branch and updates its pull request)"
+        type: boolean
+        default: false
+      no_reel:
+        description: "Leave the Reel out"
+        type: boolean
+        default: false
+      no_ai:
+        description: "Don't use the AI (plain templates; the saint's or feast's text is taken word for word or asked for)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write    # to open an issue when the day can't be drafted
+  actions: write   # to start "Add voice and music to the Reel"
+
+concurrency:
+  group: draft-day
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      AI_API_KEY: ${{ secrets.AI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Which day?
+        id: day
+        env:
+          IN_DATE: ${{ inputs.date }}
+          REPLACE: ${{ inputs.replace }}
+        run: |
+          d="${IN_DATE:-$(TZ=America/Los_Angeles date +%F)}"
+          if ! echo "$d" | grep -Eq '^[0-9]{4}-[0-9]{2}-[0-9]{2}$'; then echo "::error::Not a date: $d"; exit 1; fi
+          echo "date=$d" >> "$GITHUB_OUTPUT"
+          if git ls-remote --exit-code origin "refs/heads/posts/$d" >/dev/null; then
+            if [ "$REPLACE" = "true" ]; then
+              echo "The day already has a branch; replacing it."
+            else
+              echo "posts/$d already exists: today is already drafted. Nothing to do."
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
+          if [ ! -f "days/$d.json" ]; then
+            echo "::error::Calendar data for $d is missing. Run the Fetch calendar days workflow in the Actions tab."
+            exit 1
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.day.outputs.skip != 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Install the image tools
+        if: steps.day.outputs.skip != 'true'
+        run: |
+          pip install -q playwright==1.63.0 pillow
+          python -m playwright install --with-deps chromium
+
+      - name: Write the day's texts
+        if: steps.day.outputs.skip != 'true'
+        run: |
+          [ -z "$AI_API_KEY" ] && echo "::warning::The AI_API_KEY secret is not set, so plain templates are used."
+          python3 -m social.draft "${{ steps.day.outputs.date }}" --out _pr \
+            ${{ inputs.no_ai && '--no-ai' || '' }} ${{ inputs.no_reel && '--no-reel' || '' }}
+
+      - name: Build the images
+        if: steps.day.outputs.skip != 'true'
+        env:
+          FONTCONFIG_FILE: ${{ github.workspace }}/fonts/fonts.conf
+        run: python3 -m social.build "${{ steps.day.outputs.date }}"
+
+      - name: Open the pull request
+        if: steps.day.outputs.skip != 'true'
+        run: |
+          d="${{ steps.day.outputs.date }}"
+          title="$(cat _pr/title.txt)"
+          git config user.name "orthodox-daily-bot"
+          git config user.email "orthodox-daily-bot@users.noreply.github.com"
+          git checkout -B "posts/$d"
+          git add "posts/$d"
+          git commit -m "$title"
+          git push --force origin "posts/$d"
+          reel=$(python3 -c "import json;print('yes' if json.load(open('_pr/flags.json'))['reel'] else 'no')")
+          waiting=$(python3 -c "import json;f=json.load(open('_pr/flags.json'));print('yes' if f['needs'] or f['reel'] else 'no')")
+          pr=$(gh pr list --head "posts/$d" --state open --json number --jq '.[0].number')
+          if [ -n "$pr" ]; then
+            gh pr edit "$pr" --title "$title" --body-file _pr/body.md
+            [ "$waiting" = "yes" ] && { gh pr ready "$pr" --undo || true; }
+            gh pr comment "$pr" --body "🔄 This day was drafted again (Actions → Draft the day's posts)."
+          else
+            draft=""; [ "$waiting" = "yes" ] && draft="--draft"
+            gh pr create --base main --head "posts/$d" --title "$title" --body-file _pr/body.md $draft
+          fi
+          # A push made by this workflow doesn't start other workflows by itself, so start the Reel's.
+          if [ "$reel" = "yes" ]; then gh workflow run reel-audio.yml --ref "posts/$d"; fi
+
+      - name: Say what went wrong
+        if: failure()
+        run: |
+          d="${{ steps.day.outputs.date }}"
+          gh issue create --title "Couldn't draft the posts for ${d:-today}" --body "The *Draft the day's posts* workflow stopped. What went wrong is at the end of the log: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}
+
+          Common causes:
+          - **Calendar data missing**: run *Fetch calendar days* in the Actions tab, then *Draft the day's posts* with this date.
+          - **Can't open the pull request**: in Settings → Actions → General, tick *Allow GitHub Actions to create and approve pull requests*.
+          - **The AI didn't answer**: check the AI_API_KEY secret, or run the workflow with *Don't use the AI* ticked.
+
+          Close this issue once the day is drafted." || true

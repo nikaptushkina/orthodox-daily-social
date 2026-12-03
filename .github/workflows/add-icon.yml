@@ -23,7 +23,8 @@ jobs:
     if: >-
       github.event.issue.pull_request &&
       github.event.comment.author_association == 'OWNER' &&
-      contains(github.event.comment.body, 'icon')
+      contains(github.event.comment.body, 'icon') &&
+      !startsWith(github.event.comment.body, 'write-up')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
@@ -117,7 +118,7 @@ jobs:
           else
             gh pr comment "$PR" --body "🖼️ **Icon added** and the slides rebuilt. New preview: https://github.com/${GITHUB_REPOSITORY}/raw/${sha}/posts/${d}/preview.jpg
 
-          Still needed before this can be approved: ${still}. Reply in the Claude chat with it."
+          Still needed before this can be approved: ${still}. Comment on this pull request with \`write-up:\` and then the text (from a source you trust)."
           fi
 
       - name: Say what went wrong

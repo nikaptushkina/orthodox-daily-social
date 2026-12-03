@@ -30,5 +30,11 @@
     "music": "music/the-mountain-quiet-documentary.mp3",
     "voice_lufs": -16,
     "music_lufs": -24
+  },
+  "ai": {
+    "_how": "The AI that writes the day's wording when posts are drafted on GitHub (the 'Draft the day's posts' workflow). The key is the AI_API_KEY repository secret. provider: gemini, anthropic or openai (openai also covers OpenAI-compatible services with base_url).",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "max_tokens": 16000
   }
 }

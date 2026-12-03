@@ -103,9 +103,23 @@ jobs:
           d="${{ steps.day.outputs.date }}"
           git config user.name "orthodox-daily-bot"
           git config user.email "orthodox-daily-bot@users.noreply.github.com"
+          # Other workflows (rebuilt images, an icon, a write-up) may have pushed to the branch meanwhile:
+          # start from the branch as it is now and put only the Reel's files and its post.json entry on top.
+          keep="$RUNNER_TEMP/reel"; mkdir -p "$keep"
+          cp "posts/$d/reel.mp4" "posts/$d/reel-cover.jpg" "posts/$d/voice.json" "posts/$d/post.json" "$keep/"
+          git fetch -q origin "$GITHUB_REF_NAME"
+          git reset -q --hard "origin/$GITHUB_REF_NAME"
+          cp "$keep/reel.mp4" "$keep/reel-cover.jpg" "$keep/voice.json" "posts/$d/"
+          python3 - "$keep/post.json" "posts/$d/post.json" <<'EOF'
+          import json, sys
+          mine, path = json.load(open(sys.argv[1])), sys.argv[2]
+          now = json.load(open(path))
+          reel = [i for i in mine["items"] if i.get("type") == "REEL"]
+          now["items"] = [i for i in now["items"] if i.get("type") != "REEL"] + reel
+          json.dump(now, open(path, "w"), ensure_ascii=False, indent=1)
+          EOF
           git add "posts/$d/reel.mp4" "posts/$d/reel-cover.jpg" "posts/$d/post.json" "posts/$d/voice.json"
           git commit -m "Reel for $d with voice and music"
-          git pull --rebase origin "$GITHUB_REF_NAME"
           git push origin "HEAD:$GITHUB_REF_NAME"
           sha=$(git rev-parse HEAD)
           secs=$(python3 -c "import json;print(round(json.load(open('posts/$d/voice.json'))['total']))")
@@ -129,4 +143,4 @@ jobs:
           [ -z "$pr" ] && exit 0
           gh pr comment "$pr" --body "⚠️ **The Reel's voice and music could not be added.** Details: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}
 
-          To try again: Actions → *Add voice and music to the Reel* → **Run workflow** → choose the branch \`${GITHUB_REF_NAME}\`. To post the day without the Reel, close this pull request and ask Claude to redo the day without it."
+          To try again: Actions → *Add voice and music to the Reel* → **Run workflow** → choose the branch \`${GITHUB_REF_NAME}\`. To post the day without the Reel, run Actions → *Draft the day's posts* → **Run workflow** with this date, *replace* and *Leave the Reel out* ticked."

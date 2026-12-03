@@ -366,8 +366,10 @@ def intercession(name):
 
 
 def nb_dots(text):
-    """Keep '·' at the end of a line, never at the start of the next."""
-    return (text or "").replace(" · ", " · ")
+    """Keep '·' at the end of a line, never at the start of the next, and keep short titles
+    ('St', 'Ven.', 'Sts') on the same line as the name after them."""
+    text = (text or "").replace(" · ", "\u00a0· ")
+    return re.sub(r"\b(St|Sts|Ven\.|Rt\.|Blv\.)\s+", "\\1\u00a0", text)
 
 
 # ---------------------------------------------------------------- what the AI may write
@@ -485,6 +487,18 @@ def check_quote(corpus):
     return f
 
 
+def check_not_repeating(check, title):
+    """Like `check`, but the text must not repeat the title (or its distinctive words)."""
+    want = tokens(title)
+
+    def f(v):
+        errs = check(v)
+        if not errs and want and want <= tokens(v):
+            errs.append(f"repeats the title ({title!r}); say something else about the day")
+        return errs
+    return f
+
+
 def check_choice(options):
     return lambda v: [] if v in options else [f"must be one of {options}"]
 
@@ -541,9 +555,12 @@ class Draft:
             sub = sub.fallback
         else:
             base = fast_name(day)
+            shown = title.fallback if isinstance(title, W) else title
             sub = W("one short line saying what the day is, starting with "
-                    + (f"'{base} · '" if base else "nothing special") + ", under 60 characters, only from the sources",
-                    base or " ", check_text(60))
+                    + (f"'{base} · '" if base else "nothing special") + ", under 60 characters, only from the sources; "
+                    "it must NOT repeat the title or the saint's name (say who they were instead, e.g. "
+                    "'Nativity Fast · a martyr of Persia')",
+                    base or " ", check_not_repeating(check_text(60), shown))
         others = [x for x in segs if x != title.fallback] if is_feast(day) else segs
         comm_fallback = " · ".join(others[:2])
         s = {
@@ -1006,11 +1023,20 @@ def fact_check(content, draft, answers):
     if not draft.use_ai or not answers:
         return []
     written = {".".join(map(str, p)): v for p, v in answers.items()}
+    # The post's own details (dates, fasting, services, readings) come from the calendar in code:
+    # show them as sources too, so the check doesn't flag the caption for repeating them.
+    fixed = json.loads(json.dumps(content))
+    for p in answers:
+        node = fixed
+        for k in p[:-1]:
+            node = node[k]
+        node[p[-1]] = "(written)"
     prompt = ("Here are texts written for Instagram, and the SOURCES they had to be written from.\n"
               "List every statement of fact in the texts that the SOURCES do not support (names, places, dates, numbers, "
               "events, practices). Ignore style, generic piety (e.g. 'pray to God for us') and the calendar name. "
               'Answer as JSON: {"unsupported": ["field: the statement", ...]} (an empty list if everything is supported).\n\n'
               f"TEXTS:\n{json.dumps(written, ensure_ascii=False, indent=1)}\n\nSOURCES:\n"
+              + f"### The post's details, from the calendar (correct)\n{json.dumps(fixed, ensure_ascii=False)}\n\n"
               + "\n\n".join(f"### {k}\n{v}" for k, v in draft.sources.items()))
     try:
         out = ai.ask_json("You check facts strictly against the given sources. Answer with JSON only.", prompt)

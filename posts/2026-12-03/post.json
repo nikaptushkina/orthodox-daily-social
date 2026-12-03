@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-03",
+ "calendar": "New Calendar",
+ "tradition": "slavic",
+ "items": [
+  {
+   "id": "story",
+   "type": "STORY",
+   "media": [
+    "story.jpg"
+   ]
+  },
+  {
+   "id": "feed",
+   "type": "CAROUSEL",
+   "media": [
+    "feed-slide-1.jpg",
+    "feed-slide-2.jpg",
+    "feed-slide-3.jpg"
+   ],
+   "caption": "Today (December 3, New Calendar) the Church remembers the Holy Prophet Zephaniah.\n\nHe was from the tribe of Simeon, the ninth of the Twelve Minor Prophets, and a contemporary of the Prophet Jeremiah. His name means “The Lord Protects” or “The Lord’s watch-post.”\n\nHe lived at the royal court in Jerusalem, where he preached repentance and helped King Josiah eliminate idol-worship. He prophesied the calamities that were to come for Judea and the surrounding regions.\n\nHoly Prophet Zephaniah, pray to God for us.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #SaintOfTheDay #Scripture"
+  }
+ ]
+}

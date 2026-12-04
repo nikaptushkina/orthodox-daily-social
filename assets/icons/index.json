@@ -31,7 +31,7 @@
   "page": null
  },
  "Hieromartyr Juvenaly, Protomartyr of America": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-04",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Juvenaly_of_Alaska"
  },
@@ -74,7 +74,7 @@
   "is_icon": true
  },
  "Holy Empress and Wonderworker Theophano (893)": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-04",
   "file": null,
   "page": null
  },
@@ -222,6 +222,14 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Anastasia_of_Rome_(III_c).jpg",
   "is_icon": true
  },
+ "Martyr Boniface and Righteous Aglaida": {
+  "checked": "2026-12-04",
+  "file": "assets/icons/martyr-boniface-and-righteous-aglaida.jpg",
+  "page": "https://en.wikipedia.org/wiki/Boniface_of_Tarsus",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Saint_Bonifatius_by_Dm.Korin_(1887_%3F_priv.coll).jpg",
+  "is_icon": true
+ },
  "Martyr Nestor of Thessalonica": {
   "checked": "2026-10-25",
   "file": "assets/icons/martyr-nestor-of-thessalonica.jpg",
@@ -254,7 +262,7 @@
   "page": null
  },
  "Martyrs Eustratius, Auxentius, Eugene, Mardarius, and Orestes at Sebaste": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-04",
   "file": null,
   "page": null
  },
@@ -269,7 +277,7 @@
   "page": null
  },
  "Martyrs Menas, Hermogenes, Eugraphus": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-04",
   "file": null,
   "page": null
  },
@@ -445,7 +453,7 @@
   "is_icon": true
  },
  "Our Venerable Father Antony of Siya (1556)": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-04",
   "file": null,
   "page": null
  },
@@ -578,7 +586,7 @@
   "page": null
  },
  "Saint Gennadius, Archbishop of Novgorod (1505)": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-04",
   "file": null,
   "page": null
  },
@@ -749,7 +757,7 @@
   "page": null
  },
  "The Martyrs of Africa, who suffered during the Vandal persecution (429 and following)": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-04",
   "file": null,
   "page": null
  },

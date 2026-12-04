@@ -1,0 +1,297 @@
+{
+ "pascha_distance": 251,
+ "julian_day_number": 2461394,
+ "year": 2026,
+ "month": 12,
+ "day": 19,
+ "weekday": 6,
+ "tone": 3,
+ "titles": [
+  "Saturday of the 29th week after Pentecost"
+ ],
+ "summary_title": "Saturday before Nativity",
+ "feast_level": 0,
+ "feast_level_description": "Liturgy",
+ "feasts": [
+  "Saturday before Nativity"
+ ],
+ "fast_level": 5,
+ "fast_level_desc": "Nativity Fast",
+ "fast_exception": 2,
+ "fast_exception_desc": "Fish, Wine and Oil are Allowed",
+ "fast_abstentions": [
+  "meat",
+  "dairy",
+  "eggs"
+ ],
+ "saints": [
+  "Martyr Boniface and Righteous Aglaida"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  1,
+  3
+ ],
+ "readings": [
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "Ephesians 2.11-13",
+   "short_display": "Eph 2.11-13",
+   "passage": [
+    {
+     "book": "EPH",
+     "chapter": 2,
+     "verse": 11,
+     "content": "Therefore remember that once you, the Gentiles in the flesh, who are called “uncircumcision” by that which is called “circumcision” (in the flesh, made by hands),",
+     "paragraph_start": true
+    },
+    {
+     "book": "EPH",
+     "chapter": 2,
+     "verse": 12,
+     "content": "that you were at that time separate from Christ, alienated from the commonwealth of Israel, and strangers from the covenants of the promise, having no hope and without God in the world.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EPH",
+     "chapter": 2,
+     "verse": 13,
+     "content": "But now in Christ Jesus you who once were far off are made near in the blood of Christ.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "Saturday before Nativity",
+   "display": "Galatians 3.8-12",
+   "short_display": "Gal 3.8-12",
+   "passage": [
+    {
+     "book": "GAL",
+     "chapter": 3,
+     "verse": 8,
+     "content": "The Scripture, foreseeing that God would justify the Gentiles by faith, preached the Good News beforehand to Abraham, saying, “In you all the nations will be blessed.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "GAL",
+     "chapter": 3,
+     "verse": 9,
+     "content": "So then, those who are of faith are blessed with the faithful Abraham.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GAL",
+     "chapter": 3,
+     "verse": 10,
+     "content": "For as many as are of the works of the law are under a curse. For it is written, “Cursed is everyone who doesn’t continue in all things that are written in the book of the law, to do them.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "GAL",
+     "chapter": 3,
+     "verse": 11,
+     "content": "Now that no man is justified by the law before God is evident, for, “The righteous will live by faith.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "GAL",
+     "chapter": 3,
+     "verse": 12,
+     "content": "The law is not of faith, but, “The man who does them will live by them.”",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Luke",
+   "description": "",
+   "display": "Luke 14.1-11",
+   "short_display": "Luke 14.1-11",
+   "passage": [
+    {
+     "book": "LUK",
+     "chapter": 14,
+     "verse": 1,
+     "content": "When he went into the house of one of the rulers of the Pharisees on a Sabbath to eat bread, they were watching him.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 14,
+     "verse": 2,
+     "content": "Behold, a certain man who had dropsy was in front of him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 14,
+     "verse": 3,
+     "content": "Jesus, answering, spoke to the lawyers and Pharisees, saying, “Is it lawful to heal on the Sabbath?”",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 14,
+     "verse": 4,
+     "content": "But they were silent. He took him, and healed him, and let him go.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 14,
+     "verse": 5,
+     "content": "He answered them, “Which of you, if your son or an ox fell into a well, wouldn’t immediately pull him out on a Sabbath day?”",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 14,
+     "verse": 6,
+     "content": "They couldn’t answer him regarding these things.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 14,
+     "verse": 7,
+     "content": "He spoke a parable to those who were invited, when he noticed how they chose the best seats, and said to them,",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 14,
+     "verse": 8,
+     "content": "“When you are invited by anyone to a wedding feast, don’t sit in the best seat, since perhaps someone more honorable than you might be invited by him,",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 14,
+     "verse": 9,
+     "content": "and he who invited both of you would come and tell you, ‘Make room for this person.’ Then you would begin, with shame, to take the lowest place.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 14,
+     "verse": 10,
+     "content": "But when you are invited, go and sit in the lowest place, so that when he who invited you comes, he may tell you, ‘Friend, move up higher.’ Then you will be honored in the presence of all who sit at the table with you.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 14,
+     "verse": 11,
+     "content": "For everyone who exalts himself will be humbled, and whoever humbles himself will be exalted.”",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Luke",
+   "description": "Saturday before Nativity",
+   "display": "Luke 13.18-29",
+   "short_display": "Luke 13.18-29",
+   "passage": [
+    {
+     "book": "LUK",
+     "chapter": 13,
+     "verse": 18,
+     "content": "He said, “What is God’s Kingdom like? To what shall I compare it?",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 13,
+     "verse": 19,
+     "content": "It is like a grain of mustard seed which a man took and put in his own garden. It grew and became a large tree, and the birds of the sky live in its branches.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 13,
+     "verse": 20,
+     "content": "Again he said, “To what shall I compare God’s Kingdom?",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 13,
+     "verse": 21,
+     "content": "It is like yeast, which a woman took and hid in three measures of flour, until it was all leavened.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 13,
+     "verse": 22,
+     "content": "He went on his way through cities and villages, teaching, and traveling on to Jerusalem.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 13,
+     "verse": 23,
+     "content": "One said to him, “Lord, are they few who are saved?” He said to them,",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 13,
+     "verse": 24,
+     "content": "“Strive to enter in by the narrow door, for many, I tell you, will seek to enter in and will not be able.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 13,
+     "verse": 25,
+     "content": "When once the master of the house has risen up and has shut the door, and you begin to stand outside and to knock at the door, saying, ‘Lord, Lord, open to us!’ then he will answer and tell you, ‘I don’t know you or where you come from.’",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 13,
+     "verse": 26,
+     "content": "Then you will begin to say, ‘We ate and drank in your presence, and you taught in our streets.’",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 13,
+     "verse": 27,
+     "content": "He will say, ‘I tell you, I don’t know where you come from. Depart from me, all you workers of iniquity.’",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 13,
+     "verse": 28,
+     "content": "There will be weeping and gnashing of teeth when you see Abraham, Isaac, Jacob, and all the prophets in God’s Kingdom, and yourselves being thrown outside.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 13,
+     "verse": 29,
+     "content": "They will come from the east, west, north, and south, and will sit down in God’s Kingdom.",
+     "paragraph_start": false
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Martyr Boniface and Righteous Aglaida",
+   "story": "<p>He lived in Rome during the reign of Diocletian. He was slave to Aglais, the daughter of a Senator, and served as steward of her household and her large fortune. He also lived in fornication with her, and was addicted to drink. Despite these sins, he was kind, hospitable to strangers, and generous toward the needy.</p>\n<p>In time, Aglais became troubled in her conscience over her way of life, and began to think of the account that she would have to give to God for her sins. Some Christians told her of the holy Martyrs and, moved by their accounts, she ordered Boniface to travel to Tarsus and bring back relics of these holy ones. Boniface, still deaf and blind to the things of God, said jokingly, “And will you honor me as a Saint if I bring back my own body to you as a relic?”</p>\n<p>Boniface traveled to Tarsus with a large escort, well supplied with gold. He went straightaway to the Amphitheater, where he beheld a number of Martyrs being subjected to awful torments for the pleasure of the crowd, but bearing them all with patience and serenity. At the sight, the dissolute steward was touched by grace and felt his heart melt within him. He ran to the Martyrs, fell at their feet and kissed their chains, and loudly declared that he too was a disciple of Christ. So he too was put in chains, subjected to frightful tortures, and finally beheaded, rejoicing and praising God.</p>\n<p>Boniface’s escort, mystified by his long absence, made inquiries and were astonished to discover that their godless and sinful companion had met a Martyr’s death the day before. They paid fifty pounds in gold for his body and brought it back to Rome, thus fulfilling Boniface’s own unwitting prophecy.</p>\n<p>An angel of the Lord appeared to Aglais and said, “Arise and go to meet him who was once your servant and companion in sin, but has now become our brother. Receive him as your master for, thanks to him, all your sins are to be forgiven.” Rejoicing, Aglais received her former lover’s holy relics and built a church in his honor, where many miracles were wrought. Aglais gave away her fortune, devoted herself to ascesis and prayer, and was herself granted the grace to work miracles. She reposed in peace thirteen years later, assured that the sins of her past had been effaced through the intercessions of the holy Boniface.</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2026/12/19/?translation=lxx2012-web"
+}

@@ -30,6 +30,11 @@
   "file": null,
   "page": null
  },
+ "Hieromartyr Ignatius the Godbearer": {
+  "checked": "2026-12-05",
+  "file": null,
+  "page": null
+ },
  "Hieromartyr Juvenaly, Protomartyr of America": {
   "checked": "2026-12-04",
   "file": null,
@@ -579,6 +584,14 @@
   "checked": "2026-11-27",
   "file": null,
   "page": null
+ },
+ "Repose of Our Holy Father John of Kronstadt (1908)": {
+  "checked": "2026-12-05",
+  "file": "assets/icons/repose-of-our-holy-father-john-of-kronstadt-1908.jpg",
+  "page": "https://en.wikipedia.org/wiki/John_of_Kronstadt",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://en.wikipedia.org/wiki/File:Ioann_of_Kronstadt_(icon).jpg",
+  "is_icon": true
  },
  "Saint (Stephen) Uroš, King of Serbia (1367)": {
   "checked": "2026-11-30",

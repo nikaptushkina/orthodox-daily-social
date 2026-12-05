@@ -1,0 +1,631 @@
+{
+ "pascha_distance": 252,
+ "julian_day_number": 2461395,
+ "year": 2026,
+ "month": 12,
+ "day": 20,
+ "weekday": 0,
+ "tone": 4,
+ "titles": [
+  "29th Sunday after Pentecost"
+ ],
+ "summary_title": "29th Sunday after Pentecost",
+ "feast_level": 4,
+ "feast_level_description": "Red cross (polyeleos typikon symbol)",
+ "feasts": [
+  "Sunday before Nativity",
+  "Repose of St. John of Kronstadt"
+ ],
+ "fast_level": 5,
+ "fast_level_desc": "Nativity Fast",
+ "fast_exception": 1,
+ "fast_exception_desc": "Wine and Oil are Allowed",
+ "fast_abstentions": [
+  "meat",
+  "fish",
+  "dairy",
+  "eggs"
+ ],
+ "saints": [
+  "Forefeast of Nativity",
+  "Hieromartyr Ignatius the Godbearer",
+  "Our Righteous Father Philogonius, Bishop of Antioch"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  4,
+  5
+ ],
+ "readings": [
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Genesis 14.14-20",
+   "short_display": "Gen 14.14-20",
+   "passage": [
+    {
+     "book": "GEN",
+     "chapter": 14,
+     "verse": 14,
+     "content": "And Abram having heard that Lot his nephew had been taken captive, numbered his own home-born servants three hundred and eighteen, and pursued after them to Dan.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 14,
+     "verse": 15,
+     "content": "And he came upon them by night, he and his servants, and he struck them and pursued them as far as Choba, which is on the left of Damascus.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 14,
+     "verse": 16,
+     "content": "And he recovered all the cavalry of Sodom, and he recovered Lot his nephew, and all his possessions, and the women and the people.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 14,
+     "verse": 17,
+     "content": "And the king of Sodom went out to meet him, after he returned from the slaughter of Chodollogomor, and the kings with him, to the valley of Saby; this was the plain of the kings.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 14,
+     "verse": 18,
+     "content": "And Melchisedec king of Salem brought forth loaves and wine, and he was the priest of the most high God.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 14,
+     "verse": 19,
+     "content": "And he blessed Abram, and said, Blessed be Abram of the most high God, who made heaven and earth,",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 14,
+     "verse": 20,
+     "content": "and blessed be the most high God who delivered your enemies into your power. And Abram gave him the tithe of all.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Deuteronomy 1.8-11, 15-17",
+   "short_display": "Deut 1.8-11, 15-17",
+   "passage": [
+    {
+     "book": "DEU",
+     "chapter": 1,
+     "verse": 8,
+     "content": "Behold, God has delivered the land before you; go in and inherit the land, which I swore to your fathers, Abraam, and Isaac, and Jacob, to give it to them and to their seed after them.",
+     "paragraph_start": false
+    },
+    {
+     "book": "DEU",
+     "chapter": 1,
+     "verse": 9,
+     "content": "And I spoke to you at that time, saying, I shall not be able by myself to bear you.",
+     "paragraph_start": false
+    },
+    {
+     "book": "DEU",
+     "chapter": 1,
+     "verse": 10,
+     "content": "The Lord your God has multiplied you, and, behold, you⌃ are today as the stars of heaven for multitude.",
+     "paragraph_start": false
+    },
+    {
+     "book": "DEU",
+     "chapter": 1,
+     "verse": 11,
+     "content": "The Lord God of your fathers add to you a thousand-fold more than you are, and bless you as he has spoken to you.",
+     "paragraph_start": false
+    },
+    {
+     "book": "DEU",
+     "chapter": 1,
+     "verse": 15,
+     "content": "So I took of you wise and understanding and prudent men, and I set them to rule over you as rulers of thousands, and rulers of hundreds, and rulers of fifties, and rulers of tens, and officers to your judges.",
+     "paragraph_start": false
+    },
+    {
+     "book": "DEU",
+     "chapter": 1,
+     "verse": 16,
+     "content": "And I charged your judges at that time, saying, Hear causes between your brethren, and judge rightly between a man and his brother, and the stranger that is with him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "DEU",
+     "chapter": 1,
+     "verse": 17,
+     "content": "You shall not have respect to persons in judgment, you shall judge small and great equally; you shall not shrink from before the person of a man, for the judgment is God's; and whatever matter shall be too hard for you, you⌃ shall bring it to me, and I will hear it.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Deuteronomy 10.14-21",
+   "short_display": "Deut 10.14-21",
+   "passage": [
+    {
+     "book": "DEU",
+     "chapter": 10,
+     "verse": 14,
+     "content": "Behold, the heaven and the heaven of heavens belong to the Lord your God, the earth and all things that are in it.",
+     "paragraph_start": false
+    },
+    {
+     "book": "DEU",
+     "chapter": 10,
+     "verse": 15,
+     "content": "Only the Lord chose your fathers to love them, and he chose out their seed after them, even you, beyond all nations, as at this day.",
+     "paragraph_start": false
+    },
+    {
+     "book": "DEU",
+     "chapter": 10,
+     "verse": 16,
+     "content": "Therefore you⌃ shall circumcise the hardness of your heart, and you⌃ shall not harden your neck.",
+     "paragraph_start": false
+    },
+    {
+     "book": "DEU",
+     "chapter": 10,
+     "verse": 17,
+     "content": "For the Lord your God, he is God of gods, and the Lord of lords, the great, and strong, and terrible God, who does not accept persons, nor will he by any means accept a bribe:",
+     "paragraph_start": false
+    },
+    {
+     "book": "DEU",
+     "chapter": 10,
+     "verse": 18,
+     "content": "executing judgment for the stranger and orphan and widow, and he loves the stranger to give him food and raiment.",
+     "paragraph_start": false
+    },
+    {
+     "book": "DEU",
+     "chapter": 10,
+     "verse": 19,
+     "content": "And you⌃ shall love the stranger; for you⌃ were strangers in the land of Egypt.",
+     "paragraph_start": false
+    },
+    {
+     "book": "DEU",
+     "chapter": 10,
+     "verse": 20,
+     "content": "You shall fear the Lord your God, and serve him, and shall cleave to him, and shall swear by his name.",
+     "paragraph_start": false
+    },
+    {
+     "book": "DEU",
+     "chapter": 10,
+     "verse": 21,
+     "content": "He is your boast, and he is your God, who has wrought in the midst of you these great and glorious things, which your eyes have seen.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "7th Matins Gospel",
+   "book": "John",
+   "description": "",
+   "display": "John 20.1-10",
+   "short_display": "John 20.1-10",
+   "passage": [
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 1,
+     "content": "Now on the first day of the week, Mary Magdalene went early, while it was still dark, to the tomb, and saw that the stone had been taken away from the tomb.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 2,
+     "content": "Therefore she ran and came to Simon Peter and to the other disciple whom Jesus loved, and said to them, “They have taken away the Lord out of the tomb, and we don’t know where they have laid him!”",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 3,
+     "content": "Therefore Peter and the other disciple went out, and they went toward the tomb.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 4,
+     "content": "They both ran together. The other disciple outran Peter and came to the tomb first.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 5,
+     "content": "Stooping and looking in, he saw the linen cloths lying there; yet he didn’t enter in.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 6,
+     "content": "Then Simon Peter came, following him, and entered into the tomb. He saw the linen cloths lying,",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 7,
+     "content": "and the cloth that had been on his head, not lying with the linen cloths, but rolled up in a place by itself.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 8,
+     "content": "So then the other disciple who came first to the tomb also entered in, and he saw and believed.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 9,
+     "content": "For as yet they didn’t know the Scripture, that he must rise from the dead.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 10,
+     "content": "So the disciples went away again to their own homes.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "Sunday before Nativity",
+   "display": "Hebrews 11.9-10, 17-23, 32-40",
+   "short_display": "Heb 11.9-10, 17-23, 32-40",
+   "passage": [
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 9,
+     "content": "By faith he lived as an alien in the land of promise, as in a land not his own, dwelling in tents with Isaac and Jacob, the heirs with him of the same promise.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 10,
+     "content": "For he was looking for the city which has foundations, whose builder and maker is God.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 17,
+     "content": "By faith, Abraham, being tested, offered up Isaac. Yes, he who had gladly received the promises was offering up his only born son,",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 18,
+     "content": "to whom it was said, “Your offspring will be accounted as from Isaac,”",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 19,
+     "content": "concluding that God is able to raise up even from the dead. Figuratively speaking, he also did receive him back from the dead.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 20,
+     "content": "By faith Isaac blessed Jacob and Esau, even concerning things to come.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 21,
+     "content": "By faith Jacob, when he was dying, blessed each of the sons of Joseph, and worshiped, leaning on the top of his staff.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 22,
+     "content": "By faith Joseph, when his end was near, made mention of the departure of the children of Israel, and gave instructions concerning his bones.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 23,
+     "content": "By faith Moses, when he was born, was hidden for three months by his parents, because they saw that he was a beautiful child; and they were not afraid of the king’s commandment.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 32,
+     "content": "What more shall I say? For the time would fail me if I told of Gideon, Barak, Samson, Jephthah, David, Samuel, and the prophets—",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 33,
+     "content": "who through faith subdued kingdoms, worked out righteousness, obtained promises, stopped the mouths of lions,",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 34,
+     "content": "quenched the power of fire, escaped the edge of the sword, from weakness were made strong, grew mighty in war, and caused foreign armies to flee.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 35,
+     "content": "Women received their dead by resurrection. Others were tortured, not accepting their deliverance, that they might obtain a better resurrection.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 36,
+     "content": "Others were tried by mocking and scourging, yes, moreover by bonds and imprisonment.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 37,
+     "content": "They were stoned. They were sawn apart. They were tempted. They were slain with the sword. They went around in sheep skins and in goat skins; being destitute, afflicted, ill-treated—",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 38,
+     "content": "of whom the world was not worthy—wandering in deserts, mountains, caves, and the holes of the earth.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 39,
+     "content": "These all, having been commended for their faith, didn’t receive the promise,",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 40,
+     "content": "God having provided some better thing concerning us, so that apart from us they should not be made perfect.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Matthew",
+   "description": "Sunday before Nativity",
+   "display": "Matthew 1.1-25",
+   "short_display": "Matt 1.1-25",
+   "passage": [
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 1,
+     "content": "The book of the genealogy of Jesus Christ, the son of David, the son of Abraham.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 2,
+     "content": "Abraham became the father of Isaac. Isaac became the father of Jacob. Jacob became the father of Judah and his brothers.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 3,
+     "content": "Judah became the father of Perez and Zerah by Tamar. Perez became the father of Hezron. Hezron became the father of Ram.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 4,
+     "content": "Ram became the father of Amminadab. Amminadab became the father of Nahshon. Nahshon became the father of Salmon.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 5,
+     "content": "Salmon became the father of Boaz by Rahab. Boaz became the father of Obed by Ruth. Obed became the father of Jesse.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 6,
+     "content": "Jesse became the father of King David. David the king became the father of Solomon by her who had been Uriah’s wife.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 7,
+     "content": "Solomon became the father of Rehoboam. Rehoboam became the father of Abijah. Abijah became the father of Asa.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 8,
+     "content": "Asa became the father of Jehoshaphat. Jehoshaphat became the father of Joram. Joram became the father of Uzziah.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 9,
+     "content": "Uzziah became the father of Jotham. Jotham became the father of Ahaz. Ahaz became the father of Hezekiah.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 10,
+     "content": "Hezekiah became the father of Manasseh. Manasseh became the father of Amon. Amon became the father of Josiah.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 11,
+     "content": "Josiah became the father of Jechoniah and his brothers at the time of the exile to Babylon.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 12,
+     "content": "After the exile to Babylon, Jechoniah became the father of Shealtiel. Shealtiel became the father of Zerubbabel.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 13,
+     "content": "Zerubbabel became the father of Abiud. Abiud became the father of Eliakim. Eliakim became the father of Azor.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 14,
+     "content": "Azor became the father of Zadok. Zadok became the father of Achim. Achim became the father of Eliud.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 15,
+     "content": "Eliud became the father of Eleazar. Eleazar became the father of Matthan. Matthan became the father of Jacob.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 16,
+     "content": "Jacob became the father of Joseph, the husband of Mary, from whom was born Jesus, who is called Christ.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 17,
+     "content": "So all the generations from Abraham to David are fourteen generations; from David to the exile to Babylon fourteen generations; and from the carrying away to Babylon to the Christ, fourteen generations.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 18,
+     "content": "Now the birth of Jesus Christ was like this: After his mother, Mary, was engaged to Joseph, before they came together, she was found pregnant by the Holy Spirit.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 19,
+     "content": "Joseph, her husband, being a righteous man, and not willing to make her a public example, intended to put her away secretly.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 20,
+     "content": "But when he thought about these things, behold, an angel of the Lord appeared to him in a dream, saying, “Joseph, son of David, don’t be afraid to take to yourself Mary as your wife, for that which is conceived in her is of the Holy Spirit.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 21,
+     "content": "She shall give birth to a son. You shall name him Jesus, for it is he who shall save his people from their sins.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 22,
+     "content": "Now all this has happened that it might be fulfilled which was spoken by the Lord through the prophet, saying,",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 23,
+     "content": "“Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel,” which is, being interpreted, “God with us.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 24,
+     "content": "Joseph arose from his sleep, and did as the angel of the Lord commanded him, and took his wife to himself;",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 25,
+     "content": "and didn’t know her sexually until she had given birth to her firstborn son. He named him Jesus.",
+     "paragraph_start": false
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Repose of Our Holy Father John of Kronstadt (1908)",
+   "story": "<p>His main commemoration is on October 19.</p>"
+  },
+  {
+   "title": "Hieromartyr Ignatius the Godbearer",
+   "story": "<p>There is a tradition that it was the young boy Ignatius whom Christ took upon his knee to explain to His followers that they must become as children to enter the Kingdom. He knew the holy Apostles personally and, with St Polycarp (February 25) was a disciple of St John the Evangelist. He succeeded Evodus as second Bishop of Antioch, the capital of Syria and at that time one of the largest cities in the world. Here, during the persecutions of Domitian, he strengthened the faithful, brought many pagans to Christ, and prayed that he himself would be granted the crown of martyrdom. His flock called him the Godbearer, a title that he did not refuse, for he said that all Christians after their Baptism are truly Bearers of Christ, clothed in the Holy Spirit.</p>\n<p>When peace was restored to the Church for awhile, the holy Bishop devoted himself to organizing the young Church on strong foundations at a time when the last of the Apostles had only recently passed away. He established the principle that the Grace imparted to the Apostles at Pentecost was handed down to the bishops appointed by them, and so on through the generations: the Apostolic Succession.</p>\n<p>The Emperor Trajan, passing through Syria to make war in Armenia, spent some time in Antioch and initiated a persecution of Christians. Rejoicing that the time of martyrdom had at last arrived, Ignatius presented himself before the Emperor and eloquently declared his faith in Christ.</p>\n<p>“So you are a disciple of the one crucified under Pontius Pilate?” asked the Emperor.</p>\n<p>“I am the disciple of Him who has nailed my sin to the Cross, and has trodden the Devil and his devices underfoot.”</p>\n<p>“Why do you call yourself the Godbearer?”</p>\n<p>“Because I carry the living Christ within me!”</p>\n<p>“Therefore, let the bearer of the Crucified One be taken in chains to Rome, there to be fed to the lions for the amusement of the people.”</p>\n<p>And so it was. During the long and difficult journey to Rome, cruelly mistreated by his guards, the Saint wrote a series of letters to the young churches which remain one of the treasures of the Church. In Smyrna, he was able to meet with his fellow-disciple Polycarp and entrust to him the care of the churches whose shepherd he had been. As Trajan had ordered, in Rome he was taken to the amphitheater and, as the Synaxarion says, “entered the arena as though approaching the holy altar to serve his last Liturgy in the presence of the faithful, who were crowded among pagans on the steps of the amphitheatre.” In a few moments he was completely devoured by the lions, save for a few bones. These were gathered by the faithful and returned to Antioch.</p>\n<p>In his <i>Letter to the Romans,</i> the holy Bishop wrote to some who wished to rescue him from his martyrdom: “I am the wheat of God, and am ground by the teeth of the wild beasts, that I may be found to be the pure bread of God.”</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2026/12/20/?translation=lxx2012-web"
+}

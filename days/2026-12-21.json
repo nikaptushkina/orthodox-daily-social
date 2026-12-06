@@ -1,0 +1,193 @@
+{
+ "pascha_distance": 253,
+ "julian_day_number": 2461396,
+ "year": 2026,
+ "month": 12,
+ "day": 21,
+ "weekday": 1,
+ "tone": 4,
+ "titles": [
+  "Monday of the 30th week after Pentecost"
+ ],
+ "summary_title": "Virgin Martyr Juliana and Companions; Our Holy Father Peter, Metropolitan of Moscow (1326); Saint Procopius of Vyatka, Fool for Christ (1627)",
+ "feast_level": 0,
+ "feast_level_description": "Liturgy",
+ "feasts": null,
+ "fast_level": 5,
+ "fast_level_desc": "Nativity Fast",
+ "fast_exception": 0,
+ "fast_exception_desc": "",
+ "fast_abstentions": [
+  "meat",
+  "fish",
+  "dairy",
+  "eggs",
+  "wine",
+  "oil"
+ ],
+ "saints": [
+  "Virgin Martyr Juliana and Companions",
+  "Themistocles the Martyr of Myra",
+  "Our Holy Father Peter, Metropolitan of Moscow (1326)",
+  "Saint Procopius of Vyatka, Fool for Christ (1627)"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  0,
+  1
+ ],
+ "readings": [
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "Hebrews 8.7-13",
+   "short_display": "Heb 8.7-13",
+   "passage": [
+    {
+     "book": "HEB",
+     "chapter": 8,
+     "verse": 7,
+     "content": "For if that first covenant had been faultless, then no place would have been sought for a second.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 8,
+     "verse": 8,
+     "content": "For finding fault with them, he said, “Behold, the days are coming”, says the Lord, “that I will make a new covenant with the house of Israel and with the house of Judah;",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 8,
+     "verse": 9,
+     "content": "not according to the covenant that I made with their fathers in the day that I took them by the hand to lead them out of the land of Egypt; for they didn’t continue in my covenant, and I disregarded them,” says the Lord.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 8,
+     "verse": 10,
+     "content": "“For this is the covenant that I will make with the house of Israel after those days,” says the Lord: “I will put my laws into their mind; I will also write them on their heart. I will be their God, and they will be my people.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 8,
+     "verse": 11,
+     "content": "They will not teach every man his fellow citizen and every man his brother, saying, ‘Know the Lord,’ for all will know me, from their least to their greatest.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 8,
+     "verse": 12,
+     "content": "For I will be merciful to their unrighteousness. I will remember their sins and lawless deeds no more.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 8,
+     "verse": 13,
+     "content": "In that he says, “A new covenant”, he has made the first obsolete. But that which is becoming obsolete and grows aged is near to vanishing away.",
+     "paragraph_start": true
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Mark",
+   "description": "",
+   "display": "Mark 9.42-10.1",
+   "short_display": "Mark 9.42-10.1",
+   "passage": [
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 42,
+     "content": "“Whoever will cause one of these little ones who believe in me to stumble, it would be better for him if he were thrown into the sea with a millstone hung around his neck.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 43,
+     "content": "If your hand causes you to stumble, cut it off. It is better for you to enter into life maimed, rather than having your two hands to go into Gehenna, into the unquenchable fire,",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 44,
+     "content": "‘where their worm doesn’t die, and the fire is not quenched.’",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 45,
+     "content": "If your foot causes you to stumble, cut it off. It is better for you to enter into life lame, rather than having your two feet to be cast into Gehenna, into the fire that will never be quenched—",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 46,
+     "content": "‘where their worm doesn’t die, and the fire is not quenched.’",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 47,
+     "content": "If your eye causes you to stumble, throw it out. It is better for you to enter into God’s Kingdom with one eye, rather than having two eyes to be cast into the Gehenna of fire,",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 48,
+     "content": "‘where their worm doesn’t die, and the fire is not quenched.’",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 49,
+     "content": "For everyone will be salted with fire, and every sacrifice will be seasoned with salt.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 9,
+     "verse": 50,
+     "content": "Salt is good, but if the salt has lost its saltiness, with what will you season it? Have salt in yourselves, and be at peace with one another.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 10,
+     "verse": 1,
+     "content": "He arose from there and came into the borders of Judea and beyond the Jordan. Multitudes came together to him again. As he usually did, he was again teaching them.",
+     "paragraph_start": true
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Virgin Martyr Juliana and Companions",
+   "story": "<p>She was the daughter of a prominent family in Nicomedia during the reign of the persecutor Maximian (286-305). Her parents betrothed her to a nobleman named Eleusius, but without his knowledge, or that of her parents, she had already committed her life to Christ, and consecrated her virginity to him. To put off her suitor, she told him that she would not marry him until he became Prefect. Eleusius went to work using his fortune to bribe and influence those in power, and succeeded in being appointed Prefect of Nicomedia. When he went to Juliana to claim her as his wife, she was forced to confess herself a Christian, saying that she would never marry him unless he gave up the worship of idols and embraced the faith of Christ. For her confession, she was arrested and taken before the Prefect: Eleusius, her once-ardent suitor. He was now filled with an ardent rage toward her and, when she would not renounce her faith, had her subjected to the most sadistic tortures imaginable. Miraculously, she endured these without harm. Witnessing this wonder, 500 men and 130 women from among the pagans confessed Christ. The enraged Prefect had all of them beheaded immediately, followed by Juliana herself. She was eighteen years old when she won the Martyr’s crown.</p>"
+  },
+  {
+   "title": "Our Holy Father Peter, Metropolitan of Moscow (1326)",
+   "story": "<p>“Saint Peter was born in Volhynia in 1260 and entered a monastery there at the age of thirteen. Making the Ladder of Saint John Climacus his guide in the monastic life, his obedience, meekness and willingness to undertake tasks that were repugnant to his brethren made him beloved of them all. He also painted icons and was the originator of the Muscovite style of Russian iconography. After some years, he left for the small Monastery of the Transfiguration in order to find the quiet favourable to prayer. Saint Maximus, the metropolitan of Kiev (6 Dec.) visited this monastery and was greatly edified by the virtues of Peter, whom he decided should be his successor as head of the Russian Church. He was confirmed in this resolve by an apparition of the Mother of God, and he made the request to the Patriarch of Constantinople on whom the Russian Church depended. In 1325 therefore Saint Peter was consecrated Metropolitan of Kiev, of which the see had been transferred to Vladimir by Saint Maximus, after the sack of Kiev by the Tatars. Peter’s election was confirmed by a Council, but he immediately encountered opposition from the Russian princes, who were vying with one another for influence over the leader of the Church. Peter’s meekness and charity towards his enemies won him their respect; but although conciliatory in all that concerned himself personally, he was nonetheless strict as regards the faith and moral uprightness. He energetically opposed intense Muslim propaganda, and travelled throughout Russia to confirm the faith. He did not hesitate to risk his life for the sake of making peace among the princes and, foreseeing that Russia would reunite around the principality of Moscow, he transferred his Metropolitanate see to that city and began the construction of the renowned Cathedral of the Dormition in the Kremlin. He gave up his soul to God while at prayer on 21 December 1326, and many miracles of healing were wrought at his tomb.” <i>(Synaxarion)</i></p>"
+  },
+  {
+   "title": "Saint Procopius of Vyatka, Fool for Christ (1627)",
+   "story": "<p>“Saint Procopius, the son of devout peasants, first feigned madness to escape a marriage that was being urged on him. He spent his life in the streets half-naked, slept wherever night overtook him and would never accept the shelter of a house. He used signs to make himself understood and never spoke a word, except to his spiritual father, with whom he would converse normally as a man in possession of all his faculties. When he was given an article of clothing, he wore it for a while out of obedience and then give it away to someone poor. When he visited the sick, he set fire to the beds of those who were going to get better, and rolled up in their sheets those who were going to die. He made many predictions, often by means of disconcerting prophetic signs, whose meaning became clear with the event. He spent thirty years in foolishness for Christ and, having foretold his death, fell asleep in peace in 1627.” (<i>Synaxarion</i>)</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2026/12/21/?translation=lxx2012-web"
+}

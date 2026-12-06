@@ -26,7 +26,7 @@
   "page": null
  },
  "Hieromartyr Eleutherius of Illyria and his mother, Martyr Evanthia": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-06",
   "file": null,
   "page": null
  },
@@ -66,7 +66,7 @@
   "page": null
  },
  "Holy Apostles Sosthenes, Apollos, Tychicus and Epaphroditus, Cephas and Caesar": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-06",
   "file": null,
   "page": null
  },
@@ -129,7 +129,7 @@
   "page": "https://en.wikipedia.org/wiki/Barlaam"
  },
  "Holy Martyr Eleutherius the Cubicularius (4th c.)": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-06",
   "file": null,
   "page": null
  },
@@ -162,7 +162,7 @@
   "is_icon": true
  },
  "Holy Martyrs Philemon, Apollonius, Arian and those with them (3rd c.)": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-06",
   "file": null,
   "page": null
  },
@@ -187,7 +187,7 @@
   "page": null
  },
  "Holy Prophet Daniel and Three Holy Youths": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-06",
   "file": null,
   "page": null
  },
@@ -308,7 +308,7 @@
   "is_icon": false
  },
  "Martyrs Thyrsus, Leucis, Callinicus": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-06",
   "file": null,
   "page": null
  },
@@ -326,7 +326,7 @@
   "page": null
  },
  "New Martyr Nicolas Karamos of Smyrna (1657)": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-06",
   "file": null,
   "page": null
  },
@@ -346,7 +346,7 @@
   "page": null
  },
  "Our Father among the Saints Nicholas the Wonderworker, Archbishop of Myra (345)": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-06",
   "file": null,
   "page": null
  },
@@ -366,7 +366,7 @@
   "page": null
  },
  "Our Holy Father Dionysius the New of Zakinthos (1624)": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-06",
   "file": null,
   "page": null
  },
@@ -402,6 +402,14 @@
   "page": "https://en.wikipedia.org/wiki/Nilus_of_Sinai",
   "credit": "Icon: Wikimedia Commons · Public domain",
   "file_page": "https://commons.wikimedia.org/wiki/File:Nil_Postnik.jpg",
+  "is_icon": true
+ },
+ "Our Holy Father Peter, Metropolitan of Moscow (1326)": {
+  "checked": "2026-12-06",
+  "file": "assets/icons/our-holy-father-peter-metropolitan-of-moscow-1326.jpg",
+  "page": "https://en.wikipedia.org/wiki/Peter_of_Moscow",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:PietrodiMosca.jpg",
   "is_icon": true
  },
  "Our Holy Father Philaret, Metropolitan of Moscow (1867)": {
@@ -505,7 +513,7 @@
   "is_icon": true
  },
  "Our Venerable Father Luke the New Stylite (979)": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-06",
   "file": null,
   "page": null
  },
@@ -518,7 +526,7 @@
   "is_icon": false
  },
  "Our Venerable Father Tryphon of Kola, apostle of Laponia (1583), and his disciple the Holy Martyr Jonah (1590)": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-06",
   "file": null,
   "page": null
  },
@@ -604,7 +612,7 @@
   "page": null
  },
  "Saint Nikon the Dry of the Kiev Caves (1101)": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-06",
   "file": null,
   "page": null
  },
@@ -615,6 +623,11 @@
  },
  "Saint Porphyrios of Kavsokalyvia (1991) (Nov. 19 OC)": {
   "checked": "2026-11-30",
+  "file": null,
+  "page": null
+ },
+ "Saint Procopius of Vyatka, Fool for Christ (1627)": {
+  "checked": "2026-12-06",
   "file": null,
   "page": null
  },
@@ -660,7 +673,7 @@
   "page": null
  },
  "St Finian of Clonard (549)": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-06",
   "file": null,
   "page": null
  },
@@ -704,7 +717,7 @@
   "page": "https://en.wikipedia.org/wiki/Joseph_I_of_Constantinople"
  },
  "St Maximus, Metropolitan of Kiev & Vladimir (1305)": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-06",
   "file": null,
   "page": null
  },
@@ -745,7 +758,7 @@
   "is_icon": true
  },
  "St Stephen the New Light (Neolampes) of Constantinople (912)": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-06",
   "file": null,
   "page": null
  },
@@ -760,7 +773,7 @@
   "page": null
  },
  "The Conception of the Most Holy Mother of God": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-06",
   "file": null,
   "page": null
  },
@@ -819,8 +832,13 @@
   "is_icon": true
  },
  "Ven. Patapius of Thebes": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-06",
   "file": null,
   "page": null
+ },
+ "Virgin Martyr Juliana and Companions": {
+  "checked": "2026-12-06",
+  "file": null,
+  "page": "https://en.wikipedia.org/wiki/Saint_Juliana"
  }
 }

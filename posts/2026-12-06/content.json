@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-06",
+ "story": {
+  "date_line": "Sunday · December 6",
+  "title": "St Nicholas the Wonderworker, Abp. of Myra in Lycia",
+  "subtitle": "The Lord’s Day · Tone 2",
+  "commemorating": "27th Sunday after Pentecost",
+  "fasting": "Fish allowed",
+  "readings": [
+   {
+    "label": "Readings of the day",
+    "refs": [
+     "Ephesians 6:10–17",
+     "Luke 17:12–19"
+    ]
+   },
+   {
+    "label": "For St Nicholas",
+    "refs": [
+     "Hebrews 13:17–21",
+     "Luke 6:17–23"
+    ]
+   }
+  ],
+  "accent": "ordinary"
+ },
+ "feed": {
+  "kind": "week_ahead",
+  "accent": "ordinary",
+  "range_line": "December 6 – 12",
+  "rows": [
+   {
+    "day": "Sun 6",
+    "title": "St Nicholas the Wonderworker, Abp. of Myra in Lycia",
+    "fast": "Fish allowed",
+    "fast_kind": "fish"
+   },
+   {
+    "day": "Mon 7",
+    "title": "St Ambrose, Bishop of Milan",
+    "fast": "Strict fast",
+    "fast_kind": "fast"
+   },
+   {
+    "day": "Tue 8",
+    "title": "Ven. Patapius of Thebes",
+    "fast": "Wine and oil allowed",
+    "fast_kind": "fast"
+   },
+   {
+    "day": "Wed 9",
+    "title": "Conception by St Anna of the Theotokos",
+    "fast": "Strict fast",
+    "fast_kind": "fast"
+   },
+   {
+    "day": "Thu 10",
+    "title": "Martyrs Menas, Hermogenes, Eugraphus",
+    "fast": "Wine and oil allowed",
+    "fast_kind": "fast"
+   },
+   {
+    "day": "Fri 11",
+    "title": "Ven. Daniel the Stylite",
+    "fast": "Strict fast",
+    "fast_kind": "fast"
+   },
+   {
+    "day": "Sat 12",
+    "title": "St Spyridon the Wonderworker",
+    "fast": "Fish allowed",
+    "fast_kind": "fish"
+   }
+  ],
+  "banner": "Sunday: St Nicholas the Wonderworker, Abp. of Myra in Lycia",
+  "end": {
+   "kicker": "Coming next",
+   "title": "Sunday of the Forefathers",
+   "date": "Sunday, December 13",
+   "line": "A feast of the Church year.",
+   "accent": "feast"
+  },
+  "caption": "The week ahead, December 6 – 12 (New Calendar): feasts, saints and fasting at a glance.\n\nThis week: St Nicholas the Wonderworker, Abp. of Myra in Lycia on Sunday.\n\nComing next: Sunday of the Forefathers on Sunday, December 13.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #SaintOfTheDay #OrthodoxFeasts"
+ }
+}

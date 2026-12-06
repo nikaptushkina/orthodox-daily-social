@@ -1,0 +1,43 @@
+{
+ "voice": "am_michael",
+ "speed": 0.9,
+ "music": "the-mountain-quiet-documentary.mp3",
+ "total": 80.454,
+ "screens": [
+  {
+   "text": "The reading from the Wisdom of Solomon.",
+   "starts": 1.0,
+   "length": 4.515
+  },
+  {
+   "text": "But the souls of the righteous are in the hand of God, and there shall no torment touch them. In the sight of the unwise they seemed to die: and their departure is taken for misery, And their going from us to be utter destruction: but they are in peace.",
+   "starts": 5.315,
+   "length": 18.299
+  },
+  {
+   "text": "For though they be punished in the sight of men, yet is their hope full of immortality. And having been a little chastised, they shall be greatly rewarded: for God proved them, and found them worthy for himself.",
+   "starts": 23.614,
+   "length": 15.669
+  },
+  {
+   "text": "As gold in the furnace has he tried them, and received them as a burnt offering. And in the time of their visitation they shall shine, and run to and fro like sparks among the stubble.",
+   "starts": 39.283,
+   "length": 14.442
+  },
+  {
+   "text": "They shall judge the nations, and have dominion over the people, and their Lord shall reign for ever.",
+   "starts": 53.724,
+   "length": 8.421
+  },
+  {
+   "text": "They that put their trust in him shall understand the truth: and such as be faithful in love shall abide with him: for grace and mercy is to his saints, and he has care for his elect.",
+   "starts": 62.145,
+   "length": 14.108
+  },
+  {
+   "text": "",
+   "starts": null,
+   "length": 5.0
+  }
+ ]
+}

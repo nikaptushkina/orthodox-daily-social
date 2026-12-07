@@ -1,0 +1,109 @@
+name: Morning clock
+
+# GitHub starts scheduled workflows late, or skips them, when it is busy: the 8:41 am schedule
+# of "Draft the day's posts" was starting around 3 pm, and on some days not at all. A run that
+# another workflow starts begins right away, so this workflow keeps the time itself: it waits
+# until DRAFT_AT (Pacific time), starts "Draft the day's posts", then starts a fresh copy of
+# itself to wait for the next morning. A run may last at most 6 hours, so a long wait is handed
+# over to a fresh run every 5½ hours (as "Publish approved posts" does). In a public repository
+# these runs cost nothing.
+#
+# Only one clock keeps time: when two are running, the newer one takes over and the older one
+# stops quietly. If the clock finds it is past DRAFT_AT and the day was neither drafted nor tried
+# yet (say the clock had stopped), it starts the draft straight away. It tries once a day; if that
+# draft fails, the issue it opens says what to do.
+#
+# Merging a change to this file starts the clock. The schedule below only restarts it if it ever
+# stopped (a cancelled run, say). By hand: Actions > Morning clock > Run workflow.
+# To change the time, edit DRAFT_AT below.
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [".github/workflows/clock.yml"]
+  schedule:
+    - cron: "23 */4 * * *"
+
+permissions:
+  contents: read
+  actions: write   # to start "Draft the day's posts" and the next clock run
+
+jobs:
+  clock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      DRAFT_AT: "08:41"            # Pacific time, all year round
+      ZONE: America/Los_Angeles
+      MAX_WAIT: "19800"            # 5½ hours, in seconds; a run may last 6
+    steps:
+      - name: Wait for the morning, then draft
+        run: |
+          set -euo pipefail
+          repo="$GITHUB_REPOSITORY"
+          me="$GITHUB_RUN_ID"
+          ACTIVE='.status != "completed"'
+
+          # A count from GitHub's API. If GitHub doesn't answer, count none: the clock keeps going
+          # (and drafting is safe to start twice: the draft does nothing for a day already drafted).
+          count() { local n; n=$(gh api "$1" --jq "$2" 2>/dev/null) || n=0; [[ "$n" =~ ^[0-9]+$ ]] || n=0; echo "$n"; }
+          # Clock runs, other than this one, that are queued or running and match $1.
+          clocks() {
+            count "repos/$repo/actions/workflows/clock.yml/runs?per_page=30" \
+              "[.workflow_runs[] | select(.id != $me) | select($ACTIVE) | select($1)] | length"
+          }
+          # A newer clock has taken over: stop quietly.
+          superseded() { [ "$(clocks ".id > $me")" -gt 0 ]; }
+
+          # Is the day $1 still to draft? Not if its branch or folder exists, and not if
+          # "Draft the day's posts" was already started since that morning's DRAFT_AT ($2).
+          due() {
+            gh api "repos/$repo/git/ref/heads/posts/$1" >/dev/null 2>&1 && { echo "$1 is already drafted."; return 1; }
+            gh api "repos/$repo/contents/posts/$1?ref=main" >/dev/null 2>&1 && { echo "$1 is already drafted."; return 1; }
+            since=$(date -u -d "@$2" +%Y-%m-%dT%H:%M:%SZ)
+            n=$(count "repos/$repo/actions/workflows/draft-day.yml/runs?per_page=20" \
+              "[.workflow_runs[] | select(.created_at >= \"$since\")] | length")
+            [ "$n" -eq 0 ] || { echo "Drafting $1 was already started this morning."; return 1; }
+          }
+          draft() {
+            echo "Starting \"Draft the day's posts\" for $1."
+            gh workflow run draft-day.yml --repo "$repo" --ref main
+          }
+          hand_over() {
+            echo "Handing over to a fresh clock run."
+            gh workflow run clock.yml --repo "$repo" --ref main
+          }
+          at() { TZ="$ZONE" date -d "$1 $DRAFT_AT" +%s; }   # DRAFT_AT on day $1, as a timestamp
+          show() { TZ="$ZONE" date -d "@$1" "+%a %b %-d, %-I:%M %p %Z"; }
+
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$(clocks true)" -gt 0 ]; then
+            echo "The clock is already running. Nothing to do."
+            exit 0
+          fi
+
+          today=$(TZ="$ZONE" date +%F)
+          if [ "$(date +%s)" -ge "$(at "$today")" ]; then
+            # Past this morning's time: catch up if the day wasn't drafted or tried.
+            if due "$today" "$(at "$today")"; then draft "$today"; fi
+            next_day=$(TZ="$ZONE" date -d "$today 12:00 +1 day" +%F)
+          else
+            next_day="$today"
+          fi
+          next=$(at "$next_day")
+          wait=$(( next - $(date +%s) ))
+          echo "Next draft: $(show "$next")."
+
+          if [ "$wait" -gt "$MAX_WAIT" ]; then
+            echo "Waiting 5½ hours, then handing over."
+            sleep "$MAX_WAIT"
+            if superseded; then echo "A newer clock has taken over."; exit 0; fi
+            hand_over
+            exit 0
+          fi
+
+          echo "Waiting $(( wait / 60 )) minutes."
+          [ "$wait" -gt 0 ] && sleep "$wait"
+          if superseded; then echo "A newer clock has taken over."; exit 0; fi
+          if due "$next_day" "$next"; then draft "$next_day"; fi
+          hand_over

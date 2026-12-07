@@ -89,7 +89,9 @@ The *Draft the day's posts* workflow does the morning task on GitHub alone. It f
 4. The AI is chosen in `config.json` under `ai`: `"provider": "gemini"` with a Gemini `model` (default `gemini-3.5-flash`, the stable one; a newer or Pro model can be named instead). `anthropic` and `openai` (with any OpenAI-compatible service via `base_url`) work too.
 5. Try it: **Actions → Draft the day's posts → Run workflow**, with tomorrow's date. If the day is already drafted, tick **replace** to redo it.
 
-**When it runs:** every day at 8:41 am Pacific in winter, 9:41 am in summer (GitHub's schedule is in UTC, and its scheduled runs can start a few minutes late). If the day's branch already exists, because the day was already drafted, it does nothing. To change the time, edit the `cron` line in `.github/workflows/draft-day.yml` (UTC: `"41 16 * * *"` is 16:41 UTC).
+**When it runs:** every day at 8:41 am Pacific, all year round, started by the *Morning clock* workflow. GitHub's own schedule proved unreliable for this repository: the 8:41 schedule was starting around 3 pm, and on some days not at all. Runs started by another workflow begin right away, so *Morning clock* keeps the time itself: it waits until 8:41, starts the draft, then starts a fresh copy of itself for the next morning (a run may last 6 hours, so it hands over every 5½ hours; in a public repository this costs nothing). If the clock ever stops, its backup schedule restarts it, and it drafts the day straight away if it's past 8:41 and the day wasn't drafted or tried yet. You can also start it by hand: **Actions → Morning clock → Run workflow**. The old schedule in `draft-day.yml` stays as a second backup; it does nothing when the day is already drafted. To change the time, edit `DRAFT_AT` in `.github/workflows/clock.yml`.
+
+If the day's branch already exists, because the day was already drafted, the draft does nothing.
 
 **Without the key** it still works, with plain templates: captions are simpler, and the saint's life or the feast's meaning is taken word for word from the calendar's write-up. When the write-up is missing or too short, the post asks for one.
 

@@ -1,0 +1,222 @@
+{
+ "pascha_distance": 254,
+ "julian_day_number": 2461397,
+ "year": 2026,
+ "month": 12,
+ "day": 22,
+ "weekday": 2,
+ "tone": 4,
+ "titles": [
+  "Tuesday of the 30th week after Pentecost"
+ ],
+ "summary_title": "Greatmartyr Anastasia and Companions",
+ "feast_level": 0,
+ "feast_level_description": "Liturgy",
+ "feasts": null,
+ "fast_level": 5,
+ "fast_level_desc": "Nativity Fast",
+ "fast_exception": 1,
+ "fast_exception_desc": "Wine and Oil are Allowed",
+ "fast_abstentions": [
+  "meat",
+  "fish",
+  "dairy",
+  "eggs"
+ ],
+ "saints": [
+  "Greatmartyr Anastasia and Companions"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  0,
+  1
+ ],
+ "readings": [
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "Hebrews 9.8-10, 15-23",
+   "short_display": "Heb 9.8-10, 15-23",
+   "passage": [
+    {
+     "book": "HEB",
+     "chapter": 9,
+     "verse": 8,
+     "content": "The Holy Spirit is indicating this, that the way into the Holy Place wasn’t yet revealed while the first tabernacle was still standing.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 9,
+     "verse": 9,
+     "content": "This is a symbol of the present age, where gifts and sacrifices are offered that are incapable, concerning the conscience, of making the worshiper perfect,",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 9,
+     "verse": 10,
+     "content": "being only (with foods and drinks and various washings) fleshly ordinances, imposed until a time of reformation.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 9,
+     "verse": 15,
+     "content": "For this reason he is the mediator of a new covenant, since a death has occurred for the redemption of the transgressions that were under the first covenant, that those who have been called may receive the promise of the eternal inheritance.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 9,
+     "verse": 16,
+     "content": "For where a last will and testament is, there must of necessity be the death of him who made it.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 9,
+     "verse": 17,
+     "content": "For a will is in force where there has been death, for it is never in force while he who made it lives.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 9,
+     "verse": 18,
+     "content": "Therefore even the first covenant has not been dedicated without blood.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 9,
+     "verse": 19,
+     "content": "For when every commandment had been spoken by Moses to all the people according to the law, he took the blood of the calves and the goats, with water and scarlet wool and hyssop, and sprinkled both the book itself and all the people,",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 9,
+     "verse": 20,
+     "content": "saying, “This is the blood of the covenant which God has commanded you.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 9,
+     "verse": 21,
+     "content": "He sprinkled the tabernacle and all the vessels of the ministry in the same way with the blood.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 9,
+     "verse": 22,
+     "content": "According to the law, nearly everything is cleansed with blood, and apart from shedding of blood there is no remission.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 9,
+     "verse": 23,
+     "content": "It was necessary therefore that the copies of the things in the heavens should be cleansed with these, but the heavenly things themselves with better sacrifices than these.",
+     "paragraph_start": true
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Mark",
+   "description": "",
+   "display": "Mark 10.2-12",
+   "short_display": "Mark 10.2-12",
+   "passage": [
+    {
+     "book": "MRK",
+     "chapter": 10,
+     "verse": 2,
+     "content": "Pharisees came to him testing him, and asked him, “Is it lawful for a man to divorce his wife?”",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 10,
+     "verse": 3,
+     "content": "He answered, “What did Moses command you?”",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 10,
+     "verse": 4,
+     "content": "They said, “Moses allowed a certificate of divorce to be written, and to divorce her.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 10,
+     "verse": 5,
+     "content": "But Jesus said to them, “For your hardness of heart, he wrote you this commandment.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 10,
+     "verse": 6,
+     "content": "But from the beginning of the creation, God made them male and female.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 10,
+     "verse": 7,
+     "content": "For this cause a man will leave his father and mother, and will join to his wife,",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 10,
+     "verse": 8,
+     "content": "and the two will become one flesh, so that they are no longer two, but one flesh.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 10,
+     "verse": 9,
+     "content": "What therefore God has joined together, let no man separate.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 10,
+     "verse": 10,
+     "content": "In the house, his disciples asked him again about the same matter.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 10,
+     "verse": 11,
+     "content": "He said to them, “Whoever divorces his wife and marries another commits adultery against her.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 10,
+     "verse": 12,
+     "content": "If a woman herself divorces her husband and marries another, she commits adultery.”",
+     "paragraph_start": false
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Greatmartyr Anastasia and Companions",
+   "story": "<p>She was born in Rome to a wealthy and prominent family. Though her father Pretexatus was a pagan, her mother Fausta instructed her in the things of God. Her father married her against her will to Publius, a prodigal and impious man lacking in Christian or pagan virtue. Anastasia was in the custom of dressing herself as a poor working woman and going out by night to visit and comfort the many Christians in prison (this was the time of Diocletian’s persecution). When Publius discovered this, he was furious that his wife was demeaning herself by consorting with the despised Christians, and had his wife locked in the house with so little food that she came close to death by starvation. She was able to get a letter to her spiritual father Chrysogonus, who was also in prison, and their correspondence helped to sustain her through her ordeal. After three months her husband died in a shipwreck and she regained her freedom. Immediately she redoubled her work for the suffering Christians and their families, devoting all her time and wealth to their comfort and care.</p>\n<p>One day Diocletian declared that all Christians in his prisons should be slain, and his command was carried out in one night. The next day Anastasia came to visit her beloved companions and, learning that all were dead, fell sobbing by the gate, no longer caring to conceal her Christian faith from anyone. Almost immediately she was arrested and brought before the authorities, who subjected her to every form of abuse. One prefect offered to marry her if she would bow to the idols, but to have her tortured to death if she would not. When she was unmoved, he attempted to rape her, but was struck blind and died miserably. She then briefly escaped to Nicaea and found refuge with the pious St Theodota, but was seized again along with Theodota and her children. After further trials and torments Anastasia, Theodota and her children, and others who had been converted to Christ through Anastasia’s example, were executed.</p>\n<p>Saint Anastasia’s relics were taken to Rome, where a church was built in her honor. The relics were later translated to Constantinople and placed in another church bearing her name, where they worked many miracles. Because she has healed many through her prayers from the effects of poisons and potions, she is called Pharmocolytria, “Deliverer from Potions.”</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2026/12/22/?translation=lxx2012-web"
+}

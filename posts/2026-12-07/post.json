@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-07",
+ "calendar": "New Calendar",
+ "tradition": "slavic",
+ "items": [
+  {
+   "id": "story",
+   "type": "STORY",
+   "media": [
+    "story.jpg"
+   ]
+  },
+  {
+   "id": "feed",
+   "type": "CAROUSEL",
+   "media": [
+    "feed-slide-1.jpg",
+    "feed-slide-2.jpg",
+    "feed-slide-3.jpg"
+   ],
+   "caption": "Today (December 7, New Calendar) the Church remembers Saint Ambrose, Bishop of Milan.\n\nBorn in Gaul, Ambrose was serving as Governor in Milan when a child divinely acclaimed him bishop during a contentious election. Though still a catechumen, he accepted God’s will, was baptized, and was elevated to bishop one week later, immediately giving his wealth to the poor.\n\nA spirited defender of Orthodoxy against Arianism, he also boldly defended the Church against secular domination. When Emperor Theodosius ordered a bloody massacre, Saint Ambrose stopped him at the church doors and forbade him entry until the Emperor repented in humility.\n\nSaint Ambrose, pray to God for us.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #SaintOfTheDay #DailyPrayer"
+  }
+ ]
+}

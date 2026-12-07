@@ -5,9 +5,10 @@ name: Draft the day's posts
 # readings (key: the AI_API_KEY secret), builds the images and opens the "Posts for …" pull
 # request. Nothing is posted until you merge it, as always.
 #
-# It runs every morning by itself and does nothing if that day's branch already exists (a day
-# already drafted, by hand or by this workflow). GitHub's schedule is in UTC, so the Pacific
-# time moves by an hour with daylight saving; scheduled runs can also start a few minutes late.
+# The "Morning clock" workflow (clock.yml) starts it every morning at 8:41 am Pacific, because
+# GitHub's own schedule here was starting hours late or not at all. The schedule below stays as
+# a backup. It does nothing if that day's branch already exists (a day already drafted, by hand,
+# by the clock or by this schedule). GitHub's schedule is in UTC.
 # By hand: Actions > Draft the day's posts > Run workflow (any date; tick "replace" to redo a day).
 on:
   schedule:

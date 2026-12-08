@@ -36,7 +36,7 @@
   "page": null
  },
  "Hieromartyr Ignatius the Godbearer": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-08",
   "file": null,
   "page": null
  },
@@ -198,6 +198,11 @@
  },
  "Holy Prophet Habbakuk (Abbacum) (7th c. BC).": {
   "checked": "2026-11-30",
+  "file": null,
+  "page": null
+ },
+ "Holy Ten Martyrs of Crete": {
+  "checked": "2026-12-08",
   "file": null,
   "page": null
  },
@@ -401,6 +406,11 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:LonginusFyodorZubov.jpg",
   "is_icon": true
  },
+ "Our Holy Father Nahum of Ochrid, Wonderworker and Enlightener of the Slavs (ca. 900)": {
+  "checked": "2026-12-08",
+  "file": null,
+  "page": null
+ },
  "Our Holy Father Nilus the Ascetic of Sinai (430)": {
   "checked": "2026-10-28",
   "file": "assets/icons/our-holy-father-nilus-the-ascetic-of-sinai-430.jpg",
@@ -529,6 +539,11 @@
   "credit": "Image: Wikimedia Commons · Public domain",
   "file_page": "https://commons.wikimedia.org/wiki/File:Paisius.jpg",
   "is_icon": false
+ },
+ "Our Venerable Father Paul, Archbishop of Neocaesarea (4th c.)": {
+  "checked": "2026-12-08",
+  "file": null,
+  "page": "https://en.wikipedia.org/wiki/Paul_of_Neocaesarea"
  },
  "Our Venerable Father Tryphon of Kola, apostle of Laponia (1583), and his disciple the Holy Martyr Jonah (1590)": {
   "checked": "2026-12-06",

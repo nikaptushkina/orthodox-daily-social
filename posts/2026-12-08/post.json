@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-08",
+ "calendar": "New Calendar",
+ "tradition": "slavic",
+ "items": [
+  {
+   "id": "story",
+   "type": "STORY",
+   "media": [
+    "story.jpg"
+   ]
+  },
+  {
+   "id": "feed",
+   "type": "CAROUSEL",
+   "media": [
+    "feed-slide-1.jpg",
+    "feed-slide-2.jpg"
+   ],
+   "caption": "Today’s Gospel (Tuesday, December 8, New Calendar): Luke 21:12–19, on endurance in persecutions.\n\n“By your endurance you will win your lives.”\n\nChrist warns His disciples that they will be persecuted, brought before kings, and betrayed by relatives and friends for His name’s sake, but promises to give them a mouth and wisdom that no adversary can withstand.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #GospelOfTheDay #DailyPrayer #Scripture"
+  }
+ ]
+}

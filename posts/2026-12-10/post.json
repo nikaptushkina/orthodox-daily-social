@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-10",
+ "calendar": "New Calendar",
+ "tradition": "slavic",
+ "items": [
+  {
+   "id": "story",
+   "type": "STORY",
+   "media": [
+    "story.jpg"
+   ]
+  },
+  {
+   "id": "feed",
+   "type": "CAROUSEL",
+   "media": [
+    "feed-slide-1.jpg",
+    "feed-slide-2.jpg",
+    "feed-slide-3.jpg"
+   ],
+   "caption": "Today (December 10, New Calendar) the Church remembers Martyrs Menas, Hermogenes, Eugraphus.\n\nMenas was an Athenian, a courtier of the Emperor Maximinus, and a secret Christian. Once there was an outbreak of civil unrest in Alexandria, brought about by various political factions, and by the increasing success of Christian missionaries in turning the Alexandrian people from the idols. The Emperor sent Menas to reconcile the parties and settle the dispute.\n\nHoly Martyrs Menas, Hermogenes, Eugraphus, pray to God for us.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #SaintOfTheDay #DailyPrayer"
+  }
+ ]
+}

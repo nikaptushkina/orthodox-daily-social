@@ -12,6 +12,14 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Philemon_and_Apphia.jpg",
   "is_icon": true
  },
+ "Eve of the Nativity of Christ": {
+  "checked": "2026-12-09",
+  "file": "assets/icons/eve-of-the-nativity-of-christ.jpg",
+  "page": "https://en.wikipedia.org/wiki/Saint_John's_Eve",
+  "credit": "Image: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Les_feux_de_la_Saint-Jean_en_Bretagne_(Le_Petit_Journal_1-07-1893).jpg",
+  "is_icon": false
+ },
  "Great Martyr Mercurius (ca. 259)": {
   "checked": "2026-11-09",
   "file": "assets/icons/great-martyr-mercurius-ca-259.jpg",
@@ -31,7 +39,7 @@
   "page": null
  },
  "Hieromartyr Eleutherius of Illyria and his mother, Martyr Evanthia": {
-  "checked": "2026-12-06",
+  "checked": "2026-12-09",
   "file": null,
   "page": null
  },
@@ -134,7 +142,7 @@
   "page": "https://en.wikipedia.org/wiki/Barlaam"
  },
  "Holy Martyr Eleutherius the Cubicularius (4th c.)": {
-  "checked": "2026-12-06",
+  "checked": "2026-12-09",
   "file": null,
   "page": null
  },
@@ -167,7 +175,7 @@
   "is_icon": true
  },
  "Holy Martyrs Philemon, Apollonius, Arian and those with them (3rd c.)": {
-  "checked": "2026-12-06",
+  "checked": "2026-12-09",
   "file": null,
   "page": null
  },
@@ -192,7 +200,7 @@
   "page": null
  },
  "Holy Prophet Daniel and Three Holy Youths": {
-  "checked": "2026-12-06",
+  "checked": "2026-12-09",
   "file": null,
   "page": null
  },
@@ -218,6 +226,11 @@
   "checked": "2026-11-03",
   "file": null,
   "page": null
+ },
+ "Holy Virgin and Martyr Eugenia and her companions (ca. 190)": {
+  "checked": "2026-12-09",
+  "file": null,
+  "page": "https://en.wikipedia.org/wiki/Saint_Eugenia"
  },
  "Holy, Glorious and Great Martyr Demetrius the Outpourer of Myrrh (306)": {
   "checked": "2026-10-25",
@@ -318,7 +331,7 @@
   "is_icon": false
  },
  "Martyrs Thyrsus, Leucis, Callinicus": {
-  "checked": "2026-12-06",
+  "checked": "2026-12-09",
   "file": null,
   "page": null
  },
@@ -376,7 +389,7 @@
   "page": null
  },
  "Our Holy Father Dionysius the New of Zakinthos (1624)": {
-  "checked": "2026-12-06",
+  "checked": "2026-12-09",
   "file": null,
   "page": null
  },
@@ -528,7 +541,7 @@
   "is_icon": true
  },
  "Our Venerable Father Luke the New Stylite (979)": {
-  "checked": "2026-12-06",
+  "checked": "2026-12-09",
   "file": null,
   "page": null
  },
@@ -546,7 +559,7 @@
   "page": "https://en.wikipedia.org/wiki/Paul_of_Neocaesarea"
  },
  "Our Venerable Father Tryphon of Kola, apostle of Laponia (1583), and his disciple the Holy Martyr Jonah (1590)": {
-  "checked": "2026-12-06",
+  "checked": "2026-12-09",
   "file": null,
   "page": null
  },
@@ -632,7 +645,7 @@
   "page": null
  },
  "Saint Nikon the Dry of the Kiev Caves (1101)": {
-  "checked": "2026-12-06",
+  "checked": "2026-12-09",
   "file": null,
   "page": null
  },
@@ -647,7 +660,7 @@
   "page": null
  },
  "Saint Procopius of Vyatka, Fool for Christ (1627)": {
-  "checked": "2026-12-06",
+  "checked": "2026-12-09",
   "file": null,
   "page": null
  },
@@ -693,7 +706,7 @@
   "page": null
  },
  "St Finian of Clonard (549)": {
-  "checked": "2026-12-06",
+  "checked": "2026-12-09",
   "file": null,
   "page": null
  },
@@ -778,7 +791,7 @@
   "is_icon": true
  },
  "St Stephen the New Light (Neolampes) of Constantinople (912)": {
-  "checked": "2026-12-06",
+  "checked": "2026-12-09",
   "file": null,
   "page": null
  },
@@ -793,7 +806,7 @@
   "page": null
  },
  "The Conception of the Most Holy Mother of God": {
-  "checked": "2026-12-06",
+  "checked": "2026-12-09",
   "file": null,
   "page": null
  },
@@ -857,7 +870,7 @@
   "page": null
  },
  "Virgin Martyr Juliana and Companions": {
-  "checked": "2026-12-06",
+  "checked": "2026-12-09",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Saint_Juliana"
  }

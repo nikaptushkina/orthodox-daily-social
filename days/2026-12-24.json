@@ -1,0 +1,1720 @@
+{
+ "pascha_distance": 256,
+ "julian_day_number": 2461399,
+ "year": 2026,
+ "month": 12,
+ "day": 24,
+ "weekday": 4,
+ "tone": 4,
+ "titles": [
+  "Thursday of the 30th week after Pentecost"
+ ],
+ "summary_title": "Eve of Nativity",
+ "feast_level": 0,
+ "feast_level_description": "Liturgy",
+ "feasts": [
+  "Eve of Nativity"
+ ],
+ "fast_level": 5,
+ "fast_level_desc": "Nativity Fast",
+ "fast_exception": 9,
+ "fast_exception_desc": "Strict Fast",
+ "fast_abstentions": [
+  "meat",
+  "fish",
+  "dairy",
+  "eggs",
+  "wine",
+  "oil"
+ ],
+ "saints": [
+  "Eve of the Nativity of Christ",
+  "Holy Virgin and Martyr Eugenia and her companions (ca. 190)"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  1,
+  5
+ ],
+ "readings": [
+  {
+   "source": "1st Hour, Prophecy",
+   "book": "OT",
+   "description": "",
+   "display": "Micah 5.2-4",
+   "short_display": "Micah 5.2-4",
+   "passage": [
+    {
+     "book": "MIC",
+     "chapter": 5,
+     "verse": 2,
+     "content": "And you, Bethleem, house of Ephratha, are few in number to be reckoned among the thousands of Juda; yet out of you shall one come forth to me, to be a ruler of Israel; and his goings forth were from the beginning, even from eternity.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MIC",
+     "chapter": 5,
+     "verse": 3,
+     "content": "Therefore shall he appoint them to wait till the time of her that travails: she shall bring forth, and then the remnant of their brethren shall return to the children of Israel.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MIC",
+     "chapter": 5,
+     "verse": 4,
+     "content": "And the Lord shall stand, and see, and feed his flock with power, and they shall dwell in the glory of the name of the Lord their God: for now shall they be magnified to the ends of the earth.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "1st Hour, Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "Hebrews 1.1-12",
+   "short_display": "Heb 1.1-12",
+   "passage": [
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 1,
+     "content": "God, having in the past spoken to the fathers through the prophets at many times and in various ways,",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 2,
+     "content": "has at the end of these days spoken to us by his Son, whom he appointed heir of all things, through whom also he made the worlds.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 3,
+     "content": "His Son is the radiance of his glory, the very image of his substance, and upholding all things by the word of his power, who, when he had by himself purified us of our sins, sat down on the right hand of the Majesty on high,",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 4,
+     "content": "having become as much better than the angels as the more excellent name he has inherited is better than theirs.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 5,
+     "content": "For to which of the angels did he say at any time, “You are my Son. Today I have become your father?” and again, “I will be to him a Father, and he will be to me a Son?”",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 6,
+     "content": "When he again brings in the firstborn into the world he says, “Let all the angels of God worship him.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 7,
+     "content": "Of the angels he says, “He makes his angels winds, and his servants a flame of fire.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 8,
+     "content": "But of the Son he says, “Your throne, O God, is forever and ever. The scepter of uprightness is the scepter of your Kingdom.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 9,
+     "content": "You have loved righteousness and hated iniquity; therefore God, your God, has anointed you with the oil of gladness above your fellows.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 10,
+     "content": "And, “You, Lord, in the beginning, laid the foundation of the earth. The heavens are the works of your hands.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 11,
+     "content": "They will perish, but you continue. They all will grow old like a garment does.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 12,
+     "content": "You will roll them up like a mantle, and they will be changed; but you are the same. Your years won’t fail.”",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "1st Hour, Gospel",
+   "book": "Matthew",
+   "description": "",
+   "display": "Matthew 1.18-25",
+   "short_display": "Matt 1.18-25",
+   "passage": [
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 18,
+     "content": "Now the birth of Jesus Christ was like this: After his mother, Mary, was engaged to Joseph, before they came together, she was found pregnant by the Holy Spirit.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 19,
+     "content": "Joseph, her husband, being a righteous man, and not willing to make her a public example, intended to put her away secretly.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 20,
+     "content": "But when he thought about these things, behold, an angel of the Lord appeared to him in a dream, saying, “Joseph, son of David, don’t be afraid to take to yourself Mary as your wife, for that which is conceived in her is of the Holy Spirit.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 21,
+     "content": "She shall give birth to a son. You shall name him Jesus, for it is he who shall save his people from their sins.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 22,
+     "content": "Now all this has happened that it might be fulfilled which was spoken by the Lord through the prophet, saying,",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 23,
+     "content": "“Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel,” which is, being interpreted, “God with us.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 24,
+     "content": "Joseph arose from his sleep, and did as the angel of the Lord commanded him, and took his wife to himself;",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 1,
+     "verse": 25,
+     "content": "and didn’t know her sexually until she had given birth to her firstborn son. He named him Jesus.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "3rd Hour, Prophecy",
+   "book": "OT",
+   "description": "",
+   "display": "Jeremiah (Baruch 3.35-4.4)",
+   "short_display": "Baruch 3.35-4.4",
+   "passage": [
+    {
+     "book": "BAR",
+     "chapter": 3,
+     "verse": 35,
+     "content": "This is our God, and there shall none other be accounted of in comparison of him",
+     "paragraph_start": false
+    },
+    {
+     "book": "BAR",
+     "chapter": 3,
+     "verse": 36,
+     "content": "He has found out all the way of knowledge, and has given it to Jacob his servant, and to Israel his beloved.",
+     "paragraph_start": false
+    },
+    {
+     "book": "BAR",
+     "chapter": 3,
+     "verse": 37,
+     "content": "Afterward did he show himself upon earth, and conversed with men.",
+     "paragraph_start": false
+    },
+    {
+     "book": "BAR",
+     "chapter": 4,
+     "verse": 1,
+     "content": "This is the book of the commandments of God, and the law that endures for ever: all they that keep it shall come to life; but such as leave it shall die.",
+     "paragraph_start": true
+    },
+    {
+     "book": "BAR",
+     "chapter": 4,
+     "verse": 2,
+     "content": "Turn you, O Jacob, and take hold of it: walk in the presence of the light thereof, that you may be illuminated.",
+     "paragraph_start": false
+    },
+    {
+     "book": "BAR",
+     "chapter": 4,
+     "verse": 3,
+     "content": "Give not your honor to another, nor the things that are profitable to you to a strange nation.",
+     "paragraph_start": false
+    },
+    {
+     "book": "BAR",
+     "chapter": 4,
+     "verse": 4,
+     "content": "O Israel, happy are we: for things that are pleasing to God are made known to us.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "3rd Hour, Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "Galatians 3.23-29",
+   "short_display": "Gal 3.23-29",
+   "passage": [
+    {
+     "book": "GAL",
+     "chapter": 3,
+     "verse": 23,
+     "content": "But before faith came, we were kept in custody under the law, confined for the faith which should afterwards be revealed.",
+     "paragraph_start": true
+    },
+    {
+     "book": "GAL",
+     "chapter": 3,
+     "verse": 24,
+     "content": "So that the law has become our tutor to bring us to Christ, that we might be justified by faith.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GAL",
+     "chapter": 3,
+     "verse": 25,
+     "content": "But now that faith has come, we are no longer under a tutor.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GAL",
+     "chapter": 3,
+     "verse": 26,
+     "content": "For you are all children of God, through faith in Christ Jesus.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GAL",
+     "chapter": 3,
+     "verse": 27,
+     "content": "For as many of you as were baptized into Christ have put on Christ.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GAL",
+     "chapter": 3,
+     "verse": 28,
+     "content": "There is neither Jew nor Greek, there is neither slave nor free man, there is neither male nor female; for you are all one in Christ Jesus.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GAL",
+     "chapter": 3,
+     "verse": 29,
+     "content": "If you are Christ’s, then you are Abraham’s offspring and heirs according to promise.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "3rd Hour, Gospel",
+   "book": "Luke",
+   "description": "",
+   "display": "Luke 2.1-20",
+   "short_display": "Luke 2.1-20",
+   "passage": [
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 1,
+     "content": "Now in those days, a decree went out from Caesar Augustus that all the world should be enrolled.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 2,
+     "content": "This was the first enrollment made when Quirinius was governor of Syria.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 3,
+     "content": "All went to enroll themselves, everyone to his own city.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 4,
+     "content": "Joseph also went up from Galilee, out of the city of Nazareth, into Judea, to David’s city, which is called Bethlehem, because he was of the house and family of David,",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 5,
+     "content": "to enroll himself with Mary, who was pledged to be married to him as wife, being pregnant.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 6,
+     "content": "While they were there, the day had come for her to give birth.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 7,
+     "content": "She gave birth to her firstborn son. She wrapped him in bands of cloth and laid him in a feeding trough, because there was no room for them in the inn.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 8,
+     "content": "There were shepherds in the same country staying in the field, and keeping watch by night over their flock.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 9,
+     "content": "Behold, an angel of the Lord stood by them, and the glory of the Lord shone around them, and they were terrified.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 10,
+     "content": "The angel said to them, “Don’t be afraid, for behold, I bring you good news of great joy which will be to all the people.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 11,
+     "content": "For there is born to you today, in David’s city, a Savior, who is Christ the Lord.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 12,
+     "content": "This is the sign to you: you will find a baby wrapped in strips of cloth, lying in a feeding trough.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 13,
+     "content": "Suddenly, there was with the angel a multitude of the heavenly army praising God and saying,",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 14,
+     "content": "“Glory to God in the highest, on earth peace, good will toward men.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 15,
+     "content": "When the angels went away from them into the sky, the shepherds said to one another, “Let’s go to Bethlehem, now, and see this thing that has happened, which the Lord has made known to us.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 16,
+     "content": "They came with haste and found both Mary and Joseph, and the baby was lying in the feeding trough.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 17,
+     "content": "When they saw it, they publicized widely the saying which was spoken to them about this child.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 18,
+     "content": "All who heard it wondered at the things which were spoken to them by the shepherds.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 19,
+     "content": "But Mary kept all these sayings, pondering them in her heart.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 20,
+     "content": "The shepherds returned, glorifying and praising God for all the things that they had heard and seen, just as it was told them.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "6th Hour, Prophecy",
+   "book": "OT",
+   "description": "",
+   "display": "Isaiah 7.10-16; 8.1-4, 9-10",
+   "short_display": "Isa 7.10-16; 8.1-4, 9-10",
+   "passage": [
+    {
+     "book": "ISA",
+     "chapter": 7,
+     "verse": 10,
+     "content": "And the Lord again spoke to Achaz, saying,",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 7,
+     "verse": 11,
+     "content": "Ask for yourself a sign of the Lord your God, in the depth or in the height.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 7,
+     "verse": 12,
+     "content": "And Achaz said, I will not ask, neither will I tempt the Lord.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 7,
+     "verse": 13,
+     "content": "And he said, Hear you⌃ now, O house of David; is it a little thing for you to contend with men? and how do you⌃ contend against the Lord?",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 7,
+     "verse": 14,
+     "content": "Therefore the Lord himself shall give you a sign; behold, a virgin shall conceive in the womb, and shall bring forth a son, and you shall call his name Emmanuel.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 7,
+     "verse": 15,
+     "content": "Butter and honey shall he eat, before he knows either to prefer evil or choose the good.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 7,
+     "verse": 16,
+     "content": "For before the child shall know good or evil, he refuses evil, to choose the good; and the land shall be forsaken which you are afraid of because of the two kings.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 8,
+     "verse": 1,
+     "content": "And the Lord said to me, Take to yourself a volume of a great new book, and write in it with a man's pen concerning the making a rapid plunder of spoils; for it is near at hand.",
+     "paragraph_start": true
+    },
+    {
+     "book": "ISA",
+     "chapter": 8,
+     "verse": 2,
+     "content": "And make me witnesses of faithful men, Urias, and Zacharias the son of Barachias.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 8,
+     "verse": 3,
+     "content": "And I went in to the prophetess; and she conceived, and bore a son. And the Lord said to me, Call his name, Spoil quickly, plunder speedily.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 8,
+     "verse": 4,
+     "content": "For before the child shall know how to call his father or his mother, one shall take the power of Damascus and the spoils of Samaria before the king of the Assyrians.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 8,
+     "verse": 9,
+     "content": "Know, you⌃ Gentiles, and be conquered; listen you⌃, even to the extremity of the earth: be conquered, after you⌃ strengthened yourselves; for even if you⌃ should again strengthen yourselves, you⌃ shall again be conquered.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 8,
+     "verse": 10,
+     "content": "And whatever counsel you⌃ shall take, the Lord shall bring it to nothing; and whatever word you⌃ shall speak, it shall not stand among you: for God is with us.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "6th Hour, Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "Hebrews 1.10-2.3",
+   "short_display": "Heb 1.10-2.3",
+   "passage": [
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 10,
+     "content": "And, “You, Lord, in the beginning, laid the foundation of the earth. The heavens are the works of your hands.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 11,
+     "content": "They will perish, but you continue. They all will grow old like a garment does.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 12,
+     "content": "You will roll them up like a mantle, and they will be changed; but you are the same. Your years won’t fail.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 13,
+     "content": "But which of the angels has he told at any time, “Sit at my right hand, until I make your enemies the footstool of your feet?”",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 14,
+     "content": "Aren’t they all serving spirits, sent out to do service for the sake of those who will inherit salvation?",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 2,
+     "verse": 1,
+     "content": "Therefore we ought to pay greater attention to the things that were heard, lest perhaps we drift away.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 2,
+     "verse": 2,
+     "content": "For if the word spoken through angels proved steadfast, and every transgression and disobedience received a just penalty,",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 2,
+     "verse": 3,
+     "content": "how will we escape if we neglect so great a salvation—which at the first having been spoken through the Lord, was confirmed to us by those who heard,",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "6th Hour, Gospel",
+   "book": "Matthew",
+   "description": "",
+   "display": "Matthew 2.1-12",
+   "short_display": "Matt 2.1-12",
+   "passage": [
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 1,
+     "content": "Now when Jesus was born in Bethlehem of Judea in the days of King Herod, behold, wise men from the east came to Jerusalem, saying,",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 2,
+     "content": "“Where is he who is born King of the Jews? For we saw his star in the east, and have come to worship him.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 3,
+     "content": "When King Herod heard it, he was troubled, and all Jerusalem with him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 4,
+     "content": "Gathering together all the chief priests and scribes of the people, he asked them where the Christ would be born.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 5,
+     "content": "They said to him, “In Bethlehem of Judea, for this is written through the prophet,",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 6,
+     "content": "‘You Bethlehem, land of Judah, are in no way least among the princes of Judah; for out of you shall come a governor who shall shepherd my people, Israel.’”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 7,
+     "content": "Then Herod secretly called the wise men, and learned from them exactly what time the star appeared.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 8,
+     "content": "He sent them to Bethlehem, and said, “Go and search diligently for the young child. When you have found him, bring me word, so that I also may come and worship him.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 9,
+     "content": "They, having heard the king, went their way; and behold, the star, which they saw in the east, went before them until it came and stood over where the young child was.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 10,
+     "content": "When they saw the star, they rejoiced with exceedingly great joy.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 11,
+     "content": "They came into the house and saw the young child with Mary, his mother, and they fell down and worshiped him. Opening their treasures, they offered to him gifts: gold, frankincense, and myrrh.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 12,
+     "content": "Being warned in a dream not to return to Herod, they went back to their own country another way.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "9th Hour, Prophecy",
+   "book": "OT",
+   "description": "",
+   "display": "Isaiah 9.6-7",
+   "short_display": "Isa 9.6-7",
+   "passage": [
+    {
+     "book": "ISA",
+     "chapter": 9,
+     "verse": 6,
+     "content": "For a child is born to us, and a son is given to us, whose government is upon his shoulder: and his name is called the Messenger of great counsel: for I will bring peace upon the princes, and health to him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 9,
+     "verse": 7,
+     "content": "His government shall be great, and of his peace there is no end: it shall be upon the throne of David, and upon his kingdom, to establish it, and to support it with judgment and with righteousness, from henceforth and forever. The seal of the Lord of hosts shall perform this.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "9th Hour, Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "Hebrews 2.11-18",
+   "short_display": "Heb 2.11-18",
+   "passage": [
+    {
+     "book": "HEB",
+     "chapter": 2,
+     "verse": 11,
+     "content": "For both he who sanctifies and those who are sanctified are all from one, for which cause he is not ashamed to call them brothers,",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 2,
+     "verse": 12,
+     "content": "saying, “I will declare your name to my brothers. Among the congregation I will sing your praise.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 2,
+     "verse": 13,
+     "content": "Again, “I will put my trust in him.” Again, “Behold, here I am with the children whom God has given me.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 2,
+     "verse": 14,
+     "content": "Since then the children have shared in flesh and blood, he also himself in the same way partook of the same, that through death he might bring to nothing him who had the power of death, that is, the devil,",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 2,
+     "verse": 15,
+     "content": "and might deliver all of them who through fear of death were all their lifetime subject to bondage.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 2,
+     "verse": 16,
+     "content": "For most certainly, he doesn’t give help to angels, but he gives help to the offspring of Abraham.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 2,
+     "verse": 17,
+     "content": "Therefore he was obligated in all things to be made like his brothers, that he might become a merciful and faithful high priest in things pertaining to God, to make atonement for the sins of the people.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 2,
+     "verse": 18,
+     "content": "For in that he himself has suffered being tempted, he is able to help those who are tempted.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "9th Hour, Gospel",
+   "book": "Matthew",
+   "description": "",
+   "display": "Matthew 2.13-23",
+   "short_display": "Matt 2.13-23",
+   "passage": [
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 13,
+     "content": "Now when they had departed, behold, an angel of the Lord appeared to Joseph in a dream, saying, “Arise and take the young child and his mother, and flee into Egypt, and stay there until I tell you, for Herod will seek the young child to destroy him.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 14,
+     "content": "He arose and took the young child and his mother by night and departed into Egypt,",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 15,
+     "content": "and was there until the death of Herod, that it might be fulfilled which was spoken by the Lord through the prophet, saying, “Out of Egypt I called my son.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 16,
+     "content": "Then Herod, when he saw that he was mocked by the wise men, was exceedingly angry, and sent out and killed all the male children who were in Bethlehem and in all the surrounding countryside, from two years old and under, according to the exact time which he had learned from the wise men.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 17,
+     "content": "Then that which was spoken by Jeremiah the prophet was fulfilled, saying,",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 18,
+     "content": "“A voice was heard in Ramah, lamentation, weeping and great mourning, Rachel weeping for her children; she wouldn’t be comforted, because they are no more.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 19,
+     "content": "But when Herod was dead, behold, an angel of the Lord appeared in a dream to Joseph in Egypt, saying,",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 20,
+     "content": "“Arise and take the young child and his mother, and go into the land of Israel, for those who sought the young child’s life are dead.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 21,
+     "content": "He arose and took the young child and his mother, and came into the land of Israel.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 22,
+     "content": "But when he heard that Archelaus was reigning over Judea in the place of his father, Herod, he was afraid to go there. Being warned in a dream, he withdrew into the region of Galilee,",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 23,
+     "content": "and came and lived in a city called Nazareth; that it might be fulfilled which was spoken through the prophets that he will be called a Nazarene.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Genesis 1.1-13",
+   "short_display": "Gen 1.1-13",
+   "passage": [
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 1,
+     "content": "In the beginning God made the heaven and the earth.",
+     "paragraph_start": true
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 2,
+     "content": "But the earth was unsightly and unfurnished, and darkness was over the deep, and the Spirit of God moved over the water.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 3,
+     "content": "And God said, Let there be light, and there was light.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 4,
+     "content": "And God saw the light that it was good, and God divided between the light and the darkness.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 5,
+     "content": "And God called the light Day, and the darkness he called Night, and there was evening and there was morning, the first day.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 6,
+     "content": "And God said, Let there be a firmament in the midst of the water, and let it be a division between water and water, and it was so.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 7,
+     "content": "And God made the firmament, and God divided between the water which was under the firmament and the water which was above the firmament.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 8,
+     "content": "And God called the firmament Heaven, and God saw that it was good, and there was evening and there was morning, the second day.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 9,
+     "content": "And God said, Let the water which is under the heaven be collected into one place, and let the dry land appear, and it was so. And the water which was under the heaven was collected into its places, and the dry land appeared.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 10,
+     "content": "And God called the dry land Earth, and the gatherings of the waters he called Seas, and God saw that it was good.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 11,
+     "content": "And God said, Let the earth bring forth the herb of grass bearing seed according to its kind and according to its likeness, and the fruit tree bearing fruit whose seed is in it, according to its kind on the earth, and it was so.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 12,
+     "content": "And the earth brought forth the herb of grass bearing seed according to its kind and according to its likeness, and the fruit tree bearing fruit whose seed is in it, according to its kind on the earth, and God saw that it was good.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 13,
+     "content": "And there was evening and there was morning, the third day.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Numbers 24.2-3, 5-9, 17-18",
+   "short_display": "Num 24.2-3, 5-9, 17-18",
+   "passage": [
+    {
+     "book": "NUM",
+     "chapter": 24,
+     "verse": 2,
+     "content": "And Balaam lifted up his eyes, and sees Israel encamped by their tribes; and the Spirit of God came upon him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "NUM",
+     "chapter": 24,
+     "verse": 3,
+     "content": "And he took up his parable and said, Balaam son of Beor says, the man who sees truly says,",
+     "paragraph_start": false
+    },
+    {
+     "book": "NUM",
+     "chapter": 24,
+     "verse": 5,
+     "content": "How goodly are your habitations, Jacob, and your tents, Israel!",
+     "paragraph_start": false
+    },
+    {
+     "book": "NUM",
+     "chapter": 24,
+     "verse": 6,
+     "content": "as shady groves, and as gardens by a river, and as tents which God pitched, and as cedars by the waters.",
+     "paragraph_start": false
+    },
+    {
+     "book": "NUM",
+     "chapter": 24,
+     "verse": 7,
+     "content": "There shall come a man out of his seed, and he shall rule over many nations; and the kingdom of Gog shall be exalted, and his kingdom shall be increased.",
+     "paragraph_start": false
+    },
+    {
+     "book": "NUM",
+     "chapter": 24,
+     "verse": 8,
+     "content": "God led him out of Egypt; he has as it were the glory of a unicorn: he shall consume the nations of his enemies, and he shall drain their marrow, and with his darts he shall shoot through the enemy.",
+     "paragraph_start": false
+    },
+    {
+     "book": "NUM",
+     "chapter": 24,
+     "verse": 9,
+     "content": "He lay down, he rested as a lion, and as a young lion; who shall stir him up? they that bless you are blessed, and they that curse you are cursed.",
+     "paragraph_start": false
+    },
+    {
+     "book": "NUM",
+     "chapter": 24,
+     "verse": 17,
+     "content": "I will point to him, but not now; I bless him, but he draws not near: a star shall rise out of Jacob, a man shall spring out of Israel; and shall crush the princes of Moab, and shall spoil all the sons of Seth.",
+     "paragraph_start": false
+    },
+    {
+     "book": "NUM",
+     "chapter": 24,
+     "verse": 18,
+     "content": "And Edom shall be an inheritance, and Esau his enemy shall be an inheritance of Israel, and Israel wrought valiantly.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Micah 4.6-7; 5.2-4",
+   "short_display": "Micah 4.6-7; 5.2-4",
+   "passage": [
+    {
+     "book": "MIC",
+     "chapter": 4,
+     "verse": 6,
+     "content": "In that day, says the Lord, I will gather her that is bruised, and will receive her that is cast out, and those whom I rejected.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MIC",
+     "chapter": 4,
+     "verse": 7,
+     "content": "And I will make her that was bruised a remnant, and her that was rejected a mighty nation: and the Lord shall reign over them in mount Sion from henceforth, even for ever.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MIC",
+     "chapter": 5,
+     "verse": 2,
+     "content": "And you, Bethleem, house of Ephratha, are few in number to be reckoned among the thousands of Juda; yet out of you shall one come forth to me, to be a ruler of Israel; and his goings forth were from the beginning, even from eternity.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MIC",
+     "chapter": 5,
+     "verse": 3,
+     "content": "Therefore shall he appoint them to wait till the time of her that travails: she shall bring forth, and then the remnant of their brethren shall return to the children of Israel.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MIC",
+     "chapter": 5,
+     "verse": 4,
+     "content": "And the Lord shall stand, and see, and feed his flock with power, and they shall dwell in the glory of the name of the Lord their God: for now shall they be magnified to the ends of the earth.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Isaiah 11.1-10",
+   "short_display": "Isa 11.1-10",
+   "passage": [
+    {
+     "book": "ISA",
+     "chapter": 11,
+     "verse": 1,
+     "content": "And there shall come forth a rod out of the root of Jesse, and a blossom shall come up from his root:",
+     "paragraph_start": true
+    },
+    {
+     "book": "ISA",
+     "chapter": 11,
+     "verse": 2,
+     "content": "and the Spirit of God shall rest upon him, the spirit of wisdom and understanding, the spirit of counsel and strength, the spirit of knowledge and godliness shall fill him;",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 11,
+     "verse": 3,
+     "content": "the spirit of the fear of God. He shall not judge according to appearance, nor reprove according to report:",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 11,
+     "verse": 4,
+     "content": "but he shall judge the cause of the lowly, and shall reprove the lowly of the earth: and he shall strike the earth with the word of his mouth, and with the breath of his lips shall he destroy the ungodly one.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 11,
+     "verse": 5,
+     "content": "And he shall have his loins girded with righteousness, and his sides clothed with truth.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 11,
+     "verse": 6,
+     "content": "And the wolf shall feed with the lamb, and the leopard shall lie down with the kid; and the young calf and bull and lion shall feed together; and a little child shall lead them.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 11,
+     "verse": 7,
+     "content": "And the ox and bear shall feed together; and their young shall be together: and the lion shall eat straw like the ox.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 11,
+     "verse": 8,
+     "content": "And an infant shall put his hand on the holes of asps, and on the nest of young asps.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 11,
+     "verse": 9,
+     "content": "And they shall not hurt, nor shall they at all be able to destroy any one on my holy mountain: for the whole world is filled with the knowledge of the Lord, as much water covers the seas.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 11,
+     "verse": 10,
+     "content": "And in that day there shall be a root of Jesse, and he that shall arise to rule over the Gentiles; in him shall the Gentiles trust, and his rest shall be glorious.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Jeremiah (Baruch 3.35-4.4)",
+   "short_display": "Baruch 3.35-4.4",
+   "passage": [
+    {
+     "book": "BAR",
+     "chapter": 3,
+     "verse": 35,
+     "content": "This is our God, and there shall none other be accounted of in comparison of him",
+     "paragraph_start": false
+    },
+    {
+     "book": "BAR",
+     "chapter": 3,
+     "verse": 36,
+     "content": "He has found out all the way of knowledge, and has given it to Jacob his servant, and to Israel his beloved.",
+     "paragraph_start": false
+    },
+    {
+     "book": "BAR",
+     "chapter": 3,
+     "verse": 37,
+     "content": "Afterward did he show himself upon earth, and conversed with men.",
+     "paragraph_start": false
+    },
+    {
+     "book": "BAR",
+     "chapter": 4,
+     "verse": 1,
+     "content": "This is the book of the commandments of God, and the law that endures for ever: all they that keep it shall come to life; but such as leave it shall die.",
+     "paragraph_start": true
+    },
+    {
+     "book": "BAR",
+     "chapter": 4,
+     "verse": 2,
+     "content": "Turn you, O Jacob, and take hold of it: walk in the presence of the light thereof, that you may be illuminated.",
+     "paragraph_start": false
+    },
+    {
+     "book": "BAR",
+     "chapter": 4,
+     "verse": 3,
+     "content": "Give not your honor to another, nor the things that are profitable to you to a strange nation.",
+     "paragraph_start": false
+    },
+    {
+     "book": "BAR",
+     "chapter": 4,
+     "verse": 4,
+     "content": "O Israel, happy are we: for things that are pleasing to God are made known to us.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Daniel 2.31-36, 44-45",
+   "short_display": "Daniel 2.31-36, 44-45",
+   "passage": [
+    {
+     "book": "DAN",
+     "chapter": 2,
+     "verse": 31,
+     "content": "You, O king, saw, and behold an image: that image was great, and the appearance of it excellent, standing before your face; and the form of it was terrible.",
+     "paragraph_start": false
+    },
+    {
+     "book": "DAN",
+     "chapter": 2,
+     "verse": 32,
+     "content": "It was an image, the head of which was of fine gold, its hands and breast and arms of silver, its belly and thighs of brass,",
+     "paragraph_start": false
+    },
+    {
+     "book": "DAN",
+     "chapter": 2,
+     "verse": 33,
+     "content": "its legs of iron, its feet, part of iron and part of earthenware.",
+     "paragraph_start": false
+    },
+    {
+     "book": "DAN",
+     "chapter": 2,
+     "verse": 34,
+     "content": "You saw until a stone was cut out of a mountain without hands, and it struck the image upon its feet of iron and earthenware, and utterly reduced them to powder.",
+     "paragraph_start": false
+    },
+    {
+     "book": "DAN",
+     "chapter": 2,
+     "verse": 35,
+     "content": "Then once for all the earthenware, the iron, the brass, the silver, the gold, were ground to powder, and became as chaff from the summer threshing floor; and the violence of the wind carried them away, and no place was found for them: and the stone which had struck the image became a great mountain, and filled all the earth.",
+     "paragraph_start": false
+    },
+    {
+     "book": "DAN",
+     "chapter": 2,
+     "verse": 36,
+     "content": "This is the dream; and we will tell the interpretation thereof before the king.",
+     "paragraph_start": false
+    },
+    {
+     "book": "DAN",
+     "chapter": 2,
+     "verse": 44,
+     "content": "And in the days of those kings the God of heaven shall set up a kingdom which shall never be destroyed: and his kingdom shall not be left to another people, but it shall beat to pieces and grind to powder all other kingdoms, and it shall stand for ever.",
+     "paragraph_start": false
+    },
+    {
+     "book": "DAN",
+     "chapter": 2,
+     "verse": 45,
+     "content": "Whereas you saw that a stone was cut out of a mountain without hands, and it beat to pieces the earthenware, the iron, the brass, the silver, the gold; the great God has made known to the king what must happen hereafter: and the dream is true, and the interpretation thereof sure.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Isaiah 9.6-7",
+   "short_display": "Isa 9.6-7",
+   "passage": [
+    {
+     "book": "ISA",
+     "chapter": 9,
+     "verse": 6,
+     "content": "For a child is born to us, and a son is given to us, whose government is upon his shoulder: and his name is called the Messenger of great counsel: for I will bring peace upon the princes, and health to him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 9,
+     "verse": 7,
+     "content": "His government shall be great, and of his peace there is no end: it shall be upon the throne of David, and upon his kingdom, to establish it, and to support it with judgment and with righteousness, from henceforth and forever. The seal of the Lord of hosts shall perform this.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Isaiah 7.10-16; 8.1-4, 9-10",
+   "short_display": "Isa 7.10-16; 8.1-4, 9-10",
+   "passage": [
+    {
+     "book": "ISA",
+     "chapter": 7,
+     "verse": 10,
+     "content": "And the Lord again spoke to Achaz, saying,",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 7,
+     "verse": 11,
+     "content": "Ask for yourself a sign of the Lord your God, in the depth or in the height.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 7,
+     "verse": 12,
+     "content": "And Achaz said, I will not ask, neither will I tempt the Lord.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 7,
+     "verse": 13,
+     "content": "And he said, Hear you⌃ now, O house of David; is it a little thing for you to contend with men? and how do you⌃ contend against the Lord?",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 7,
+     "verse": 14,
+     "content": "Therefore the Lord himself shall give you a sign; behold, a virgin shall conceive in the womb, and shall bring forth a son, and you shall call his name Emmanuel.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 7,
+     "verse": 15,
+     "content": "Butter and honey shall he eat, before he knows either to prefer evil or choose the good.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 7,
+     "verse": 16,
+     "content": "For before the child shall know good or evil, he refuses evil, to choose the good; and the land shall be forsaken which you are afraid of because of the two kings.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 8,
+     "verse": 1,
+     "content": "And the Lord said to me, Take to yourself a volume of a great new book, and write in it with a man's pen concerning the making a rapid plunder of spoils; for it is near at hand.",
+     "paragraph_start": true
+    },
+    {
+     "book": "ISA",
+     "chapter": 8,
+     "verse": 2,
+     "content": "And make me witnesses of faithful men, Urias, and Zacharias the son of Barachias.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 8,
+     "verse": 3,
+     "content": "And I went in to the prophetess; and she conceived, and bore a son. And the Lord said to me, Call his name, Spoil quickly, plunder speedily.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 8,
+     "verse": 4,
+     "content": "For before the child shall know how to call his father or his mother, one shall take the power of Damascus and the spoils of Samaria before the king of the Assyrians.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 8,
+     "verse": 9,
+     "content": "Know, you⌃ Gentiles, and be conquered; listen you⌃, even to the extremity of the earth: be conquered, after you⌃ strengthened yourselves; for even if you⌃ should again strengthen yourselves, you⌃ shall again be conquered.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 8,
+     "verse": 10,
+     "content": "And whatever counsel you⌃ shall take, the Lord shall bring it to nothing; and whatever word you⌃ shall speak, it shall not stand among you: for God is with us.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "Eve of Nativity",
+   "display": "Hebrews 1.1-12",
+   "short_display": "Heb 1.1-12",
+   "passage": [
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 1,
+     "content": "God, having in the past spoken to the fathers through the prophets at many times and in various ways,",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 2,
+     "content": "has at the end of these days spoken to us by his Son, whom he appointed heir of all things, through whom also he made the worlds.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 3,
+     "content": "His Son is the radiance of his glory, the very image of his substance, and upholding all things by the word of his power, who, when he had by himself purified us of our sins, sat down on the right hand of the Majesty on high,",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 4,
+     "content": "having become as much better than the angels as the more excellent name he has inherited is better than theirs.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 5,
+     "content": "For to which of the angels did he say at any time, “You are my Son. Today I have become your father?” and again, “I will be to him a Father, and he will be to me a Son?”",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 6,
+     "content": "When he again brings in the firstborn into the world he says, “Let all the angels of God worship him.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 7,
+     "content": "Of the angels he says, “He makes his angels winds, and his servants a flame of fire.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 8,
+     "content": "But of the Son he says, “Your throne, O God, is forever and ever. The scepter of uprightness is the scepter of your Kingdom.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 9,
+     "content": "You have loved righteousness and hated iniquity; therefore God, your God, has anointed you with the oil of gladness above your fellows.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 10,
+     "content": "And, “You, Lord, in the beginning, laid the foundation of the earth. The heavens are the works of your hands.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 11,
+     "content": "They will perish, but you continue. They all will grow old like a garment does.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 1,
+     "verse": 12,
+     "content": "You will roll them up like a mantle, and they will be changed; but you are the same. Your years won’t fail.”",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Luke",
+   "description": "Eve of Nativity",
+   "display": "Luke 2.1-20",
+   "short_display": "Luke 2.1-20",
+   "passage": [
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 1,
+     "content": "Now in those days, a decree went out from Caesar Augustus that all the world should be enrolled.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 2,
+     "content": "This was the first enrollment made when Quirinius was governor of Syria.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 3,
+     "content": "All went to enroll themselves, everyone to his own city.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 4,
+     "content": "Joseph also went up from Galilee, out of the city of Nazareth, into Judea, to David’s city, which is called Bethlehem, because he was of the house and family of David,",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 5,
+     "content": "to enroll himself with Mary, who was pledged to be married to him as wife, being pregnant.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 6,
+     "content": "While they were there, the day had come for her to give birth.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 7,
+     "content": "She gave birth to her firstborn son. She wrapped him in bands of cloth and laid him in a feeding trough, because there was no room for them in the inn.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 8,
+     "content": "There were shepherds in the same country staying in the field, and keeping watch by night over their flock.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 9,
+     "content": "Behold, an angel of the Lord stood by them, and the glory of the Lord shone around them, and they were terrified.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 10,
+     "content": "The angel said to them, “Don’t be afraid, for behold, I bring you good news of great joy which will be to all the people.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 11,
+     "content": "For there is born to you today, in David’s city, a Savior, who is Christ the Lord.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 12,
+     "content": "This is the sign to you: you will find a baby wrapped in strips of cloth, lying in a feeding trough.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 13,
+     "content": "Suddenly, there was with the angel a multitude of the heavenly army praising God and saying,",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 14,
+     "content": "“Glory to God in the highest, on earth peace, good will toward men.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 15,
+     "content": "When the angels went away from them into the sky, the shepherds said to one another, “Let’s go to Bethlehem, now, and see this thing that has happened, which the Lord has made known to us.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 16,
+     "content": "They came with haste and found both Mary and Joseph, and the baby was lying in the feeding trough.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 17,
+     "content": "When they saw it, they publicized widely the saying which was spoken to them about this child.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 18,
+     "content": "All who heard it wondered at the things which were spoken to them by the shepherds.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 19,
+     "content": "But Mary kept all these sayings, pondering them in her heart.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 20,
+     "content": "The shepherds returned, glorifying and praising God for all the things that they had heard and seen, just as it was told them.",
+     "paragraph_start": false
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Eve of the Nativity of Christ",
+   "story": "<p>A strict fast is kept today.</p>"
+  },
+  {
+   "title": "Holy Virgin and Martyr Eugenia and her companions (ca. 190)",
+   "story": "<p>“This Martyr was the daughter of most distinguished and noble parents named Philip and Claudia. Philip, a Prefect of Rome, moved to Alexandria with his family. In Alexandria, Eugenia had the occasion to learn the Christian Faith, in particular when she encountered the Epistles of Saint Paul, the reading of which filled her with compunction and showed her clearly the vanity of the world. Secretly taking two of her servants, Protas and Hyacinth, she departed from Alexandria by night. Disguised as a man, she called herself Eugene [Eugenios -ed.] while pretending to be a eunuch, and departed with her servants and took up the monastic life in a monastery of men. Her parents mourned for her, but could not find her. After Saint Eugenia had laboured for some time in the monastic life, a certain woman named Melanthia, thinking Eugene to be a monk, conceived lust and constrained Eugenia to comply with her desire; when Eugenia refused, Melanthia slandered Eugenia to the Prefect as having done insult to her honour. Eugenia was brought before the Prefect, her own father Philip, and revealed to him both that she was innocent of the accusations, and that she was his own daughter. Through this, Philip became a Christian; he was afterwards beheaded at Alexandria. Eugenia was taken back to Rome with Protas and Hyacinth. All three of them ended their life in martyrdom in the years of Commodus, who reigned from 180 to 192.” <i>(Great Horologion)</i></p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2026/12/24/?translation=lxx2012-web"
+}

@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-09",
+ "calendar": "New Calendar",
+ "tradition": "slavic",
+ "items": [
+  {
+   "id": "story",
+   "type": "STORY",
+   "media": [
+    "story.jpg"
+   ]
+  },
+  {
+   "id": "reel",
+   "type": "REEL",
+   "media": [
+    "reel.mp4"
+   ],
+   "cover": "reel-cover.jpg",
+   "caption": "A psalm to pray this Wednesday (December 9, New Calendar): Psalm 6, verses 1–10.\n\n“Pity me, O Lord; for I am weak: heal me, O Lord; for my bones are vexed.”\n\n“The Lord has listened to my petition; the Lord has accepted my prayer.”\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #Psalms #DailyPrayer #Scripture",
+   "duration": 88.183,
+   "audio": "am_michael at 0.9 with music"
+  }
+ ]
+}

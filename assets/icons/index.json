@@ -29,7 +29,7 @@
   "is_icon": true
  },
  "Greatmartyr Anastasia and Companions": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-10",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Saint_Anastasia"
  },
@@ -49,7 +49,7 @@
   "page": null
  },
  "Hieromartyr Juvenaly, Protomartyr of America": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-10",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Juvenaly_of_Alaska"
  },
@@ -92,7 +92,7 @@
   "is_icon": true
  },
  "Holy Empress and Wonderworker Theophano (893)": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-10",
   "file": null,
   "page": null
  },
@@ -290,7 +290,7 @@
   "page": null
  },
  "Martyrs Eustratius, Auxentius, Eugene, Mardarius, and Orestes at Sebaste": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-10",
   "file": null,
   "page": null
  },
@@ -305,7 +305,7 @@
   "page": null
  },
  "Martyrs Menas, Hermogenes, Eugraphus": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-10",
   "file": null,
   "page": null
  },
@@ -817,6 +817,24 @@
  },
  "The Martyrs of Africa, who suffered during the Vandal persecution (429 and following)": {
   "checked": "2026-12-07",
+  "file": null,
+  "page": null
+ },
+ "The Nativity according to the Flesh of our Lord, God and Savior Jesus Christ": {
+  "checked": "2026-12-10",
+  "file": "assets/icons/the-nativity-according-to-the-flesh-of-our-lord-god-and-savior-jesus-christ.jpg",
+  "page": "https://en.wikipedia.org/wiki/Nativity_of_Jesus",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Russian_nativity_icon.jpg",
+  "is_icon": true
+ },
+ "The Shepherds who saw the Lord": {
+  "checked": "2026-12-10",
+  "file": null,
+  "page": null
+ },
+ "The Veneration of the Magi": {
+  "checked": "2026-12-10",
   "file": null,
   "page": null
  },

@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-11",
+ "calendar": "New Calendar",
+ "tradition": "slavic",
+ "items": [
+  {
+   "id": "story",
+   "type": "STORY",
+   "media": [
+    "story.jpg"
+   ]
+  },
+  {
+   "id": "feed",
+   "type": "CAROUSEL",
+   "media": [
+    "feed-slide-1.jpg",
+    "feed-slide-2.jpg",
+    "feed-slide-3.jpg"
+   ],
+   "caption": "Coming on Sunday, December 13: Sunday of the Forefathers (New Calendar).\n\nKept within the Nativity Fast, the feast is celebrated with an All-night Vigil on the eve, and fish, wine and oil are allowed. The Epistle and Gospel readings are Colossians 3:4–11 and Luke 14:16–24.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #OrthodoxFeasts #DailyPrayer"
+  }
+ ]
+}

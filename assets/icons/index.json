@@ -43,8 +43,16 @@
   "file": null,
   "page": null
  },
+ "Hieromartyr Euthymius of Sardis": {
+  "checked": "2026-12-11",
+  "file": "assets/icons/hieromartyr-euthymius-of-sardis.jpg",
+  "page": "https://en.wikipedia.org/wiki/Euthymius_of_Sardis",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:%D0%88%D0%B5%D0%B2%D1%82%D0%B8%D0%BC%D0%B8%D1%98%D0%B5_%D0%98%D1%81%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA.jpg",
+  "is_icon": true
+ },
  "Hieromartyr Ignatius the Godbearer": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-11",
   "file": null,
   "page": null
  },
@@ -210,7 +218,7 @@
   "page": null
  },
  "Holy Ten Martyrs of Crete": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-11",
   "file": null,
   "page": null
  },
@@ -388,6 +396,11 @@
   "file": null,
   "page": null
  },
+ "Our Holy Father Constantine of Synnada (7th c.)": {
+  "checked": "2026-12-11",
+  "file": null,
+  "page": null
+ },
  "Our Holy Father Dionysius the New of Zakinthos (1624)": {
   "checked": "2026-12-09",
   "file": null,
@@ -420,7 +433,7 @@
   "is_icon": true
  },
  "Our Holy Father Nahum of Ochrid, Wonderworker and Enlightener of the Slavs (ca. 900)": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-11",
   "file": null,
   "page": null
  },
@@ -554,7 +567,7 @@
   "is_icon": false
  },
  "Our Venerable Father Paul, Archbishop of Neocaesarea (4th c.)": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-11",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Paul_of_Neocaesarea"
  },
@@ -805,6 +818,11 @@
   "file": null,
   "page": null
  },
+ "Synaxis of the Most Holy Theotokos.": {
+  "checked": "2026-12-11",
+  "file": null,
+  "page": null
+ },
  "The Conception of the Most Holy Mother of God": {
   "checked": "2026-12-09",
   "file": null,
@@ -814,6 +832,14 @@
   "checked": "2026-11-21",
   "file": null,
   "page": null
+ },
+ "The Flight into Egypt of the Holy Family": {
+  "checked": "2026-12-11",
+  "file": "assets/icons/the-flight-into-egypt-of-the-holy-family.jpg",
+  "page": "https://en.wikipedia.org/wiki/Flight_into_Egypt",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Flight_into_Egypt_(12_Sinai).jpg",
+  "is_icon": true
  },
  "The Martyrs of Africa, who suffered during the Vandal persecution (429 and following)": {
   "checked": "2026-12-07",

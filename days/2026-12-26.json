@@ -1,0 +1,315 @@
+{
+ "pascha_distance": 258,
+ "julian_day_number": 2461401,
+ "year": 2026,
+ "month": 12,
+ "day": 26,
+ "weekday": 6,
+ "tone": 4,
+ "titles": [
+  "Saturday of the 30th week after Pentecost"
+ ],
+ "summary_title": "Saturday after Nativity; Synaxis of the Most-Holy Theotokos",
+ "feast_level": 3,
+ "feast_level_description": "Red squigg (doxology typikon symbol)",
+ "feasts": [
+  "Saturday after Nativity",
+  "Synaxis of the Most-Holy Theotokos"
+ ],
+ "fast_level": 0,
+ "fast_level_desc": "No Fast",
+ "fast_exception": 11,
+ "fast_exception_desc": "Fast Free",
+ "fast_abstentions": [],
+ "saints": [
+  "Hieromartyr Euthymius of Sardis",
+  "The Flight into Egypt of the Holy Family",
+  "Our Holy Father Constantine of Synnada (7th c.)"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  0,
+  2
+ ],
+ "readings": [
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "Saturday after Nativity",
+   "display": "1 Timothy 6.11-16",
+   "short_display": "1 Tim 6.11-16",
+   "passage": [
+    {
+     "book": "1TI",
+     "chapter": 6,
+     "verse": 11,
+     "content": "But you, man of God, flee these things, and follow after righteousness, godliness, faith, love, perseverance, and gentleness.",
+     "paragraph_start": true
+    },
+    {
+     "book": "1TI",
+     "chapter": 6,
+     "verse": 12,
+     "content": "Fight the good fight of faith. Take hold of the eternal life to which you were called, and you confessed the good confession in the sight of many witnesses.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1TI",
+     "chapter": 6,
+     "verse": 13,
+     "content": "I command you before God who gives life to all things, and before Christ Jesus who before Pontius Pilate testified the good confession,",
+     "paragraph_start": false
+    },
+    {
+     "book": "1TI",
+     "chapter": 6,
+     "verse": 14,
+     "content": "that you keep the commandment without spot, blameless until the appearing of our Lord Jesus Christ,",
+     "paragraph_start": false
+    },
+    {
+     "book": "1TI",
+     "chapter": 6,
+     "verse": 15,
+     "content": "which at the right time he will show, who is the blessed and only Ruler, the King of kings and Lord of lords.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1TI",
+     "chapter": 6,
+     "verse": 16,
+     "content": "He alone has immortality, dwelling in unapproachable light, whom no man has seen nor can see, to whom be honor and eternal power. Amen.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "Theotokos",
+   "display": "Hebrews 2.11-18",
+   "short_display": "Heb 2.11-18",
+   "passage": [
+    {
+     "book": "HEB",
+     "chapter": 2,
+     "verse": 11,
+     "content": "For both he who sanctifies and those who are sanctified are all from one, for which cause he is not ashamed to call them brothers,",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 2,
+     "verse": 12,
+     "content": "saying, “I will declare your name to my brothers. Among the congregation I will sing your praise.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 2,
+     "verse": 13,
+     "content": "Again, “I will put my trust in him.” Again, “Behold, here I am with the children whom God has given me.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 2,
+     "verse": 14,
+     "content": "Since then the children have shared in flesh and blood, he also himself in the same way partook of the same, that through death he might bring to nothing him who had the power of death, that is, the devil,",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 2,
+     "verse": 15,
+     "content": "and might deliver all of them who through fear of death were all their lifetime subject to bondage.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 2,
+     "verse": 16,
+     "content": "For most certainly, he doesn’t give help to angels, but he gives help to the offspring of Abraham.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 2,
+     "verse": 17,
+     "content": "Therefore he was obligated in all things to be made like his brothers, that he might become a merciful and faithful high priest in things pertaining to God, to make atonement for the sins of the people.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 2,
+     "verse": 18,
+     "content": "For in that he himself has suffered being tempted, he is able to help those who are tempted.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Matthew",
+   "description": "Saturday after Nativity",
+   "display": "Matthew 12.15-21",
+   "short_display": "Matt 12.15-21",
+   "passage": [
+    {
+     "book": "MAT",
+     "chapter": 12,
+     "verse": 15,
+     "content": "Jesus, perceiving that, withdrew from there. Great multitudes followed him; and he healed them all,",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 12,
+     "verse": 16,
+     "content": "and commanded them that they should not make him known,",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 12,
+     "verse": 17,
+     "content": "that it might be fulfilled which was spoken through Isaiah the prophet, saying,",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 12,
+     "verse": 18,
+     "content": "“Behold, my servant whom I have chosen, my beloved in whom my soul is well pleased. I will put my Spirit on him. He will proclaim justice to the nations.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 12,
+     "verse": 19,
+     "content": "He will not strive, nor shout, neither will anyone hear his voice in the streets.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 12,
+     "verse": 20,
+     "content": "He won’t break a bruised reed. He won’t quench a smoking flax, until he leads justice to victory.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 12,
+     "verse": 21,
+     "content": "In his name, the nations will hope.”",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Matthew",
+   "description": "Theotokos",
+   "display": "Matthew 2.13-23",
+   "short_display": "Matt 2.13-23",
+   "passage": [
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 13,
+     "content": "Now when they had departed, behold, an angel of the Lord appeared to Joseph in a dream, saying, “Arise and take the young child and his mother, and flee into Egypt, and stay there until I tell you, for Herod will seek the young child to destroy him.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 14,
+     "content": "He arose and took the young child and his mother by night and departed into Egypt,",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 15,
+     "content": "and was there until the death of Herod, that it might be fulfilled which was spoken by the Lord through the prophet, saying, “Out of Egypt I called my son.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 16,
+     "content": "Then Herod, when he saw that he was mocked by the wise men, was exceedingly angry, and sent out and killed all the male children who were in Bethlehem and in all the surrounding countryside, from two years old and under, according to the exact time which he had learned from the wise men.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 17,
+     "content": "Then that which was spoken by Jeremiah the prophet was fulfilled, saying,",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 18,
+     "content": "“A voice was heard in Ramah, lamentation, weeping and great mourning, Rachel weeping for her children; she wouldn’t be comforted, because they are no more.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 19,
+     "content": "But when Herod was dead, behold, an angel of the Lord appeared in a dream to Joseph in Egypt, saying,",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 20,
+     "content": "“Arise and take the young child and his mother, and go into the land of Israel, for those who sought the young child’s life are dead.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 21,
+     "content": "He arose and took the young child and his mother, and came into the land of Israel.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 22,
+     "content": "But when he heard that Archelaus was reigning over Judea in the place of his father, Herod, he was afraid to go there. Being warned in a dream, he withdrew into the region of Galilee,",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 23,
+     "content": "and came and lived in a city called Nazareth; that it might be fulfilled which was spoken through the prophets that he will be called a Nazarene.",
+     "paragraph_start": false
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Synaxis of the Most Holy Theotokos.",
+   "story": "<p>“Yesterday, together with the Angels, the Magi and the Shepherds, we offered our worship to God made man, and born a little child for our Salvation; and today we rightly pay homage to His Mother, the All Holy Virgin Mary. The Church sets her before us in the cave beside her Son as the new Eve, the first and pre-eminent representative of the renewed human race, chosen and prepared by God throughout all generations, for the fulfilment of the Great Mystery of His Incarnation.” <i>(Synaxarion)</i></p>\n<p>Here we follow the pattern of most major Feasts: on the day following feast , we honor those who also played a part in the accomplishment of God’s plan.</p>"
+  },
+  {
+   "title": "Hieromartyr Euthymius of Sardis",
+   "story": "<p>Bishop Euthymius was one of those assembled at the Seventh Ecumenical Council in Nicaea in 787; it was he who formulated the Council’s official declaration on veneration of the holy icons. During the reign of Nicephorus I (802-811),Euthymius’ enemies made false accusations against him that led to his being deposed and exiled for several years. He was called back to Constantinople by the iconoclast Emperor Leo the Armenian (813-820), who sought his support in attacking the icons; but Euthymius refused, and was exiled once more. On Leo’s death, he was summoned before another iconoclast Emperor, Michael II (820-829), who in turn asked the Saint’s support in his blasphemous campaign against the icons. The holy bishop not only refused, but cried out ‘Let anyone who does not worship Our Lord Jesus Christ represented in image according to His humanity, be anathema!’ The enraged Emperor exiled him again (his third exile), imprisoning him in a foul dungeon at the far east of the Black Sea for three years. He was then summoned to appear before his third Emperor in succession, the iconoclast Theophilus (829-42). For holding firm in the Faith once delivered to the saints, the holy bishop was mercilessly flogged with rods, then with the sinews of oxen until his body swelled up ‘like a wineskin.’ He was then thrown into a dungeon where, after eight days in terrible pain, he gave up his soul to God.</p>\n<p>The Saint’s precious relics worked many miracles, and were venerated in Constantinople until the City’s fall in 1453, when they were taken to Cherson in the Crimea, then to Chilea near Chalcedon. When most of the Greeks were expelled from Asia Minor in 1922, the people of Chilea brought the Saint’s skull to Greece, where a church was built in his honor in Pireus; the holy relic may be venerated there today.</p>"
+  },
+  {
+   "title": "The Flight into Egypt of the Holy Family",
+   "story": "<p>See Matthew ch. 2. Though St Matthew’s account may leave the impression that the flight into Egypt was almost immediate, it would have been at least forty days after Christ’s birth, following His Presentation in the Temple (Luke ch. 2). Christ, his holy Mother and his adoptive father St Joseph probably remained in Egypt for several years, until the death of Herod the Great.</p>\n<p>St Nikolai Velimirovic (in the <i>Prologue</i>) relates the following tale: the holy family, fleeing into Egypt, were accosted by robbers, one of whom, seeing the Christ Child, was amazed at his supernatural beauty and said ‘If God were to take human flesh Himself, He would not be more beautiful than this child!’. The robber told his companions to take nothing from the family. In gratitude the Mother of God told him ‘This Child will reward you richly for having spared Him today.’ Thirty years later it was this robber who was crucified at Christ’s right hand, and was granted to hear the words ‘Today shalt thou be with Me in Paradise.’</p>"
+  },
+  {
+   "title": "Our Holy Father Constantine of Synnada (7th c.)",
+   "story": "<p>His parents were Jews living at Synnada in Phrygia. One day when he was nine years old, he saw a Christian merchant make the sign of the Cross in the marketplace; and in imitation, without understanding its meaning, he began to make the sign. This became a habit with him, and he began to imitate other practices of the Christians around him, still without any understanding of the Christian faith. But by the power of the Cross, the grace of Christ began to grow in him secretly. He began to hear a voice within him revealing some of the mysteries of Christianity, and he began to be filled with a fervent love for the Savior.</p>\n<p>After the death of his mother, he fled his home town to escape an arranged marriage, and came in time to a monastery in Nicaea. He told his story to the abbot, who baptized him, giving him the name of Constantine. When the sign of the Cross was made on his head at baptism, a cross appeared visibly on his forehead, where it remained for the rest of his life.</p>\n<p>The holy Constantine devoted the rest of his days to the ascetical life, excelling in every virtue. It is said that a delighful scent would fill any place that he went, and that church doors would open spontaneously at his approach. He comforted many by healing their ailments through his prayers, and was granted the gift of discerning the secrets of hearts. After living for some time in Nicaea, he travelled to Mt Olympus in Bithynia where he lived as a hermit. Seeing that there were many Jews living in that area, he strove for a time to preach the Gospel to them, but was unable to win many of his former brethren to faith in Christ. He foretold the date of his death eight years beforehand. His final words to his disciples were ‘The Lord is coming to invite me to the feast of Joy.’ He then died, and a fragrant scent filled his cell. His relics gave off a healing myrrh for many years.</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2026/12/26/?translation=lxx2012-web"
+}

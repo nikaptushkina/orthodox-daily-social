@@ -1,0 +1,53 @@
+{
+ "voice": "am_michael",
+ "speed": 0.9,
+ "music": "the-mountain-quiet-documentary.mp3",
+ "total": 117.254,
+ "screens": [
+  {
+   "text": "The reading from the Holy Gospel according to Saint Luke.",
+   "starts": 1.0,
+   "length": 5.931
+  },
+  {
+   "text": "He said, “What is God’s Kingdom like? To what shall I compare it? It is like a grain of mustard seed which a man took and put in his own garden. It grew and became a large tree, and the birds of the sky live in its branches.”",
+   "starts": 6.731,
+   "length": 17.947
+  },
+  {
+   "text": "Again he said, “To what shall I compare God’s Kingdom? It is like yeast, which a woman took and hid in three measures of flour, until it was all leavened.”",
+   "starts": 24.677,
+   "length": 12.558
+  },
+  {
+   "text": "He went on his way through cities and villages, teaching, and traveling on to Jerusalem. One said to him, “Lord, are they few who are saved?” He said to them, “Strive to enter in by the narrow door, for many, I tell you, will seek to enter in and will not be able.",
+   "starts": 37.235,
+   "length": 20.219
+  },
+  {
+   "text": "When once the master of the house has risen up and has shut the door, and you begin to stand outside and to knock at the door, saying, ‘Lord, Lord, open to us!’ then he will answer and tell you, ‘I don’t know you or where you come from.’",
+   "starts": 57.455,
+   "length": 18.045
+  },
+  {
+   "text": "Then you will begin to say, ‘We ate and drank in your presence, and you taught in our streets.’ He will say, ‘I tell you, I don’t know where you come from. Depart from me, all you workers of iniquity.’",
+   "starts": 75.499,
+   "length": 14.501
+  },
+  {
+   "text": "There will be weeping and gnashing of teeth when you see Abraham, Isaac, Jacob, and all the prophets in God’s Kingdom, and yourselves being thrown outside.",
+   "starts": 90.0,
+   "length": 13.082
+  },
+  {
+   "text": "They will come from the east, west, north, and south, and will sit down in God’s Kingdom.",
+   "starts": 103.082,
+   "length": 8.216
+  },
+  {
+   "text": "Glory to Thee, O Lord, glory to Thee.",
+   "starts": 111.298,
+   "length": 6.756
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-13",
+ "calendar": "New Calendar",
+ "tradition": "slavic",
+ "items": [
+  {
+   "id": "story",
+   "type": "STORY",
+   "media": [
+    "story.jpg"
+   ]
+  },
+  {
+   "id": "feed",
+   "type": "CAROUSEL",
+   "media": [
+    "feed-slide-1.jpg",
+    "feed-slide-2.jpg"
+   ],
+   "caption": "The week ahead, December 13 – 19 (New Calendar): feasts, saints and fasting at a glance.\n\nThis week: Sunday of the Forefathers on Sunday.\n\nComing next: Sunday before Nativity on Sunday, December 20.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #SaintOfTheDay #OrthodoxFeasts"
+  }
+ ]
+}

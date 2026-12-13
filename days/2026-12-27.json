@@ -1,0 +1,546 @@
+{
+ "pascha_distance": 259,
+ "julian_day_number": 2461402,
+ "year": 2026,
+ "month": 12,
+ "day": 27,
+ "weekday": 0,
+ "tone": 5,
+ "titles": [
+  "30th Sunday after Pentecost"
+ ],
+ "summary_title": "30th Sunday after Pentecost",
+ "feast_level": 2,
+ "feast_level_description": "Black squigg (6-stich typikon symbol)",
+ "feasts": [
+  "Sunday after Nativity",
+  "Protomartyr Stephen"
+ ],
+ "fast_level": 0,
+ "fast_level_desc": "No Fast",
+ "fast_exception": 11,
+ "fast_exception_desc": "Fast Free",
+ "fast_abstentions": [],
+ "saints": [
+  "Theodore, Patriarch of Constantinople",
+  "Our Righteous Father Theodore the Branded, brother of St Theophanes the Hymnographer"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  1,
+  3
+ ],
+ "readings": [
+  {
+   "source": "8th Matins Gospel",
+   "book": "John",
+   "description": "",
+   "display": "John 20.11-18",
+   "short_display": "John 20.11-18",
+   "passage": [
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 11,
+     "content": "But Mary was standing outside at the tomb weeping. So as she wept, she stooped and looked into the tomb,",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 12,
+     "content": "and she saw two angels in white sitting, one at the head and one at the feet, where the body of Jesus had lain.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 13,
+     "content": "They asked her, “Woman, why are you weeping?” She said to them, “Because they have taken away my Lord, and I don’t know where they have laid him.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 14,
+     "content": "When she had said this, she turned around and saw Jesus standing, and didn’t know that it was Jesus.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 15,
+     "content": "Jesus said to her, “Woman, why are you weeping? Who are you looking for?” She, supposing him to be the gardener, said to him, “Sir, if you have carried him away, tell me where you have laid him, and I will take him away.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 16,
+     "content": "Jesus said to her, “Mary.” She turned and said to him, “Rabboni!” which is to say, “Teacher!”",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 17,
+     "content": "Jesus said to her, “Don’t hold me, for I haven’t yet ascended to my Father; but go to my brothers and tell them, ‘I am ascending to my Father and your Father, to my God and your God.’”",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 18,
+     "content": "Mary Magdalene came and told the disciples that she had seen the Lord, and that he had said these things to her.",
+     "paragraph_start": true
+    }
+   ]
+  },
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "Sunday after Nativity",
+   "display": "Galatians 1.11-19",
+   "short_display": "Gal 1.11-19",
+   "passage": [
+    {
+     "book": "GAL",
+     "chapter": 1,
+     "verse": 11,
+     "content": "But I make known to you, brothers, concerning the Good News which was preached by me, that it is not according to man.",
+     "paragraph_start": true
+    },
+    {
+     "book": "GAL",
+     "chapter": 1,
+     "verse": 12,
+     "content": "For I didn’t receive it from man, nor was I taught it, but it came to me through revelation of Jesus Christ.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GAL",
+     "chapter": 1,
+     "verse": 13,
+     "content": "For you have heard of my way of living in time past in the Jews’ religion, how that beyond measure I persecuted the assembly of God and ravaged it.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GAL",
+     "chapter": 1,
+     "verse": 14,
+     "content": "I advanced in the Jews’ religion beyond many of my own age among my countrymen, being more exceedingly zealous for the traditions of my fathers.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GAL",
+     "chapter": 1,
+     "verse": 15,
+     "content": "But when it was the good pleasure of God, who separated me from my mother’s womb and called me through his grace,",
+     "paragraph_start": false
+    },
+    {
+     "book": "GAL",
+     "chapter": 1,
+     "verse": 16,
+     "content": "to reveal his Son in me, that I might preach him among the Gentiles, I didn’t immediately confer with flesh and blood,",
+     "paragraph_start": false
+    },
+    {
+     "book": "GAL",
+     "chapter": 1,
+     "verse": 17,
+     "content": "nor did I go up to Jerusalem to those who were apostles before me, but I went away into Arabia. Then I returned to Damascus.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GAL",
+     "chapter": 1,
+     "verse": 18,
+     "content": "Then after three years I went up to Jerusalem to visit Peter, and stayed with him fifteen days.",
+     "paragraph_start": true
+    },
+    {
+     "book": "GAL",
+     "chapter": 1,
+     "verse": 19,
+     "content": "But of the other apostles I saw no one except James, the Lord’s brother.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "St Stephen",
+   "display": "Acts 6.8-7.5, 47-60",
+   "short_display": "Acts 6.8-7.5, 47-60",
+   "passage": [
+    {
+     "book": "ACT",
+     "chapter": 6,
+     "verse": 8,
+     "content": "Stephen, full of faith and power, performed great wonders and signs among the people.",
+     "paragraph_start": true
+    },
+    {
+     "book": "ACT",
+     "chapter": 6,
+     "verse": 9,
+     "content": "But some of those who were of the synagogue called “The Libertines”, and of the Cyrenians, of the Alexandrians, and of those of Cilicia and Asia arose, disputing with Stephen.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 6,
+     "verse": 10,
+     "content": "They weren’t able to withstand the wisdom and the Spirit by which he spoke.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 6,
+     "verse": 11,
+     "content": "Then they secretly induced men to say, “We have heard him speak blasphemous words against Moses and God.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 6,
+     "verse": 12,
+     "content": "They stirred up the people, the elders, and the scribes, and came against him and seized him, then brought him in to the council,",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 6,
+     "verse": 13,
+     "content": "and set up false witnesses who said, “This man never stops speaking blasphemous words against this holy place and the law.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 6,
+     "verse": 14,
+     "content": "For we have heard him say that this Jesus of Nazareth will destroy this place, and will change the customs which Moses delivered to us.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 6,
+     "verse": 15,
+     "content": "All who sat in the council, fastening their eyes on him, saw his face like it was the face of an angel.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 7,
+     "verse": 1,
+     "content": "The high priest said, “Are these things so?”",
+     "paragraph_start": true
+    },
+    {
+     "book": "ACT",
+     "chapter": 7,
+     "verse": 2,
+     "content": "He said, “Brothers and fathers, listen. The God of glory appeared to our father Abraham when he was in Mesopotamia, before he lived in Haran,",
+     "paragraph_start": true
+    },
+    {
+     "book": "ACT",
+     "chapter": 7,
+     "verse": 3,
+     "content": "and said to him, ‘Get out of your land and away from your relatives, and come into a land which I will show you.’",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 7,
+     "verse": 4,
+     "content": "Then he came out of the land of the Chaldaeans and lived in Haran. From there, when his father was dead, God moved him into this land where you are now living.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 7,
+     "verse": 5,
+     "content": "He gave him no inheritance in it, no, not so much as to set his foot on. He promised that he would give it to him for a possession, and to his offspring after him, when he still had no child.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 7,
+     "verse": 47,
+     "content": "But Solomon built him a house.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 7,
+     "verse": 48,
+     "content": "However, the Most High doesn’t dwell in temples made with hands, as the prophet says,",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 7,
+     "verse": 49,
+     "content": "‘heaven is my throne, and the earth a footstool for my feet. What kind of house will you build me?’ says the Lord. ‘Or what is the place of my rest?",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 7,
+     "verse": 50,
+     "content": "Didn’t my hand make all these things?’",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 7,
+     "verse": 51,
+     "content": "“You stiff-necked and uncircumcised in heart and ears, you always resist the Holy Spirit! As your fathers did, so you do.",
+     "paragraph_start": true
+    },
+    {
+     "book": "ACT",
+     "chapter": 7,
+     "verse": 52,
+     "content": "Which of the prophets didn’t your fathers persecute? They killed those who foretold the coming of the Righteous One, of whom you have now become betrayers and murderers.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 7,
+     "verse": 53,
+     "content": "You received the law as it was ordained by angels, and didn’t keep it!”",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 7,
+     "verse": 54,
+     "content": "Now when they heard these things, they were cut to the heart, and they gnashed at him with their teeth.",
+     "paragraph_start": true
+    },
+    {
+     "book": "ACT",
+     "chapter": 7,
+     "verse": 55,
+     "content": "But he, being full of the Holy Spirit, looked up steadfastly into heaven and saw the glory of God, and Jesus standing on the right hand of God,",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 7,
+     "verse": 56,
+     "content": "and said, “Behold, I see the heavens opened and the Son of Man standing at the right hand of God!”",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 7,
+     "verse": 57,
+     "content": "But they cried out with a loud voice and stopped their ears, then rushed at him with one accord.",
+     "paragraph_start": true
+    },
+    {
+     "book": "ACT",
+     "chapter": 7,
+     "verse": 58,
+     "content": "They threw him out of the city and stoned him. The witnesses placed their garments at the feet of a young man named Saul.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 7,
+     "verse": 59,
+     "content": "They stoned Stephen as he called out, saying, “Lord Jesus, receive my spirit!”",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 7,
+     "verse": 60,
+     "content": "He kneeled down and cried with a loud voice, “Lord, don’t hold this sin against them!” When he had said this, he fell asleep.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Matthew",
+   "description": "Sunday after Nativity and Theotokos",
+   "display": "Matthew 2.13-23",
+   "short_display": "Matt 2.13-23",
+   "passage": [
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 13,
+     "content": "Now when they had departed, behold, an angel of the Lord appeared to Joseph in a dream, saying, “Arise and take the young child and his mother, and flee into Egypt, and stay there until I tell you, for Herod will seek the young child to destroy him.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 14,
+     "content": "He arose and took the young child and his mother by night and departed into Egypt,",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 15,
+     "content": "and was there until the death of Herod, that it might be fulfilled which was spoken by the Lord through the prophet, saying, “Out of Egypt I called my son.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 16,
+     "content": "Then Herod, when he saw that he was mocked by the wise men, was exceedingly angry, and sent out and killed all the male children who were in Bethlehem and in all the surrounding countryside, from two years old and under, according to the exact time which he had learned from the wise men.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 17,
+     "content": "Then that which was spoken by Jeremiah the prophet was fulfilled, saying,",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 18,
+     "content": "“A voice was heard in Ramah, lamentation, weeping and great mourning, Rachel weeping for her children; she wouldn’t be comforted, because they are no more.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 19,
+     "content": "But when Herod was dead, behold, an angel of the Lord appeared in a dream to Joseph in Egypt, saying,",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 20,
+     "content": "“Arise and take the young child and his mother, and go into the land of Israel, for those who sought the young child’s life are dead.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 21,
+     "content": "He arose and took the young child and his mother, and came into the land of Israel.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 22,
+     "content": "But when he heard that Archelaus was reigning over Judea in the place of his father, Herod, he was afraid to go there. Being warned in a dream, he withdrew into the region of Galilee,",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 2,
+     "verse": 23,
+     "content": "and came and lived in a city called Nazareth; that it might be fulfilled which was spoken through the prophets that he will be called a Nazarene.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Matthew",
+   "description": "St Stephen",
+   "display": "Matthew 21.33-42",
+   "short_display": "Matt 21.33-42",
+   "passage": [
+    {
+     "book": "MAT",
+     "chapter": 21,
+     "verse": 33,
+     "content": "“Hear another parable. There was a man who was a master of a household who planted a vineyard, set a hedge about it, dug a wine press in it, built a tower, leased it out to farmers, and went into another country.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 21,
+     "verse": 34,
+     "content": "When the season for the fruit came near, he sent his servants to the farmers to receive his fruit.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 21,
+     "verse": 35,
+     "content": "The farmers took his servants, beat one, killed another, and stoned another.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 21,
+     "verse": 36,
+     "content": "Again, he sent other servants more than the first; and they treated them the same way.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 21,
+     "verse": 37,
+     "content": "But afterward he sent to them his son, saying, ‘They will respect my son.’",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 21,
+     "verse": 38,
+     "content": "But the farmers, when they saw the son, said among themselves, ‘This is the heir. Come, let’s kill him and seize his inheritance.’",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 21,
+     "verse": 39,
+     "content": "So they took him and threw him out of the vineyard, then killed him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 21,
+     "verse": 40,
+     "content": "When therefore the lord of the vineyard comes, what will he do to those farmers?”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 21,
+     "verse": 41,
+     "content": "They told him, “He will miserably destroy those miserable men, and will lease out the vineyard to other farmers who will give him the fruit in its season.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 21,
+     "verse": 42,
+     "content": "Jesus said to them, “Did you never read in the Scriptures, ‘The stone which the builders rejected was made the head of the corner. This was from the Lord. It is marvelous in our eyes’?",
+     "paragraph_start": true
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Holy First Martyr and Archdeacon Stephen",
+   "story": "<p>A kinsman of the Apostle Paul, the Holy Stephen was one of the seven deacons (with Philip, Prochorus, Nicanor, Timon, Parmenas and Nicolas) first appointed by the Church to minister to the people; and it pleased God to receive him as the Church’s first Martyr for Christ. Read the long, beautiful and edifying account of his witness in the Acts of the Apostles, chapters 6-8. When Stephen, “full of faith and power, did great wonders and miracles among the people,” (Acts 6:8), some members of a synagogue in Jerusalem came to dispute with him and, enraged by his proclamation of Christ, stoned him to death. In his death St Stephen revealed Christ’s erasure of the boundary between heaven and earth, and the new communion between man and God: his face shone with the light of the Transfiguration, and he was granted a vision of Christ enthroned at the Father’s right hand. His dying words were “Lord, lay not this sin to their charge” (Acts 7:60).</p>\n<p>According to holy tradition, the martyrdom of St Stephen occurred exactly a year after the descent of the Holy Spirit at Pentecost. His body was taken and secretly buried by Gamaliel, a member of the Sanhendrin and secretly a Christian.</p>\n<p>Saint Stephen’s relics were discovered by the priest Lucian in 415 following a vision. They were translated to the church built for them in Jerusalem by the Empress Eudocia, and later taken to Constantinople.</p>\n<p>The Saint’s missionary speech before his death (like that of the deacon St Philip to the Ethiopian eunuch) reminds us that those appointed to serve the Church materially are not barred, or even excused, from proclaiming the glorious Gospel of Christ.</p>"
+  },
+  {
+   "title": "Our Righteous Father Theodore the Branded, brother of St Theophanes the Hymnographer",
+   "story": "<p>See the account of his life on October 11, when his brother St Theophanes is Commemorated.</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2026/12/27/?translation=lxx2012-web"
+}

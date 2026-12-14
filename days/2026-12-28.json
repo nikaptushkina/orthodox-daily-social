@@ -1,0 +1,194 @@
+{
+ "pascha_distance": 260,
+ "julian_day_number": 2461403,
+ "year": 2026,
+ "month": 12,
+ "day": 28,
+ "weekday": 1,
+ "tone": 5,
+ "titles": [
+  "Monday of the 31st week after Pentecost"
+ ],
+ "summary_title": "20,000 Martyrs of Nicomedia; Our Holy Father Simon the Outpourer of Myrrh, Founder of Simonopetra Monastery, Mt Athos (1287)",
+ "feast_level": 0,
+ "feast_level_description": "Liturgy",
+ "feasts": null,
+ "fast_level": 0,
+ "fast_level_desc": "No Fast",
+ "fast_exception": 11,
+ "fast_exception_desc": "Fast Free",
+ "fast_abstentions": [],
+ "saints": [
+  "20,000 Martyrs of Nicomedia",
+  "Our Holy Father Simon the Outpourer of Myrrh, Founder of Simonopetra Monastery, Mt Athos (1287)"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  0,
+  1
+ ],
+ "readings": [
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "Hebrews 11.17-23, 27-31",
+   "short_display": "Heb 11.17-23, 27-31",
+   "passage": [
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 17,
+     "content": "By faith, Abraham, being tested, offered up Isaac. Yes, he who had gladly received the promises was offering up his only born son,",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 18,
+     "content": "to whom it was said, “Your offspring will be accounted as from Isaac,”",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 19,
+     "content": "concluding that God is able to raise up even from the dead. Figuratively speaking, he also did receive him back from the dead.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 20,
+     "content": "By faith Isaac blessed Jacob and Esau, even concerning things to come.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 21,
+     "content": "By faith Jacob, when he was dying, blessed each of the sons of Joseph, and worshiped, leaning on the top of his staff.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 22,
+     "content": "By faith Joseph, when his end was near, made mention of the departure of the children of Israel, and gave instructions concerning his bones.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 23,
+     "content": "By faith Moses, when he was born, was hidden for three months by his parents, because they saw that he was a beautiful child; and they were not afraid of the king’s commandment.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 27,
+     "content": "By faith he left Egypt, not fearing the wrath of the king; for he endured, as seeing him who is invisible.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 28,
+     "content": "By faith he kept the Passover and the sprinkling of the blood, that the destroyer of the firstborn should not touch them.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 29,
+     "content": "By faith they passed through the Red Sea as on dry land. When the Egyptians tried to do so, they were swallowed up.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 30,
+     "content": "By faith the walls of Jericho fell down after they had been encircled for seven days.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 11,
+     "verse": 31,
+     "content": "By faith Rahab the prostitute didn’t perish with those who were disobedient, having received the spies in peace.",
+     "paragraph_start": true
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Mark",
+   "description": "",
+   "display": "Mark 10.46-52",
+   "short_display": "Mark 10.46-52",
+   "passage": [
+    {
+     "book": "MRK",
+     "chapter": 10,
+     "verse": 46,
+     "content": "They came to Jericho. As he went out from Jericho with his disciples and a great multitude, the son of Timaeus, Bartimaeus, a blind beggar, was sitting by the road.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 10,
+     "verse": 47,
+     "content": "When he heard that it was Jesus the Nazarene, he began to cry out and say, “Jesus, you son of David, have mercy on me!”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 10,
+     "verse": 48,
+     "content": "Many rebuked him, that he should be quiet, but he cried out much more, “You son of David, have mercy on me!”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 10,
+     "verse": 49,
+     "content": "Jesus stood still and said, “Call him.” They called the blind man, saying to him, “Cheer up! Get up. He is calling you!”",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 10,
+     "verse": 50,
+     "content": "He, casting away his cloak, sprang up, and came to Jesus.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 10,
+     "verse": 51,
+     "content": "Jesus asked him, “What do you want me to do for you?” The blind man said to him, “Rabboni, that I may see again.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 10,
+     "verse": 52,
+     "content": "Jesus said to him, “Go your way. Your faith has made you well.” Immediately he received his sight and followed Jesus on the way.",
+     "paragraph_start": true
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "20,000 Martyrs of Nicomedia",
+   "story": "<p>During a fierce persecution by the Emperor Maximian of all who would not worship the idols, the Christians of Nicomedia were subjected to especially savage treatment. (Eusebius writes that every Christian in the city was killed.) Along with many others put to the sword or otherwise butchered there, we especially commemorate the large company who, despite all danger, gathered in the church to commemorate Christ’s Nativity. The Emperor, hearing of this, sent troops to surround the building so that no-one could escape, and piled heaps of timber and brush around it. Criers then gave notice that any who wished to save their lives must come out and make sacrifice to the pagan gods.</p>\n<p>“As this announcement penetrated the church, a divine zeal, more fiery than any flame in the world, seized the deacon Agapius, who rushed to the pulpit and cried out, ‘Brethren, remember how often we have praised and extolled the Three Young Men who, when they were thrown into the Babylonian furnace, called on the whole of Creation to sing the glory of God, and how the All-Creating Word then came down in bodily appearance, to assist them and to render them invulnerable by surrounding them with a moist whistling wind. The time has now come for us to imitate them. Let us offer ourselves to a temporary death for love of our Master, in order to reign everlastingly with Him!’ The whole congregation with one voice then answered Maximian’s criers, ‘We believe in Christ God and we will give up our lives for Him!’</p>\n<p>“As the soldiers began to set fire to the piles of wood outside, Saint Anthimus [bishop of the city, commemorated September 3] told his deacons to assemble those who were still catechumens, and he baptized and anointed them with the holy Myron. He then served the divine Liturgy, at which all present communicated in the Body and Blood of Our Lord Jesus Christ. Armed with divine strength and closely united in a single body by Christ who dwelt in them, the holy Martyrs felt no fear as they saw the flames leap up everywhere and thick smoke begin to fill the church. With gladness they sang in unison the Song of the Three Young Men: Bless the Lord, all works of the Lord, sing praise to Him and highly exalt Him for ever (Dan. 3 LXX) until the last among them suffocated and gave up his soul.</p>\n<p>“The conflagration lasted for five days. Those who then ventured into the smouldering ruins anticipating the odour of charred flesh, found instead a heavenly scent pervading the air and the place surrounded by a brilliant light. The Saints who were glorified at this time are said to have numbered twenty thousand. Saint Anthimus himself miraculously escaped death, and so was able by his teaching to lead a large number of souls to salvation and to the new birth of holy Baptism before, in his turn, fulfilling his union with Christ by martyrdom.” <i>(Synaxarion)</i></p>"
+  },
+  {
+   "title": "Our Holy Father Simon the Outpourer of Myrrh, Founder of Simonopetra Monastery, Mt Athos (1287)",
+   "story": "<p>He lived during the years when Constantinople was held in captivity by the Crusaders, and the Imperial government was in exile in Nicaea. Simon fled the world at a young age and traveled to the Holy Mountain, where he submitted himself to a strict but wise Elder for many years. In time, seeking greater seclusion, he moved to a small cave on the western side of Mt Athos, near a cliff that towered a thousand feet above the sea. One night, a few days before the Feast of the Nativity, he saw a star move across the sky and come to rest above the cliff near his cave. Taking this as a demonic delusion, he ignored it; but on the Eve of Nativity, the star once again took its place above the cliff, and Simon heard a voice from heaven saying ‘Be in no doubt, Simon, faithful servant of my Son! See this sign, and do not leave this spot in search of greater solitude as you have in mind, for it is here that I want you to establish your monastery, for the salvation of many souls.’ Soon afterward, three young monks from wealthy Macedonian families, who had heard of the Saint’s holiness, came and laid their wealth at his feet, asking that he accept them as disciples. Simon sent for builders and ordered them to construct a monastery on the very edge of the precipitous cliff. The builders at first refused, saying the work was much too dangerous; but, persuaded by a miracle worked through the Saint’s prayers, they were convinced. As soon as the building was finished, the monastic community began to grow rapidly.</p>\n<p>In his own lifetime St Simon was the source of many miracles, prophecies and healings. Once the monastery was attacked by Saracen pirates. Simon went to meet them with gifts, hoping to dissuade them from attacking. When the pirates attacked him, they were blinded, and the arm of one of them was paralyzed when he attempted to strike the Saint. All of them were healed when the holy man prayed for them, and at this wonder they all repented, received Baptism and became monks.</p>\n<p>Saint Simon reposed in peace. A fragrant, healing balm afterwards flowed from his tomb in great quantities, so that he came to be called <i>Myroblytis,</i> ‘Myrrh-gusher’ or ‘Outpourer of Myrrh.’ In subsequent years, the monastery was destroyed and rebuilt more than once, and no trace now remains of the tomb.</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2026/12/28/?translation=lxx2012-web"
+}

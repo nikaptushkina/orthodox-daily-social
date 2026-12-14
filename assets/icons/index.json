@@ -1,4 +1,12 @@
 {
+ "20,000 Martyrs of Nicomedia": {
+  "checked": "2026-12-13",
+  "file": "assets/icons/20-000-martyrs-of-nicomedia.jpg",
+  "page": "https://en.wikipedia.org/wiki/Martyrs_of_Nicomedia",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:20,000_martyrs_of_Nicomedia_(Menologion_of_Basil_II).jpg",
+  "is_icon": true
+ },
  "Apostles of the 70 Erastus, Olympas, Herodion, Sosipater, Quartus, Tertius": {
   "checked": "2026-11-08",
   "file": null,
@@ -29,7 +37,7 @@
   "is_icon": true
  },
  "Greatmartyr Anastasia and Companions": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-13",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Saint_Anastasia"
  },
@@ -57,7 +65,7 @@
   "page": null
  },
  "Hieromartyr Juvenaly, Protomartyr of America": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-13",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Juvenaly_of_Alaska"
  },
@@ -100,7 +108,7 @@
   "is_icon": true
  },
  "Holy Empress and Wonderworker Theophano (893)": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-13",
   "file": null,
   "page": null
  },
@@ -306,7 +314,7 @@
   "page": null
  },
  "Martyrs Eustratius, Auxentius, Eugene, Mardarius, and Orestes at Sebaste": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-13",
   "file": null,
   "page": null
  },
@@ -481,6 +489,11 @@
   "credit": "Icon: Wikimedia Commons · Public domain",
   "file_page": "https://commons.wikimedia.org/wiki/File:Proclus_of_constantinople.jpg",
   "is_icon": true
+ },
+ "Our Holy Father Simon the Outpourer of Myrrh, Founder of Simonopetra Monastery, Mt Athos (1287)": {
+  "checked": "2026-12-13",
+  "file": null,
+  "page": null
  },
  "Our Holy Mother Hilda, Abbess of Whitby (680)": {
   "checked": "2026-11-02",
@@ -868,12 +881,12 @@
   "is_icon": true
  },
  "The Shepherds who saw the Lord": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-13",
   "file": null,
   "page": null
  },
  "The Veneration of the Magi": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-13",
   "file": null,
   "page": null
  },

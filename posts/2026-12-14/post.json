@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-14",
+ "calendar": "New Calendar",
+ "tradition": "slavic",
+ "items": [
+  {
+   "id": "story",
+   "type": "STORY",
+   "media": [
+    "story.jpg"
+   ]
+  },
+  {
+   "id": "feed",
+   "type": "CAROUSEL",
+   "media": [
+    "feed-slide-1.jpg",
+    "feed-slide-2.jpg",
+    "feed-slide-3.jpg"
+   ],
+   "caption": "Today (December 14, New Calendar) the Church remembers Martyrs Thyrsus, Leucis, Callinicus.\n\nThese martyrs contested in Asia Minor during the reign of Decius. Thyrsus and Leucis were executed after horrible torture for confessing themselves as Christians and rebuking the Governor for his slaughter of their brethren.\n\nCallinicus was a pagan priest, converted by witnessing the martyrdom and miracles of Saint Thyrsus; he was beheaded.\n\nHoly Martyrs Thyrsus, Leucis, Callinicus, pray to God for us.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #SaintOfTheDay #DailyPrayer"
+  }
+ ]
+}

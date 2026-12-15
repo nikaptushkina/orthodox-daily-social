@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-01",
+ "calendar": "New Calendar",
+ "tradition": "slavic",
+ "items": [
+  {
+   "id": "story",
+   "type": "STORY",
+   "media": [
+    "story.jpg"
+   ]
+  },
+  {
+   "id": "feed",
+   "type": "CAROUSEL",
+   "media": [
+    "feed-slide-1.jpg",
+    "feed-slide-2.jpg"
+   ],
+   "caption": "Today’s Gospel (Tuesday, December 1, New Calendar): Luke 19:45–48, the Lord cleanses the temple.\n\n“It is written, ‘My house is a house of prayer,’ but you have made it a ‘den of robbers’!”\n\nThe Lord enters the temple and drives out those who bought and sold in it. He was teaching daily in the temple, and though the chief priests and scribes sought to destroy him, “all the people hung on to every word that he said.”\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #GospelOfTheDay #DailyPrayer #Scripture"
+  }
+ ]
+}

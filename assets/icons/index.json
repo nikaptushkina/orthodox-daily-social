@@ -60,7 +60,7 @@
   "is_icon": true
  },
  "Hieromartyr Ignatius the Godbearer": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-14",
   "file": null,
   "page": null
  },
@@ -152,6 +152,14 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Saint_Modestus_1851_Zidarovo.jpg",
   "is_icon": true
  },
+ "Holy Innocents Slain by Herod": {
+  "checked": "2026-12-14",
+  "file": "assets/icons/holy-innocents-slain-by-herod.jpg",
+  "page": "https://en.wikipedia.org/wiki/Massacre_of_the_Innocents",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:BnF_MS_Gr510_folio_137_recto_-_detail_-_Herod_orders_the_Massacre_of_the_Innocents;_the_Flight_of_Elizabeth;_the_martyrdom_of_Zachariah.jpg",
+  "is_icon": true
+ },
  "Holy Martyr Bacchus the New (787)": {
   "checked": "2026-11-30",
   "file": "assets/icons/holy-martyr-bacchus-the-new-787.jpg",
@@ -234,7 +242,7 @@
   "page": null
  },
  "Holy Ten Martyrs of Crete": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-14",
   "file": null,
   "page": null
  },
@@ -413,7 +421,7 @@
   "page": null
  },
  "Our Holy Father Constantine of Synnada (7th c.)": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-14",
   "file": null,
   "page": null
  },
@@ -449,7 +457,7 @@
   "is_icon": true
  },
  "Our Holy Father Nahum of Ochrid, Wonderworker and Enlightener of the Slavs (ca. 900)": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-14",
   "file": null,
   "page": null
  },
@@ -584,6 +592,11 @@
   "file": null,
   "page": null
  },
+ "Our Venerable Father Marcellus, Abbot of the Monastery of the Unsleeping Ones (485)": {
+  "checked": "2026-12-14",
+  "file": null,
+  "page": null
+ },
  "Our Venerable Father Paisius Velichkovsky (1794)": {
   "checked": "2026-10-31",
   "file": "assets/icons/our-venerable-father-paisius-velichkovsky-1794.jpg",
@@ -593,7 +606,7 @@
   "is_icon": false
  },
  "Our Venerable Father Paul, Archbishop of Neocaesarea (4th c.)": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-14",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Paul_of_Neocaesarea"
  },
@@ -845,7 +858,7 @@
   "page": null
  },
  "Synaxis of the Most Holy Theotokos.": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-14",
   "file": null,
   "page": null
  },

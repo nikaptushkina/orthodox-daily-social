@@ -1,0 +1,195 @@
+{
+ "pascha_distance": 261,
+ "julian_day_number": 2461404,
+ "year": 2026,
+ "month": 12,
+ "day": 29,
+ "weekday": 2,
+ "tone": 5,
+ "titles": [
+  "Tuesday of the 31st week after Pentecost"
+ ],
+ "summary_title": "Holy Innocents Slain by Herod; Our Venerable Father Marcellus, Abbot of the Monastery of the Unsleeping Ones (485); Our Righteous Father Thaddeus the Confessor",
+ "feast_level": 0,
+ "feast_level_description": "Liturgy",
+ "feasts": null,
+ "fast_level": 0,
+ "fast_level_desc": "No Fast",
+ "fast_exception": 11,
+ "fast_exception_desc": "Fast Free",
+ "fast_abstentions": [],
+ "saints": [
+  "Holy Innocents Slain by Herod",
+  "Our Righteous Father Thaddeus the Confessor",
+  "Our Venerable Father Marcellus, Abbot of the Monastery of the Unsleeping Ones (485)"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  0,
+  1
+ ],
+ "readings": [
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "Hebrews 12.25-26, 13.22-25",
+   "short_display": "Heb 12.25-26, 13.22-25",
+   "passage": [
+    {
+     "book": "HEB",
+     "chapter": 12,
+     "verse": 25,
+     "content": "See that you don’t refuse him who speaks. For if they didn’t escape when they refused him who warned on the earth, how much more will we not escape who turn away from him who warns from heaven,",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 12,
+     "verse": 26,
+     "content": "whose voice shook the earth then, but now he has promised, saying, “Yet once more I will shake not only the earth, but also the heavens.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 13,
+     "verse": 22,
+     "content": "But I exhort you, brothers, endure the word of exhortation, for I have written to you in few words.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 13,
+     "verse": 23,
+     "content": "Know that our brother Timothy has been freed, with whom, if he comes shortly, I will see you.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 13,
+     "verse": 24,
+     "content": "Greet all of your leaders and all the saints. The Italians greet you.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 13,
+     "verse": 25,
+     "content": "Grace be with you all. Amen.",
+     "paragraph_start": true
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Mark",
+   "description": "",
+   "display": "Mark 11.11-23",
+   "short_display": "Mark 11.11-23",
+   "passage": [
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 11,
+     "content": "Jesus entered into the temple in Jerusalem. When he had looked around at everything, it being now evening, he went out to Bethany with the twelve.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 12,
+     "content": "The next day, when they had come out from Bethany, he was hungry.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 13,
+     "content": "Seeing a fig tree afar off having leaves, he came to see if perhaps he might find anything on it. When he came to it, he found nothing but leaves, for it was not the season for figs.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 14,
+     "content": "Jesus told it, “May no one ever eat fruit from you again!” and his disciples heard it.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 15,
+     "content": "They came to Jerusalem, and Jesus entered into the temple and began to throw out those who sold and those who bought in the temple, and overthrew the money changers’ tables and the seats of those who sold the doves.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 16,
+     "content": "He would not allow anyone to carry a container through the temple.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 17,
+     "content": "He taught, saying to them, “Isn’t it written, ‘My house will be called a house of prayer for all the nations’? But you have made it a den of robbers!”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 18,
+     "content": "The chief priests and the scribes heard it, and sought how they might destroy him. For they feared him, because all the multitude was astonished at his teaching.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 19,
+     "content": "When evening came, he went out of the city.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 20,
+     "content": "As they passed by in the morning, they saw the fig tree withered away from the roots.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 21,
+     "content": "Peter, remembering, said to him, “Rabbi, look! The fig tree which you cursed has withered away.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 22,
+     "content": "Jesus answered them, “Have faith in God.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 23,
+     "content": "For most certainly I tell you, whoever may tell this mountain, ‘Be taken up and cast into the sea,’ and doesn’t doubt in his heart, but believes that what he says is happening, he shall have whatever he says.",
+     "paragraph_start": false
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Holy Innocents Slain by Herod",
+   "story": "<p>See Matthew ch. 2. Their number is sometimes put at fourteen thousand.</p>\n<p>In our own day, the icon of “Rachel weeping for her children” (Matthew 2:18) has come to commemorate also the tens of millions of children who have died through abortion.</p>"
+  },
+  {
+   "title": "Our Venerable Father Marcellus, Abbot of the Monastery of the Unsleeping Ones (485)",
+   "story": "<p>He was born to a wealthy family in Syria at the beginning of the fifth century. Early in life he saw the futility of worldly things, gave away all of his wealth, and went to Ephesus, where he earned his living as a scribe. There he was schooled in the virtues by his fellow-worker Promotus, a slave who distributed most of his earnings to the poor; after the day’s work was done, Promotus would take Marcellus to pray all night in the churches and monasteries.</p>\n<p>Marcellus heard of the Saint Alexander the Unsleeping (February 25), who had settled near Constantinople with about thirty disciples, who made it their discipline to send up prayer and praise to God at every hour of the day and night. The monastery aroused the resentment of some more worldly monasteries, and the brethren were forced to flee to Bithynia. It was there that Marcellus joined them and took the monastic habit.</p>\n<p>After the death of St Alexander and his successor, Marcellus was elected Abbot of the monastery against his will. Under his direction the Monastery of the Unsleeping Ones became a beacon of sanctity, with monks flocking to it from every corner of the Empire. The practice of never-ceasing service to God spread throughout the Empire, in both the West and the East. The monks were divided into three companies according to the language they spoke: Greek, Latin, or Syriac; each company took its turn celebrating the services in its particular language, and thus every hour of the day was given over to God’s glory. The monastery not only grew but give birth to others: The famed Studion Monastery in Constantinople was founded by monks from Marcellus’ monastery.</p>\n<p>Saint Marcellus took part in the Council of Chalcedon, defending Orthodoxy against the Monophysite heresy both at the Council and in the years that followed. His generosity and contempt for worldly wealth were known to all: anyone who came to the monastery in need received alms, but God always replenished the funds so that more could be given. When Marcellus inherited his family’s fortune upon his brother’s death, he kept none of it either for himself or even for his monastery, but distributed it to poorer communities and to the needy.</p>\n<p>Saint Marcellus reposed in peace around 484, having lived the ascetical life for some sixty years.</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2026/12/29/?translation=lxx2012-web"
+}

@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-13",
+ "story": {
+  "date_line": "Sunday · December 13",
+  "title": "Sunday of the Forefathers",
+  "subtitle": "The Lord’s Day · Tone 3",
+  "commemorating": "28th Sunday after Pentecost",
+  "fasting": "Fish allowed",
+  "readings": [
+   {
+    "label": "Readings of the day",
+    "refs": [
+     "Colossians 3:4–11",
+     "Luke 14:16–24"
+    ]
+   },
+   {
+    "label": "Readings of the day",
+    "refs": [
+     "Galatians 5:22–6:2",
+     "Luke 6:17–23"
+    ]
+   }
+  ],
+  "accent": "ordinary"
+ },
+ "feed": {
+  "kind": "week_ahead",
+  "accent": "ordinary",
+  "range_line": "December 13 – 19",
+  "rows": [
+   {
+    "day": "Sun 13",
+    "title": "Sunday of the Forefathers",
+    "fast": "Fish allowed",
+    "fast_kind": "fish"
+   },
+   {
+    "day": "Mon 14",
+    "title": "Martyrs Thyrsus, Leucis, Callinicus",
+    "fast": "Strict fast",
+    "fast_kind": "fast"
+   },
+   {
+    "day": "Tue 15",
+    "title": "Hieromartyr Eleutherius of Illyria and his mother, Martyr Evanthia",
+    "fast": "Wine and oil allowed",
+    "fast_kind": "fast"
+   },
+   {
+    "day": "Wed 16",
+    "title": "Prophet Haggai",
+    "fast": "Strict fast",
+    "fast_kind": "fast"
+   },
+   {
+    "day": "Thu 17",
+    "title": "Holy Prophet Daniel and Three Holy Youths",
+    "fast": "Wine and oil allowed",
+    "fast_kind": "fast"
+   },
+   {
+    "day": "Fri 18",
+    "title": "Martyr Sebastian and Companions at Rome",
+    "fast": "Strict fast",
+    "fast_kind": "fast"
+   },
+   {
+    "day": "Sat 19",
+    "title": "Saturday before Nativity",
+    "fast": "Fish allowed",
+    "fast_kind": "fish"
+   }
+  ],
+  "banner": "Sunday: Sunday of the Forefathers",
+  "end": {
+   "kicker": "Coming next",
+   "title": "Sunday before Nativity",
+   "date": "Sunday, December 20",
+   "line": "A feast of the Church year.",
+   "accent": "feast"
+  },
+  "caption": "The week ahead, December 13 – 19 (New Calendar): feasts, saints and fasting at a glance.\n\nThis week: Sunday of the Forefathers on Sunday.\n\nComing next: Sunday before Nativity on Sunday, December 20.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #SaintOfTheDay #OrthodoxFeasts"
+ }
+}

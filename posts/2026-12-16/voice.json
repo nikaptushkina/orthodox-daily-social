@@ -1,0 +1,43 @@
+{
+ "voice": "am_michael",
+ "speed": 0.9,
+ "music": "the-mountain-quiet-documentary.mp3",
+ "total": 80.13,
+ "screens": [
+  {
+   "text": "Psalm 7.",
+   "starts": 1.0,
+   "length": 4.0
+  },
+  {
+   "text": "A Psalm of David, which he sang to the Lord because of the words of Chusi the Benjamite. O Lord my God, in you have I trusted: save me from all them that persecute me, and deliver me.",
+   "starts": 4.8,
+   "length": 15.496
+  },
+  {
+   "text": "Lest at any time the enemy seize my soul as a lion, while there is none to ransom, nor to save. O Lord my God, if I have done this; (if there is unrighteousness in my hands;)",
+   "starts": 20.296,
+   "length": 15.164
+  },
+  {
+   "text": "if I have requited with evil those who requited me with good; may I then perish empty by means of my enemies. Let the enemy persecute my soul, and take it; and let him trample my life on the ground, and lay my glory in the dust.",
+   "starts": 35.46,
+   "length": 18.622
+  },
+  {
+   "text": "Arise, O Lord, in your wrath; be exalted in the utmost boundaries of my enemies: awake, O Lord my God, according to the decree which you did command.",
+   "starts": 54.082,
+   "length": 13.633
+  },
+  {
+   "text": "And the congregation of the nations shall compass you: and for this cause do you return on high.",
+   "starts": 67.715,
+   "length": 8.215
+  },
+  {
+   "text": "",
+   "starts": null,
+   "length": 5.0
+  }
+ ]
+}

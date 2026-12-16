@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-16",
+ "calendar": "New Calendar",
+ "tradition": "slavic",
+ "items": [
+  {
+   "id": "story",
+   "type": "STORY",
+   "media": [
+    "story.jpg"
+   ]
+  },
+  {
+   "id": "reel",
+   "type": "REEL",
+   "media": [
+    "reel.mp4"
+   ],
+   "cover": "reel-cover.jpg",
+   "caption": "A psalm to pray this Wednesday (December 16, New Calendar): Psalm 7, verses 1–7, part 1 of 2.\n\n“O Lord my God, in you have I trusted: save me from all them that persecute me, and deliver me.”\n\n“Arise, O Lord, in your wrath; be exalted in the utmost boundaries of my enemies: awake, O Lord my God, according to the decree which you did command.”\n\nThe psalm continues next Wednesday.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #Psalms #DailyPrayer #Scripture",
+   "duration": 74.7,
+   "audio": "pending"
+  }
+ ]
+}

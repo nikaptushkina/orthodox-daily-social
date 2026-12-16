@@ -1,0 +1,180 @@
+{
+ "pascha_distance": 263,
+ "julian_day_number": 2461406,
+ "year": 2026,
+ "month": 12,
+ "day": 31,
+ "weekday": 4,
+ "tone": 5,
+ "titles": [
+  "Thursday of the 31st week after Pentecost"
+ ],
+ "summary_title": "Leavetaking of the Nativity",
+ "feast_level": 0,
+ "feast_level_description": "Liturgy",
+ "feasts": [
+  "Leavetaking of the Nativity"
+ ],
+ "fast_level": 0,
+ "fast_level_desc": "No Fast",
+ "fast_exception": 11,
+ "fast_exception_desc": "Fast Free",
+ "fast_abstentions": [],
+ "saints": [
+  "Ven. Melania the Younger of Rome",
+  "Saint Zoticus, Cherisher of the Poor and Servant of Lepers (4th c)",
+  "St Theophylact, Archbishop of Ochrid (ca. 1126)"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  0,
+  1
+ ],
+ "readings": [
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "James 1.19-27",
+   "short_display": "Jas 1.19-27",
+   "passage": [
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 19,
+     "content": "So, then, my beloved brothers, let every man be swift to hear, slow to speak, and slow to anger;",
+     "paragraph_start": true
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 20,
+     "content": "for the anger of man doesn’t produce the righteousness of God.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 21,
+     "content": "Therefore, putting away all filthiness and overflowing of wickedness, receive with humility the implanted word, which is able to save your souls.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 22,
+     "content": "But be doers of the word, and not only hearers, deluding your own selves.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 23,
+     "content": "For if anyone is a hearer of the word and not a doer, he is like a man looking at his natural face in a mirror;",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 24,
+     "content": "for he sees himself, and goes away, and immediately forgets what kind of man he was.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 25,
+     "content": "But he who looks into the perfect law of freedom and continues, not being a hearer who forgets but a doer of the work, this man will be blessed in what he does.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 26,
+     "content": "If anyone among you thinks himself to be religious while he doesn’t bridle his tongue, but deceives his heart, this man’s religion is worthless.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 27,
+     "content": "Pure religion and undefiled before our God and Father is this: to visit the fatherless and widows in their affliction, and to keep oneself unstained by the world.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Mark",
+   "description": "",
+   "display": "Mark 11.27-33",
+   "short_display": "Mark 11.27-33",
+   "passage": [
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 27,
+     "content": "They came again to Jerusalem, and as he was walking in the temple, the chief priests, the scribes, and the elders came to him,",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 28,
+     "content": "and they began saying to him, “By what authority do you do these things? Or who gave you this authority to do these things?”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 29,
+     "content": "Jesus said to them, “I will ask you one question. Answer me, and I will tell you by what authority I do these things.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 30,
+     "content": "The baptism of John—was it from heaven, or from men? Answer me.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 31,
+     "content": "They reasoned with themselves, saying, “If we should say, ‘From heaven;’ he will say, ‘Why then did you not believe him?’",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 32,
+     "content": "If we should say, ‘From men’”—they feared the people, for all held John to really be a prophet.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 33,
+     "content": "They answered Jesus, “We don’t know.” Jesus said to them, “Neither will I tell you by what authority I do these things.”",
+     "paragraph_start": true
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Ven. Melania the Younger of Rome",
+   "story": "<p>She was born in 383 in Rome, to a very wealthy family with large estates in Italy, Africa, Spain and even Britain. She was the grand- daughter of St Melania the Elder (June 8) and a pious disciple of Christ from a young age. She was married against her will at the age of fourteen, to a relative named Apinianus. They had two children, both of whom died in early childhood. Henceforth Melania and her husband dedicated themselves entirely to God. They had both dreamed of a high wall that they would have to climb before they could pass through the narrow gate that leads to life, and soon began to take measures to dispose of their wealth. This aroused opposition from some of the Senate, who were concerned that the selling off of such huge holdings would disrupt the economy of the State itself.</p>\n<p>With the support of the Empress, though, Melania was able to free 8000 of her slaves and give each a gift of three gold pieces to begin life as freedmen. She employed agents to help fund the establishment of churches and monasteries throughout the Empire, donated many estates to the Church, and sold many more, giving the proceeds as alms. When Rome fell to the Goths under Alaric in 410, Melania and Apinianus moved to Sicily, then to Africa, where they completed the sale of their propery, donating the proceeds to monasteries and to aiding victims of the barbarians.</p>\n<p>In Africa Melania, now aged about thirty, took up a life of the strictest asceticism: she kept a total fast on weekdays, only eating on Saturday and Sunday; she slept two hours a night, giving the rest of the night to vigil and prayer. Her days were spent in charitable works, using the remainder of her wealth to relieve the poor and benefit the Church. After seven years in Africa, Melania, her mother and her husband left on pilgrimage to the Holy Land. There they founded a monastery on the Mount of Olives, which grew to a community of ninety nuns. Melania’s mother died in 431, then her husband and spiritual brother Apinianus ; she buried them side by side.</p>\n<p>Save for one visit to Constantinople, Melania continued to live in reclusion in a small cave on the Mount of Olives; she became an advisor to the Empress Eudocia, who sought her expert counsel on her gifts to churches and monasteries.</p>\n<p>Melania fell ill keeping the Vigil of Nativity in 439, and fell asleep in the Lord six days later; her last words were ‘As it has pleased the Lord, so it has come to pass.’ Her monastery was destroyed in 614 by the Persians, but her cave hermitage on the Mount of Olives is still a place of pilgrimage and veneration.</p>"
+  },
+  {
+   "title": "Saint Zoticus, Cherisher of the Poor and Servant of Lepers (4th c)",
+   "story": "<p>He was born in Rome, and as a young man was chosen by the Emperor Constantine to assist in the foundation of his new capital at Byzantium. An outbreak of leprosy in the new City became so severe that the Emperor ordered that all lepers, whatever their rank, be driven from the city or drowned in the sea. Zoticus, moved by compassion for these people, went to the Emperor and asked him for a large amount of gold to buy gems and pearls to enhance the glory of the city, ‘For, as Your Majesty knows, I am well-qualified in this field.’ The Saint then used the gold to ransom all those being led into exile or to drowning, and to establish for them a camp on the hill of Olivet on the opposite shore of the Bosphorus. There he brought the sick and provided for their care.</p>\n<p>In 337 Constantius, an Arian heretic, took the throne upon the death of his father. Some of Zoticus’ enemies at court, seeing an opportunity, denounced Zoticus to the new Emperor, saying that he not only held subversive views, but had misappropriated public money. When he learned of these charges, Zoticus presented himself to the Emperor, finely dressed, and offered to take Constantius to see the gems and pearls that he had bought on his behalf. When they reached the hill of Olivet, Constantius was astonished to see a company of lepers coming to greet him with lighted candles, honoring and praising him and their patron Zoticus. Then the holy Zoticus said to the Emperor, ‘These are the precious stones and brilliant pearls that give luster to the crown of the heavenly Kingdom that you will inherit by their prayers. I bought them for the salvation of your soul.’</p>\n<p>Instead of being grateful, the heartless Emperor ordered that Zoticus be tied behind wild mules and dragged until dead. The mules ran down the hill, breaking the Saint’s body upon the rocks and brush. Then, of their own accord, they returned to the top of the hill, still dragging the body, and, like Balaam’s ass (Numbers ch. 22), spoke and proclaimed that the Martyr must be buried on that hill. The astonished and repentant Emperor ordered the Martyr buried with honor, and commanded that a hospital for lepers be built there, staffed by the best physicians and caretakers.</p>\n<p>Saint Zoticus is also called <i>Orphanotrophos</i>, ‘Cherisher of Orphans,’ because in later years a large orphanage was added to the leprosarium. The orphanage included a general hospital and a home for the aged. The Saint was honored throughout Byzantine history as the patron of the orphanage.</p>"
+  },
+  {
+   "title": "St Theophylact, Archbishop of Ochrid (ca. 1126)",
+   "story": "<p>He was born on the island of Euripos and, after being educated in Constantinople, became one of the clergy of the Great Church there. He was consecrated a bishop and sent, against his will, to Ochrid, where he shepherded the Church in Bulgaria for twenty-five years. An inspired theologian and orator, he has left many homilies and, most important, a commentary on the whole New Testament, which has been has been treasured by Orthodox Christians ever since. In his last years he moved to Thessalonica, where he reposed in peace.</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2026/12/31/?translation=lxx2012-web"
+}

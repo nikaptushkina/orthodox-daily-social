@@ -37,7 +37,7 @@
   "is_icon": true
  },
  "Greatmartyr Anastasia and Companions": {
-  "checked": "2026-12-13",
+  "checked": "2026-12-16",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Saint_Anastasia"
  },
@@ -108,7 +108,7 @@
   "is_icon": true
  },
  "Holy Empress and Wonderworker Theophano (893)": {
-  "checked": "2026-12-13",
+  "checked": "2026-12-16",
   "file": null,
   "page": null
  },
@@ -507,7 +507,7 @@
   "is_icon": true
  },
  "Our Holy Father Simon the Outpourer of Myrrh, Founder of Simonopetra Monastery, Mt Athos (1287)": {
-  "checked": "2026-12-13",
+  "checked": "2026-12-16",
   "file": null,
   "page": null
  },
@@ -737,6 +737,11 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Georg_Sturm,_Willibrordus_predikt_het_Christendom_aan_de_Friezen.jpg",
   "is_icon": false
  },
+ "Saint Zoticus, Cherisher of the Poor and Servant of Lepers (4th c)": {
+  "checked": "2026-12-16",
+  "file": null,
+  "page": null
+ },
  "St Alexander Nevsky (1263)": {
   "checked": "2026-11-23",
   "file": null,
@@ -860,6 +865,11 @@
   "file": null,
   "page": null
  },
+ "St Theophylact, Archbishop of Ochrid (ca. 1126)": {
+  "checked": "2026-12-16",
+  "file": null,
+  "page": null
+ },
  "Synaxis of the Chief Captains of the Heavenly Host, Michael and Gabriel, and of the other Bodiless Powers of Heaven": {
   "checked": "2026-11-06",
   "file": null,
@@ -902,12 +912,12 @@
   "is_icon": true
  },
  "The Shepherds who saw the Lord": {
-  "checked": "2026-12-13",
+  "checked": "2026-12-16",
   "file": null,
   "page": null
  },
  "The Veneration of the Magi": {
-  "checked": "2026-12-13",
+  "checked": "2026-12-16",
   "file": null,
   "page": null
  },
@@ -946,6 +956,14 @@
   "checked": "2026-11-03",
   "file": null,
   "page": null
+ },
+ "Ven. Melania the Younger of Rome": {
+  "checked": "2026-12-16",
+  "file": "assets/icons/ven-melania-the-younger-of-rome.jpg",
+  "page": "https://en.wikipedia.org/wiki/Melania_the_Younger",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Melania_the_Younger,_nun_of_Rome_(Menologion_of_Basil_II).jpg",
+  "is_icon": true
  },
  "Ven. Nikon of Radonezh": {
   "checked": "2026-11-02",

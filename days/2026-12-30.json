@@ -1,0 +1,224 @@
+{
+ "pascha_distance": 262,
+ "julian_day_number": 2461405,
+ "year": 2026,
+ "month": 12,
+ "day": 30,
+ "weekday": 3,
+ "tone": 5,
+ "titles": [
+  "Wednesday of the 31st week after Pentecost"
+ ],
+ "summary_title": "Virgin Martyr Anysia at Thessalonica; Our Holy Father Macarius, Metropolitan of Moscow and All Russia (1563); Gideon the New Martyr of Mount Athos",
+ "feast_level": 0,
+ "feast_level_description": "Liturgy",
+ "feasts": null,
+ "fast_level": 0,
+ "fast_level_desc": "No Fast",
+ "fast_exception": 11,
+ "fast_exception_desc": "Fast Free",
+ "fast_abstentions": [],
+ "saints": [
+  "Virgin Martyr Anysia at Thessalonica",
+  "Gideon the New Martyr of Mount Athos",
+  "Holy Martyr Philetaerus",
+  "Our Holy Father Macarius, Metropolitan of Moscow and All Russia (1563)"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  0,
+  1
+ ],
+ "readings": [
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "James 1.1-18",
+   "short_display": "Jas 1.1-18",
+   "passage": [
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 1,
+     "content": "James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are in the Dispersion: Greetings.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 2,
+     "content": "Count it all joy, my brothers, when you fall into various temptations,",
+     "paragraph_start": true
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 3,
+     "content": "knowing that the testing of your faith produces endurance.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 4,
+     "content": "Let endurance have its perfect work, that you may be perfect and complete, lacking in nothing.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 5,
+     "content": "But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach, and it will be given to him.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 6,
+     "content": "But let him ask in faith, without any doubting, for he who doubts is like a wave of the sea, driven by the wind and tossed.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 7,
+     "content": "For that man shouldn’t think that he will receive anything from the Lord.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 8,
+     "content": "He is a double-minded man, unstable in all his ways.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 9,
+     "content": "Let the brother in humble circumstances glory in his high position;",
+     "paragraph_start": true
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 10,
+     "content": "and the rich, in that he is made humble, because like the flower in the grass, he will pass away.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 11,
+     "content": "For the sun arises with the scorching wind and withers the grass; and the flower in it falls, and the beauty of its appearance perishes. So the rich man will also fade away in his pursuits.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 12,
+     "content": "Blessed is a person who endures temptation, for when he has been approved, he will receive the crown of life which the Lord promised to those who love him.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 13,
+     "content": "Let no man say when he is tempted, “I am tempted by God,” for God can’t be tempted by evil, and he himself tempts no one.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 14,
+     "content": "But each one is tempted when he is drawn away by his own lust and enticed.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 15,
+     "content": "Then the lust, when it has conceived, bears sin. The sin, when it is full grown, produces death.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 16,
+     "content": "Don’t be deceived, my beloved brothers.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 17,
+     "content": "Every good gift and every perfect gift is from above, coming down from the Father of lights, with whom can be no variation nor turning shadow.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 1,
+     "verse": 18,
+     "content": "Of his own will he gave birth to us by the word of truth, that we should be a kind of first fruits of his creatures.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Mark",
+   "description": "",
+   "display": "Mark 11.22-26",
+   "short_display": "Mark 11.22-26",
+   "passage": [
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 22,
+     "content": "Jesus answered them, “Have faith in God.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 23,
+     "content": "For most certainly I tell you, whoever may tell this mountain, ‘Be taken up and cast into the sea,’ and doesn’t doubt in his heart, but believes that what he says is happening, he shall have whatever he says.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 24,
+     "content": "Therefore I tell you, all things whatever you pray and ask for, believe that you have received them, and you shall have them.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 25,
+     "content": "Whenever you stand praying, forgive, if you have anything against anyone; so that your Father, who is in heaven, may also forgive you your transgressions.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 11,
+     "verse": 26,
+     "content": "But if you do not forgive, neither will your Father in heaven forgive your transgressions.”",
+     "paragraph_start": false
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Virgin Martyr Anysia at Thessalonica",
+   "story": "<p>She was born to a pious, noble and very wealthy family in Thessalonica. When both her parents died while she was an adolescent, Anysia consecrated herself to Christ, the heavenly Bridegroom. She cast off all her jewels and fine clothing, dressing herself as a commoner. She freed all her many slaves, giving each of them a generous sum of money to establish themselves. She gave away all of her inheritance, which included large estates. Thenceforth she spent her days visiting the sick, helping widows and orphans, and, especially, aiding Christians suffering under persecution. She would visit those in prison, bringing them food and water and tending their wounds. All the time not devoted to aiding the poor or oppressed she spent in prayer in a small cell. One of her prayers was that she, like those that she helped, would be granted the crown of martyrdom.</p>\n<p>One day, while she was walking to church, an imperial soldier accosted her and roughly questioned her. When she plainly declared herself a Christian, the soldier seized her and dragged her to a temple of the idols, where he commanded her to make sacrifice. In response, she only spat in his face. The enraged soldier drew his sword and thrust it into her side, slaying her. Some pious Christians took her body and buried it outside the city. When the persecutions had ended, a church was built in her honor at the place of her burial.</p>"
+  },
+  {
+   "title": "Our Holy Father Macarius, Metropolitan of Moscow and All Russia (1563)",
+   "story": "<p>He was born in Moscow in 1492. When his father died, his mother became a nun and he a monk, receiving the monastic name Macarius. He became an iconographer of rare talent. In 1523 he was ordained to the priesthood and made Abbot of the Monastery of Luchski; three years later he was consecrated Archbishop of Novgorod and Pskov, a see which had been vacant for many years. As Archbishop, he sent missionaries to the native peoples of the far north of Russia and, within his own diocese strove against the paganism still common among the people. He regularized life in the monasteries of his diocese, which had fallen into self-indulgence.</p>\n<p>In 1542 he was elected Metropolitan of Moscow and head of the Russian Church. Five years later he crowned the first Tsar of Russia, Ivan Vassilievich. In 1551 he summoned the Council of the Hundred Chapters, which condemned various heresies prevalent at that time, laid down principles of Christian conduct and education, and established rules for iconography and Church art. Throughout his time as a hierarch, he continued to paint icons, and in 1553 he brought about the production of the first books to be printed in Russian. When the Khanate of Kazan fell, he immediately sent missionaries to convert the Tatars.</p>\n<p>When the Tsar, who revered Saint Macarius, asked him for a spiritual book, he was surprised and displeased to be given a copy of the funeral service; but the Saint told him that anyone who read this book carefully and applied its words would never sin.</p>\n<p>Saint Macarius reposed in peace in Moscow in 1563, and his popular veneration began immediately. In 1988 he was officially glorified by the Church of Russia.</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2026/12/30/?translation=lxx2012-web"
+}

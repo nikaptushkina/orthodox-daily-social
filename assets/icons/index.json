@@ -47,7 +47,7 @@
   "page": null
  },
  "Hieromartyr Eleutherius of Illyria and his mother, Martyr Evanthia": {
-  "checked": "2026-12-12",
+  "checked": "2026-12-15",
   "file": null,
   "page": null
  },
@@ -174,7 +174,7 @@
   "page": "https://en.wikipedia.org/wiki/Barlaam"
  },
  "Holy Martyr Eleutherius the Cubicularius (4th c.)": {
-  "checked": "2026-12-12",
+  "checked": "2026-12-15",
   "file": null,
   "page": null
  },
@@ -232,7 +232,7 @@
   "page": null
  },
  "Holy Prophet Daniel and Three Holy Youths": {
-  "checked": "2026-12-12",
+  "checked": "2026-12-15",
   "file": null,
   "page": null
  },
@@ -260,7 +260,7 @@
   "page": null
  },
  "Holy Virgin and Martyr Eugenia and her companions (ca. 190)": {
-  "checked": "2026-12-12",
+  "checked": "2026-12-15",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Saint_Eugenia"
  },
@@ -426,7 +426,7 @@
   "page": null
  },
  "Our Holy Father Dionysius the New of Zakinthos (1624)": {
-  "checked": "2026-12-12",
+  "checked": "2026-12-15",
   "file": null,
   "page": null
  },
@@ -454,6 +454,14 @@
   "page": "https://en.wikipedia.org/wiki/Longinus",
   "credit": "Icon: Wikimedia Commons · Public domain",
   "file_page": "https://commons.wikimedia.org/wiki/File:LonginusFyodorZubov.jpg",
+  "is_icon": true
+ },
+ "Our Holy Father Macarius, Metropolitan of Moscow and All Russia (1563)": {
+  "checked": "2026-12-15",
+  "file": "assets/icons/our-holy-father-macarius-metropolitan-of-moscow-and-all-russia-1563.jpg",
+  "page": "https://en.wikipedia.org/wiki/Macarius%2C_Metropolitan_of_Moscow",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Macarius_of_Moscow_(19-20th_c.,_Atheism_museum).jpg",
   "is_icon": true
  },
  "Our Holy Father Nahum of Ochrid, Wonderworker and Enlightener of the Slavs (ca. 900)": {
@@ -528,7 +536,7 @@
   "is_icon": true
  },
  "Our Righteous Father Theodore the Branded, brother of St Theophanes the Hymnographer": {
-  "checked": "2026-12-12",
+  "checked": "2026-12-15",
   "file": null,
   "page": null
  },
@@ -611,7 +619,7 @@
   "page": "https://en.wikipedia.org/wiki/Paul_of_Neocaesarea"
  },
  "Our Venerable Father Tryphon of Kola, apostle of Laponia (1583), and his disciple the Holy Martyr Jonah (1590)": {
-  "checked": "2026-12-12",
+  "checked": "2026-12-15",
   "file": null,
   "page": null
  },
@@ -712,7 +720,7 @@
   "page": null
  },
  "Saint Procopius of Vyatka, Fool for Christ (1627)": {
-  "checked": "2026-12-12",
+  "checked": "2026-12-15",
   "file": null,
   "page": null
  },
@@ -952,8 +960,16 @@
   "file": null,
   "page": null
  },
+ "Virgin Martyr Anysia at Thessalonica": {
+  "checked": "2026-12-15",
+  "file": "assets/icons/virgin-martyr-anysia-at-thessalonica.jpg",
+  "page": "https://en.wikipedia.org/wiki/Anysia_of_Thessalonica",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Anysia_at_Thessaloniki_(Menologion_of_Basil_II).jpg",
+  "is_icon": true
+ },
  "Virgin Martyr Juliana and Companions": {
-  "checked": "2026-12-12",
+  "checked": "2026-12-15",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Saint_Juliana"
  }

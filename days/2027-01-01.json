@@ -1,0 +1,570 @@
+{
+ "pascha_distance": 264,
+ "julian_day_number": 2461407,
+ "year": 2027,
+ "month": 1,
+ "day": 1,
+ "weekday": 5,
+ "tone": 5,
+ "titles": [
+  "Friday of the 31st week after Pentecost"
+ ],
+ "summary_title": "Circumcision of Our Lord",
+ "feast_level": 6,
+ "feast_level_description": "Red cross circle (great feast typikon symbol)",
+ "feasts": [
+  "Circumcision of Our Lord"
+ ],
+ "fast_level": 0,
+ "fast_level_desc": "No Fast",
+ "fast_exception": 11,
+ "fast_exception_desc": "Fast Free",
+ "fast_abstentions": [],
+ "saints": [
+  "Our Father among the Saints Basil the Great (379).",
+  "Telemachos the Martyr",
+  "St Gregory, Bishop of Nazianzus (374), father of St Gregory the Theologian"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  4,
+  6
+ ],
+ "readings": [
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Composite 1 - Genesis 17.1-2, 4, 5-7, 8, 9-10, 11-12, 14",
+   "short_display": "Gen 17.1-2, 4, 5-7, 8, 9-10, 11-12, 14",
+   "passage": [
+    {
+     "book": "",
+     "chapter": 1,
+     "verse": 1,
+     "content": "The Lord appeared to Abram and said to him, ‘I am your God.  Be well pleasing before me and be blameless.  I will establish my covenant between me and you, and I will multiply you greatly; and you will be the father of a multitude of nations.  And your name will not be Abram, but your name will be Abraham, because I have established you as father of many nations.  And I will increase you very greatly, and I will establish you for nations, and kings will come from you.  And I will establish my covenant between me and you and between your seed after you for their generations as an eternal covenant, and I will be their God.’  And Abraham fell on his face and worshipped the Lord.  And God said to Abraham, ‘You are to keep my covenant, you and your seed after you to their generations.  And this is the covenant which you are to keep between me and between your seed after you to their generations.  Every male among you shall be circumcised; and you shall be circumcised in the foreskin of your flesh, and it shall be for a sign of the covenant between me and you.  And every male child among you shall be circumcised at eight days for your generations.  And an uncircumcised male that is not circumcised in the flesh of his foreskin on the eighth day, that soul shall be wiped out from its race; because it has rejected my covenant.’",
+     "paragraph_start": true
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Proverbs 8.22-30",
+   "short_display": "Prov 8.22-30",
+   "passage": [
+    {
+     "book": "PRO",
+     "chapter": 8,
+     "verse": 22,
+     "content": "The Lord made me the beginning of his ways for his works.",
+     "paragraph_start": false
+    },
+    {
+     "book": "PRO",
+     "chapter": 8,
+     "verse": 23,
+     "content": "He established me before time was in the beginning, before he made the earth:",
+     "paragraph_start": false
+    },
+    {
+     "book": "PRO",
+     "chapter": 8,
+     "verse": 24,
+     "content": "even before he made the depths; before the fountains of water came forth:",
+     "paragraph_start": false
+    },
+    {
+     "book": "PRO",
+     "chapter": 8,
+     "verse": 25,
+     "content": "before the mountains were settled, and before all hills, he begets me.",
+     "paragraph_start": false
+    },
+    {
+     "book": "PRO",
+     "chapter": 8,
+     "verse": 26,
+     "content": "The Lord made countries and uninhabited tracks, and the highest inhabited parts of the world.",
+     "paragraph_start": false
+    },
+    {
+     "book": "PRO",
+     "chapter": 8,
+     "verse": 27,
+     "content": "When he prepared the heaven, I was present with him; and when he prepared his throne upon the winds:",
+     "paragraph_start": false
+    },
+    {
+     "book": "PRO",
+     "chapter": 8,
+     "verse": 28,
+     "content": "and when he strengthened the clouds above; and when he secured the fountains of the earth:",
+     "paragraph_start": false
+    },
+    {
+     "book": "PRO",
+     "chapter": 8,
+     "verse": 29,
+     "content": "decree. and when he strengthened the foundations of the earth:",
+     "paragraph_start": false
+    },
+    {
+     "book": "PRO",
+     "chapter": 8,
+     "verse": 30,
+     "content": "I was by him, suiting myself to him, I was that wherein he took delight; and daily I rejoiced in his presence continually.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Proverbs 10.31-11.12",
+   "short_display": "Prov 10.31-11.12",
+   "passage": [
+    {
+     "book": "PRO",
+     "chapter": 10,
+     "verse": 31,
+     "content": "The mouth of the righteous drops wisdom: but the tongue of the unjust shall perish.",
+     "paragraph_start": false
+    },
+    {
+     "book": "PRO",
+     "chapter": 10,
+     "verse": 32,
+     "content": "The lips of just men drop grace: but the mouth of the ungodly is perverse.",
+     "paragraph_start": false
+    },
+    {
+     "book": "PRO",
+     "chapter": 11,
+     "verse": 1,
+     "content": "False balances are an abomination before the Lord: but a just weight is acceptable to him.",
+     "paragraph_start": true
+    },
+    {
+     "book": "PRO",
+     "chapter": 11,
+     "verse": 2,
+     "content": "Wherever pride enters, there will be also disgrace: but the mouth of the lowly meditates wisdom.",
+     "paragraph_start": false
+    },
+    {
+     "book": "PRO",
+     "chapter": 11,
+     "verse": 3,
+     "content": "When a just man dies he leaves regret: but the destruction of the ungodly is speedy, and causes joy.",
+     "paragraph_start": false
+    },
+    {
+     "book": "PRO",
+     "chapter": 11,
+     "verse": 4,
+     "content": "Possessions will not profit in a day of wrath, but righteousness will deliver from death.",
+     "paragraph_start": false
+    },
+    {
+     "book": "PRO",
+     "chapter": 11,
+     "verse": 5,
+     "content": "Righteousness traces out blameless paths: but ungodliness encounters unjust dealing.",
+     "paragraph_start": false
+    },
+    {
+     "book": "PRO",
+     "chapter": 11,
+     "verse": 6,
+     "content": "The righteousness of upright men delivers them: but transgressors are caught in their own destruction.",
+     "paragraph_start": false
+    },
+    {
+     "book": "PRO",
+     "chapter": 11,
+     "verse": 7,
+     "content": "At the death of a just man his hope does not perish: but the boast of the ungodly perishes.",
+     "paragraph_start": false
+    },
+    {
+     "book": "PRO",
+     "chapter": 11,
+     "verse": 8,
+     "content": "A righteous man escapes from a snare, and the ungodly man is delivered up in his place.",
+     "paragraph_start": false
+    },
+    {
+     "book": "PRO",
+     "chapter": 11,
+     "verse": 9,
+     "content": "In the mouth of ungodly men is a snare to citizens: but the understanding of righteous men is prosperous.",
+     "paragraph_start": false
+    },
+    {
+     "book": "PRO",
+     "chapter": 11,
+     "verse": 10,
+     "content": "In the prosperity of righteous men a city prospers: but by the mouth of ungodly men it is overthrown.",
+     "paragraph_start": false
+    },
+    {
+     "book": "PRO",
+     "chapter": 11,
+     "verse": 11,
+     "content": "At the blessing of the upright a city shall be exalted.",
+     "paragraph_start": false
+    },
+    {
+     "book": "PRO",
+     "chapter": 11,
+     "verse": 12,
+     "content": "A man void of understanding sneers at his fellow citizens: but a sensible man is quiet.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Matins Gospel",
+   "book": "John",
+   "description": "",
+   "display": "John 10.9-16",
+   "short_display": "John 10.9-16",
+   "passage": [
+    {
+     "book": "JHN",
+     "chapter": 10,
+     "verse": 9,
+     "content": "I am the door. If anyone enters in by me, he will be saved, and will go in and go out and will find pasture.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 10,
+     "verse": 10,
+     "content": "The thief only comes to steal, kill, and destroy. I came that they may have life, and may have it abundantly.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 10,
+     "verse": 11,
+     "content": "“I am the good shepherd. The good shepherd lays down his life for the sheep.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 10,
+     "verse": 12,
+     "content": "He who is a hired hand, and not a shepherd, who doesn’t own the sheep, sees the wolf coming, leaves the sheep, and flees. The wolf snatches the sheep and scatters them.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 10,
+     "verse": 13,
+     "content": "The hired hand flees because he is a hired hand and doesn’t care for the sheep.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 10,
+     "verse": 14,
+     "content": "I am the good shepherd. I know my own, and I’m known by my own;",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 10,
+     "verse": 15,
+     "content": "even as the Father knows me, and I know the Father. I lay down my life for the sheep.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 10,
+     "verse": 16,
+     "content": "I have other sheep which are not of this fold. I must bring them also, and they will hear my voice. They will become one flock with one shepherd.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "Circumcision",
+   "display": "Colossians 2.8-12",
+   "short_display": "Col 2.8-12",
+   "passage": [
+    {
+     "book": "COL",
+     "chapter": 2,
+     "verse": 8,
+     "content": "Be careful that you don’t let anyone rob you through his philosophy and vain deceit, after the tradition of men, after the elemental spirits of the world, and not after Christ.",
+     "paragraph_start": true
+    },
+    {
+     "book": "COL",
+     "chapter": 2,
+     "verse": 9,
+     "content": "For in him all the fullness of the Deity dwells bodily,",
+     "paragraph_start": false
+    },
+    {
+     "book": "COL",
+     "chapter": 2,
+     "verse": 10,
+     "content": "and in him you are made full, who is the head of all principality and power.",
+     "paragraph_start": false
+    },
+    {
+     "book": "COL",
+     "chapter": 2,
+     "verse": 11,
+     "content": "In him you were also circumcised with a circumcision not made with hands, in the putting off of the body of the sins of the flesh, in the circumcision of Christ,",
+     "paragraph_start": false
+    },
+    {
+     "book": "COL",
+     "chapter": 2,
+     "verse": 12,
+     "content": "having been buried with him in baptism, in which you were also raised with him through faith in the working of God, who raised him from the dead.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "St Basil",
+   "display": "Hebrews 7.26-8.2",
+   "short_display": "Heb 7.26-8.2",
+   "passage": [
+    {
+     "book": "HEB",
+     "chapter": 7,
+     "verse": 26,
+     "content": "For such a high priest was fitting for us: holy, guiltless, undefiled, separated from sinners, and made higher than the heavens;",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 7,
+     "verse": 27,
+     "content": "who doesn’t need, like those high priests, to offer up sacrifices daily, first for his own sins, and then for the sins of the people. For he did this once for all, when he offered up himself.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 7,
+     "verse": 28,
+     "content": "For the law appoints men as high priests who have weakness, but the word of the oath, which came after the law, appoints a Son forever who has been perfected.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 8,
+     "verse": 1,
+     "content": "Now in the things which we are saying, the main point is this: we have such a high priest, who sat down on the right hand of the throne of the Majesty in the heavens,",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 8,
+     "verse": 2,
+     "content": "a servant of the sanctuary and of the true tabernacle which the Lord pitched, not man.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Luke",
+   "description": "Circumcision",
+   "display": "Luke 2.20-21, 40-52",
+   "short_display": "Luke 2.20-21, 40-52",
+   "passage": [
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 20,
+     "content": "The shepherds returned, glorifying and praising God for all the things that they had heard and seen, just as it was told them.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 21,
+     "content": "When eight days were fulfilled for the circumcision of the child, his name was called Jesus, which was given by the angel before he was conceived in the womb.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 40,
+     "content": "The child was growing, and was becoming strong in spirit, being filled with wisdom, and the grace of God was upon him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 41,
+     "content": "His parents went every year to Jerusalem at the feast of the Passover.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 42,
+     "content": "When he was twelve years old, they went up to Jerusalem according to the custom of the feast;",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 43,
+     "content": "and when they had fulfilled the days, as they were returning, the boy Jesus stayed behind in Jerusalem. Joseph and his mother didn’t know it,",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 44,
+     "content": "but supposing him to be in the company, they went a day’s journey; and they looked for him among their relatives and acquaintances.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 45,
+     "content": "When they didn’t find him, they returned to Jerusalem, looking for him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 46,
+     "content": "After three days they found him in the temple, sitting in the middle of the teachers, both listening to them and asking them questions.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 47,
+     "content": "All who heard him were amazed at his understanding and his answers.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 48,
+     "content": "When they saw him, they were astonished; and his mother said to him, “Son, why have you treated us this way? Behold, your father and I were anxiously looking for you.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 49,
+     "content": "He said to them, “Why were you looking for me? Didn’t you know that I must be in my Father’s house?”",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 50,
+     "content": "They didn’t understand the saying which he spoke to them.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 51,
+     "content": "And he went down with them and came to Nazareth. He was subject to them, and his mother kept all these sayings in her heart.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 2,
+     "verse": 52,
+     "content": "And Jesus increased in wisdom and stature, and in favor with God and men.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Luke",
+   "description": "St Basil",
+   "display": "Luke 6.17-23",
+   "short_display": "Luke 6.17-23",
+   "passage": [
+    {
+     "book": "LUK",
+     "chapter": 6,
+     "verse": 17,
+     "content": "He came down with them and stood on a level place, with a crowd of his disciples and a great number of the people from all Judea and Jerusalem and the sea coast of Tyre and Sidon, who came to hear him and to be healed of their diseases,",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 6,
+     "verse": 18,
+     "content": "as well as those who were troubled by unclean spirits; and they were being healed.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 6,
+     "verse": 19,
+     "content": "All the multitude sought to touch him, for power came out of him and healed them all.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 6,
+     "verse": 20,
+     "content": "He lifted up his eyes to his disciples, and said: “Blessed are you who are poor, for God’s Kingdom is yours.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 6,
+     "verse": 21,
+     "content": "Blessed are you who hunger now, for you will be filled. Blessed are you who weep now, for you will laugh.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 6,
+     "verse": 22,
+     "content": "Blessed are you when men hate you, and when they exclude and mock you, and throw out your name as evil, for the Son of Man’s sake.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 6,
+     "verse": 23,
+     "content": "Rejoice in that day and leap for joy, for behold, your reward is great in heaven, for their fathers did the same thing to the prophets.",
+     "paragraph_start": false
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "The Circumcision of Our Lord Jesus Christ",
+   "story": "<p>In keeping with the Law of Moses, the Savior’s parents had Him circumcised eight days after His birth (see Luke ch. 2). On this day, following Jewish custom, he received the name Jesus (<i>Yeshua,</i> a form of <i>Joshua</i>), meaning “God saves.” Thus, on this day, the Covenant of Moses was fulfilled and brought to an end, and the Salvation of God’s people was proclaimed to the world.</p>"
+  },
+  {
+   "title": "Our Father among the Saints Basil the Great (379).",
+   "story": "<p>In its services, the Church calls St Basil a “bee of the Church of Christ”: bringing the honey of divinely-inspired wisdom to the faithful, stinging the uprisings of heresy. He was born in Cappadocia to a wealthy and prominent family. Their worldly wealth, however, is as nothing compared to the wealth of Saints that they have given to the Church: his parents St Basil the Elder and St Emmelia; his sister St Macrina (July 19), the spiritual head of the family; and his brothers St Gregory of Nyssa (January 10), and St Peter, future bishop of Sebaste (January 9).</p>\n<p>Inspired and tutored by his father, a renowned professor of rhetoric, the brilliant Basil set out to master the secular learning and arts of his day, traveling to Athens, where he studied alongside his life-long friend St Gregory of Nazianzus. When he returned from his studies in 356, he found that his mother and his sister Macrina had turned the family home into a convent, and that his brothers had also taken up the monastic life nearby. Puffed up by his secular accomplishments, he at first resisted his sister’s pleas to take up a life devoted to God, but at last, through her prayers and admonition, entered upon the ascetical life.</p>\n<p>After traveling among the monks of Egypt, Palestine and Syria, he settled in Cappadocia as a hermit, living in utter poverty and writing his ascetical homilies. A monastic community steadily gathered around him, and for its good order St Basil wrote his Rule, which is regarded as the charter of monasticism. (St Benedict in the West was familiar with this Rule, and his own is modeled on it.)</p>\n<p>In about 370 he was consecrated Bishop of Caesarea in Cappadocia. Even as bishop, he continued to live without any possessions save a worn garment to cover himself. At this time the Arian heresy was rending the Church, and it became St Basil’s lot to defend Orthodoxy in Sermons and writings, a task which he fulfilled with such erudition and wisdom that he is called “Basil the Great.” He reposed in peace in 379, at the age of forty-nine.</p>"
+  },
+  {
+   "title": "St Gregory, Bishop of Nazianzus (374), father of St Gregory the Theologian",
+   "story": "<p>He converted to Christianity from paganism as an adult through the influence of his pious wife St Nonna (Aug. 5). He was made Bishop of Nazianzus in Cappadocia in 329, and served faithfully for forty-five years, defending his flock against the inroads of Arianism and the persecutions of Julian the Apostate. Late in life, he ordained his son Gregory, later known as St Gregory the Theologian (Jan. 25) to assist him. He reposed in peace, aged almost 100.</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2027/1/1/?translation=lxx2012-web"
+}

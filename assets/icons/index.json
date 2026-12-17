@@ -60,7 +60,7 @@
   "is_icon": true
  },
  "Hieromartyr Ignatius the Godbearer": {
-  "checked": "2026-12-14",
+  "checked": "2026-12-17",
   "file": null,
   "page": null
  },
@@ -242,7 +242,7 @@
   "page": null
  },
  "Holy Ten Martyrs of Crete": {
-  "checked": "2026-12-14",
+  "checked": "2026-12-17",
   "file": null,
   "page": null
  },
@@ -385,6 +385,11 @@
   "file": null,
   "page": null
  },
+ "Our Father among the Saints Basil the Great (379).": {
+  "checked": "2026-12-17",
+  "file": null,
+  "page": null
+ },
  "Our Father among the Saints John Chrysostom, Archbishop of Constantinople (407)": {
   "checked": "2026-11-11",
   "file": null,
@@ -421,7 +426,7 @@
   "page": null
  },
  "Our Holy Father Constantine of Synnada (7th c.)": {
-  "checked": "2026-12-14",
+  "checked": "2026-12-17",
   "file": null,
   "page": null
  },
@@ -465,7 +470,7 @@
   "is_icon": true
  },
  "Our Holy Father Nahum of Ochrid, Wonderworker and Enlightener of the Slavs (ca. 900)": {
-  "checked": "2026-12-14",
+  "checked": "2026-12-17",
   "file": null,
   "page": null
  },
@@ -601,7 +606,7 @@
   "page": null
  },
  "Our Venerable Father Marcellus, Abbot of the Monastery of the Unsleeping Ones (485)": {
-  "checked": "2026-12-14",
+  "checked": "2026-12-17",
   "file": null,
   "page": null
  },
@@ -614,7 +619,7 @@
   "is_icon": false
  },
  "Our Venerable Father Paul, Archbishop of Neocaesarea (4th c.)": {
-  "checked": "2026-12-14",
+  "checked": "2026-12-17",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Paul_of_Neocaesarea"
  },
@@ -788,6 +793,14 @@
   "file": null,
   "page": null
  },
+ "St Gregory, Bishop of Nazianzus (374), father of St Gregory the Theologian": {
+  "checked": "2026-12-17",
+  "file": "assets/icons/st-gregory-bishop-of-nazianzus-374-father-of-st-gregory-the-theologian.jpg",
+  "page": "https://en.wikipedia.org/wiki/Gregory_of_Nazianzus",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Gregory_of_Nazianzus_from_Vasilyevskiy_chin_(15th_c.,_GTG).jpg",
+  "is_icon": true
+ },
  "St Hannah (Anna), the Prophetess, the mother of the Prophet Samuel (12th c. BC)": {
   "checked": "2026-11-24",
   "file": "assets/icons/st-hannah-anna-the-prophetess-the-mother-of-the-prophet-samuel-12th-c-bc.jpg",
@@ -876,9 +889,17 @@
   "page": null
  },
  "Synaxis of the Most Holy Theotokos.": {
-  "checked": "2026-12-14",
+  "checked": "2026-12-17",
   "file": null,
   "page": null
+ },
+ "The Circumcision of Our Lord Jesus Christ": {
+  "checked": "2026-12-17",
+  "file": "assets/icons/the-circumcision-of-our-lord-jesus-christ.jpg",
+  "page": "https://en.wikipedia.org/wiki/Circumcision_of_Jesus",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:CircumcisionofChrist.JPG",
+  "is_icon": true
  },
  "The Conception of the Most Holy Mother of God": {
   "checked": "2026-12-09",

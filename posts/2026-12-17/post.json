@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-17",
+ "calendar": "New Calendar",
+ "tradition": "slavic",
+ "items": [
+  {
+   "id": "story",
+   "type": "STORY",
+   "media": [
+    "story.jpg"
+   ]
+  },
+  {
+   "id": "feed",
+   "type": "CAROUSEL",
+   "media": [
+    "feed-slide-1.jpg",
+    "feed-slide-2.jpg",
+    "feed-slide-3.jpg"
+   ],
+   "caption": "Today (December 17, New Calendar) the Church remembers Prophet Daniel and Three Holy Youths.\n\nTheir story is told in the Book of Daniel, in which the coming of Christ is prophesied and prefigured in several places. The Three Youths’ passage unharmed through the furnace is a type of the holy Virgin’s incorrupt birth-giving.\n\nAccording to the Synaxarion, Daniel reposed in peace at the age of eighty, two years after the return from captivity in Babylon. Saint Cyril of Alexandria writes that all of them met a martyr’s end by beheading.\n\nHoly Prophet Daniel and Three Holy Youths, pray to God for us.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #SaintOfTheDay #DailyPrayer"
+  }
+ ]
+}

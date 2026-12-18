@@ -221,6 +221,11 @@
   "file": null,
   "page": null
  },
+ "Holy New Martyr George the Georgian (1770)": {
+  "checked": "2026-12-18",
+  "file": null,
+  "page": null
+ },
  "Holy New Martyr Helen of Sinope (18th c.)": {
   "checked": "2026-10-31",
   "file": null,
@@ -260,7 +265,7 @@
   "page": null
  },
  "Holy Virgin and Martyr Eugenia and her companions (ca. 190)": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-18",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Saint_Eugenia"
  },
@@ -541,7 +546,7 @@
   "is_icon": true
  },
  "Our Righteous Father Theodore the Branded, brother of St Theophanes the Hymnographer": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-18",
   "file": null,
   "page": null
  },
@@ -699,6 +704,14 @@
   "file_page": "https://en.wikipedia.org/wiki/File:Ioann_of_Kronstadt_(icon).jpg",
   "is_icon": true
  },
+ "Repose of St Seraphim of Sarov": {
+  "checked": "2026-12-18",
+  "file": "assets/icons/repose-of-st-seraphim-of-sarov.jpg",
+  "page": "https://en.wikipedia.org/wiki/Seraphim_of_Sarov",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Seraphim_of_Sarov_(after_1903,_priv.coll).jpg",
+  "is_icon": true
+ },
  "Saint (Stephen) Uroš, King of Serbia (1367)": {
   "checked": "2026-11-30",
   "file": null,
@@ -725,7 +738,7 @@
   "page": null
  },
  "Saint Procopius of Vyatka, Fool for Christ (1627)": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-18",
   "file": null,
   "page": null
  },
@@ -873,6 +886,14 @@
   "file": null,
   "page": null
  },
+ "St Sylvester, Pope of Rome (335)": {
+  "checked": "2026-12-18",
+  "file": "assets/icons/st-sylvester-pope-of-rome-335.jpg",
+  "page": "https://en.wikipedia.org/wiki/Pope_Sylvester_I",
+  "credit": "Icon: Wikimedia Commons · CC BY 3.0",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Et%C3%A0_di_paolo_I,_storie_di_no%C3%A8,_di_giuseppe_e_cristo_in_trono_tra_ss._e_padri_della_chiesa_occ.le_e_or.le,_757-767,_16(cropped).jpg",
+  "is_icon": true
+ },
  "St Tabitha of Joppa": {
   "checked": "2026-10-25",
   "file": null,
@@ -999,6 +1020,11 @@
   "file": null,
   "page": null
  },
+ "Venerable Juliana of Lazarevskoye (1604)": {
+  "checked": "2026-12-18",
+  "file": null,
+  "page": null
+ },
  "Virgin Martyr Anysia at Thessalonica": {
   "checked": "2026-12-15",
   "file": "assets/icons/virgin-martyr-anysia-at-thessalonica.jpg",
@@ -1008,7 +1034,7 @@
   "is_icon": true
  },
  "Virgin Martyr Juliana and Companions": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-18",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Saint_Juliana"
  }

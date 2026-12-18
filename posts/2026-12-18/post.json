@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-18",
+ "calendar": "New Calendar",
+ "tradition": "slavic",
+ "items": [
+  {
+   "id": "story",
+   "type": "STORY",
+   "media": [
+    "story.jpg"
+   ]
+  },
+  {
+   "id": "feed",
+   "type": "CAROUSEL",
+   "media": [
+    "feed-slide-1.jpg",
+    "feed-slide-2.jpg",
+    "feed-slide-3.jpg"
+   ],
+   "caption": "Coming on Friday, December 25: the feast of Nativity of Christ (New Calendar).\n\nThe Synaxarion‘s account includes this tradition from the Protoevangelium of James: “When Joseph had found a place for Mary in Bethlehem, he went out to look for a midwife. On his way, he noticed that the whole of nature had suddenly become utterly still as though seized with astonishment: the birds hung motionless in mid-air, men and beasts stopped in their tracks, and the waters ceased flowing. The continuous movement that leads everything from birth to death and imprisons it in vanity (cf Pss.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #OrthodoxFeasts"
+  }
+ ]
+}

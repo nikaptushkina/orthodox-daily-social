@@ -1,0 +1,53 @@
+{
+ "voice": "am_michael",
+ "speed": 0.9,
+ "music": "the-mountain-quiet-documentary.mp3",
+ "total": 106.948,
+ "screens": [
+  {
+   "text": "The reading from the Holy Gospel according to Saint Luke.",
+   "starts": 1.0,
+   "length": 5.93
+  },
+  {
+   "text": "When he went into the house of one of the rulers of the Pharisees on a Sabbath to eat bread, they were watching him. Behold, a certain man who had dropsy was in front of him.",
+   "starts": 6.73,
+   "length": 13.273
+  },
+  {
+   "text": "Jesus, answering, spoke to the lawyers and Pharisees, saying, “Is it lawful to heal on the Sabbath?” But they were silent. He took him, and healed him, and let him go.",
+   "starts": 20.003,
+   "length": 13.221
+  },
+  {
+   "text": "He answered them, “Which of you, if your son or an ox fell into a well, wouldn’t immediately pull him out on a Sabbath day?” They couldn’t answer him regarding these things.",
+   "starts": 33.224,
+   "length": 13.462
+  },
+  {
+   "text": "He spoke a parable to those who were invited, when he noticed how they chose the best seats, and said to them, “When you are invited by anyone to a wedding feast, don’t sit in the best seat, since perhaps someone more honorable than you might be invited by him,",
+   "starts": 46.686,
+   "length": 18.955
+  },
+  {
+   "text": "and he who invited both of you would come and tell you, ‘Make room for this person.’ Then you would begin, with shame, to take the lowest place.",
+   "starts": 65.641,
+   "length": 11.152
+  },
+  {
+   "text": "But when you are invited, go and sit in the lowest place, so that when he who invited you comes, he may tell you, ‘Friend, move up higher.’ Then you will be honored in the presence of all who sit at the table with you.",
+   "starts": 76.793,
+   "length": 15.871
+  },
+  {
+   "text": "For everyone who exalts himself will be humbled, and whoever humbles himself will be exalted.”",
+   "starts": 92.664,
+   "length": 8.329
+  },
+  {
+   "text": "Glory to Thee, O Lord, glory to Thee.",
+   "starts": 100.993,
+   "length": 6.755
+  }
+ ]
+}

@@ -37,7 +37,7 @@
   "is_icon": true
  },
  "Greatmartyr Anastasia and Companions": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-19",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Saint_Anastasia"
  },
@@ -177,6 +177,14 @@
   "checked": "2026-12-15",
   "file": null,
   "page": null
+ },
+ "Holy Martyr Gordius of Caesarea (4th c.)": {
+  "checked": "2026-12-19",
+  "file": "assets/icons/holy-martyr-gordius-of-caesarea-4th-c.jpg",
+  "page": "https://en.wikipedia.org/wiki/Saint_Gordius",
+  "credit": "Image: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D1%80%D0%B4%D0%B8%D0%B9.jpg",
+  "is_icon": false
  },
  "Holy Martyr Hermengild, Prince of the Visigoths (486)": {
   "checked": "2026-10-28",
@@ -517,9 +525,17 @@
   "is_icon": true
  },
  "Our Holy Father Simon the Outpourer of Myrrh, Founder of Simonopetra Monastery, Mt Athos (1287)": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-19",
   "file": null,
   "page": null
+ },
+ "Our Holy Mother Genevieve of Paris (ca. 502)": {
+  "checked": "2026-12-19",
+  "file": "assets/icons/our-holy-mother-genevieve-of-paris-ca-502.jpg",
+  "page": "https://en.wikipedia.org/wiki/Genevieve",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Ste_genevieve_st_etienne.jpg",
+  "is_icon": true
  },
  "Our Holy Mother Hilda, Abbess of Whitby (680)": {
   "checked": "2026-11-02",
@@ -651,6 +667,11 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Haggai-prophet.jpg",
   "is_icon": true
  },
+ "Prophet Malachi": {
+  "checked": "2026-12-19",
+  "file": null,
+  "page": null
+ },
  "Prophet Nahum": {
   "checked": "2026-11-16",
   "file": "assets/icons/prophet-nahum.jpg",
@@ -756,7 +777,7 @@
   "is_icon": false
  },
  "Saint Zoticus, Cherisher of the Poor and Servant of Lepers (4th c)": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-19",
   "file": null,
   "page": null
  },
@@ -900,7 +921,7 @@
   "page": null
  },
  "St Theophylact, Archbishop of Ochrid (ca. 1126)": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-19",
   "file": null,
   "page": null
  },
@@ -954,12 +975,12 @@
   "is_icon": true
  },
  "The Shepherds who saw the Lord": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-19",
   "file": null,
   "page": null
  },
  "The Veneration of the Magi": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-19",
   "file": null,
   "page": null
  },

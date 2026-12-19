@@ -1,0 +1,253 @@
+{
+ "pascha_distance": 266,
+ "julian_day_number": 2461409,
+ "year": 2027,
+ "month": 1,
+ "day": 3,
+ "weekday": 0,
+ "tone": 6,
+ "titles": [
+  "31st Sunday after Pentecost"
+ ],
+ "summary_title": "31st Sunday after Pentecost",
+ "feast_level": 0,
+ "feast_level_description": "Liturgy",
+ "feasts": [
+  "Sunday before Theophany",
+  "Forefeast of Theophany"
+ ],
+ "fast_level": 0,
+ "fast_level_desc": "No Fast",
+ "fast_exception": 11,
+ "fast_exception_desc": "Fast Free",
+ "fast_abstentions": [],
+ "saints": [
+  "Prophet Malachi",
+  "Holy Martyr Gordius of Caesarea (4th c.)",
+  "Our Holy Mother Genevieve of Paris (ca. 502)"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  1,
+  2
+ ],
+ "readings": [
+  {
+   "source": "9th Matins Gospel",
+   "book": "John",
+   "description": "",
+   "display": "John 20.19-31",
+   "short_display": "John 20.19-31",
+   "passage": [
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 19,
+     "content": "When therefore it was evening on that day, the first day of the week, and when the doors were locked where the disciples were assembled, for fear of the Jews, Jesus came and stood in the middle and said to them, “Peace be to you.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 20,
+     "content": "When he had said this, he showed them his hands and his side. The disciples therefore were glad when they saw the Lord.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 21,
+     "content": "Jesus therefore said to them again, “Peace be to you. As the Father has sent me, even so I send you.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 22,
+     "content": "When he had said this, he breathed on them, and said to them, “Receive the Holy Spirit!",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 23,
+     "content": "If you forgive anyone’s sins, they have been forgiven them. If you retain anyone’s sins, they have been retained.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 24,
+     "content": "But Thomas, one of the twelve, called Didymus, wasn’t with them when Jesus came.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 25,
+     "content": "The other disciples therefore said to him, “We have seen the Lord!” But he said to them, “Unless I see in his hands the print of the nails, put my finger into the print of the nails, and put my hand into his side, I will not believe.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 26,
+     "content": "After eight days, again his disciples were inside and Thomas was with them. Jesus came, the doors being locked, and stood in the middle, and said, “Peace be to you.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 27,
+     "content": "Then he said to Thomas, “Reach here your finger, and see my hands. Reach here your hand, and put it into my side. Don’t be unbelieving, but believing.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 28,
+     "content": "Thomas answered him, “My Lord and my God!”",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 29,
+     "content": "Jesus said to him, “Because you have seen me, you have believed. Blessed are those who have not seen and have believed.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 30,
+     "content": "Therefore Jesus did many other signs in the presence of his disciples, which are not written in this book;",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 20,
+     "verse": 31,
+     "content": "but these are written that you may believe that Jesus is the Christ, the Son of God, and that believing you may have life in his name.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "Sunday before Theophany",
+   "display": "2 Timothy 4.5-8",
+   "short_display": "2 Tim 4.5-8",
+   "passage": [
+    {
+     "book": "2TI",
+     "chapter": 4,
+     "verse": 5,
+     "content": "But you be sober in all things, suffer hardship, do the work of an evangelist, and fulfill your ministry.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2TI",
+     "chapter": 4,
+     "verse": 6,
+     "content": "For I am already being offered, and the time of my departure has come.",
+     "paragraph_start": true
+    },
+    {
+     "book": "2TI",
+     "chapter": 4,
+     "verse": 7,
+     "content": "I have fought the good fight. I have finished the course. I have kept the faith.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2TI",
+     "chapter": 4,
+     "verse": 8,
+     "content": "From now on, the crown of righteousness is stored up for me, which the Lord, the righteous judge, will give to me on that day; and not to me only, but also to all those who have loved his appearing.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Mark",
+   "description": "Sunday before Theophany",
+   "display": "Mark 1.1-8",
+   "short_display": "Mark 1.1-8",
+   "passage": [
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 1,
+     "content": "The beginning of the Good News of Jesus Christ, the Son of God.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 2,
+     "content": "As it is written in the prophets, “Behold, I send my messenger before your face, who will prepare your way before you:",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 3,
+     "content": "the voice of one crying in the wilderness, ‘Make ready the way of the Lord! Make his paths straight!’”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 4,
+     "content": "John came baptizing in the wilderness and preaching the baptism of repentance for forgiveness of sins.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 5,
+     "content": "All the country of Judea and all those of Jerusalem went out to him. They were baptized by him in the Jordan river, confessing their sins.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 6,
+     "content": "John was clothed with camel’s hair and a leather belt around his waist. He ate locusts and wild honey.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 7,
+     "content": "He preached, saying, “After me comes he who is mightier than I, the strap of whose sandals I am not worthy to stoop down and loosen.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 8,
+     "content": "I baptized you in water, but he will baptize you in the Holy Spirit.”",
+     "paragraph_start": false
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Prophet Malachi",
+   "story": "<p>He is the last of the twelve Minor Prophets and the last of all the Prophets of the Old Testament. His name means ‘My Angel’ or ‘My Messenger.’ He returned with the exiled Jews from Babylon and took part in the rebuilding of the Temple in Jerusalem. His prophecy announces to the ear of faith that the Lord will soon bring the Hebrew priesthood to an end in the coming of Christ, the Sun of Righteousness (Malachi 4:2), the eternal Priest.</p>"
+  },
+  {
+   "title": "Holy Martyr Gordius of Caesarea (4th c.)",
+   "story": "<p>“The Martyr Gordius, who was from Caesarea of Cappadocia, was a centurion by rank. Unable to bear the impiety of the heathen, he withdrew to the wilderness to purify himself through prayer and fasting. After he perceived that his ascetical training had prepared him sufficiently, he came down from the mountains when a certain pagan festival was held in Caesarea, attended by all, and presented himself to the multitude. Although the spectacles of the festival continued, no one paid them any heed, but all eyes were turned upon him. From his sojourn in the mountains, his look was wild, his beard was long, his raiment squalid, his body like a skeleton; yet a certain grace shone round about him. He was recognized, and a loud shout and tumult was made, as his fellow Christians rejoiced, and the enemies of the truth cried out for his death. He boldly professed his faith before the Governor, and after torments was beheaded, in the reign of Licinius in the year 314. Saint Basil the Great delivered a homily on Saint Gordius, mentioning that some of those in his audience had been present at the Saint’s martyrdom.” (<i>Great Horologion</i>)</p>"
+  },
+  {
+   "title": "Our Holy Mother Genevieve of Paris (ca. 502)",
+   "story": "<p>She was born near Paris to a family of wealthy landowners. When she was about ten years old St Germanus of Auxerre (July 31), passing through the region on his way to Britain, discerned a special divine purpose for her, and told her parents that she had been chosen for the salvation of many. “He asked her that day, and early the next, if she would consecrate herself to holy virginity for Christ and, on both occasions, she answered that it was her dearest wish. Then he blessed her and gave her a copper coin inscribed with the Cross to wear around her neck, telling her never to wear gold, silver or pearls, but to elevate her mind above the small beauties of this world in order to inherit eternal and heavenly adornments.” (<i>Synaxarion</i>)</p>\n<p>Convents were unknown at that time in Gaul, so Genevieve lived as a solitary, in a cell in her own house, first with her parents then, after their death, with her godmother in Paris. She devoted herself to the poor, giving away everything that came into her hands, except the small amount that she needed to feed herself on bread and beans. (When she passed the age of fifty, she was commanded by the bishops to add some fish and milk to her diet). She kept Lent from Theophany to Pascha, during which time she never left her house. She was never afraid to rebuke the powerful for their oppression of the weak and the poor, and thus earned many powerful enemies; but the people’s love for her, and the support of the Church, kept her from persecution.</p>\n<p>It became her custom to walk to church on Sundays in procession with her household and many pious laypeople. Once the candle borne at the front of the procession (it was still dark) blew out in a rainstorm. The Saint asked for the candle and, when she took it in her hand, it re-lit and stayed lighted until they reached the church. At several other times, candles lit spontaneously in her hand; for this reason her icon shows her holding a candle.</p>\n<p>She traveled throughout Gaul (modern-day France) on church business, being greeted with all the honors usually accorded a bishop. Several times she saved the city of Paris from the assaults of barbarian tribes through her prayers, by pleading with barbarian chieftains, and once by organizing a convoy to bring grain to the besieged city.</p>\n<p>Saint Genevieve reposed in peace at the age of eighty. Through the centuries since then, she has shown her holy protection of the city of Paris countless times, and her relics in the Church of Saint Genevieve have wrought innumerable healings. Her relics were many times carried in huge processions in times of war, pestilence or other national trial. These relics were mostly burned and thrown into the River Seine by the godless Revolutionaries in 1793, but, as the <i>Synaxarion</i> concludes, “those who continue to invoke Saint Genevieve with faith, find her to be well and truly alive.”</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2027/1/3/?translation=lxx2012-web"
+}

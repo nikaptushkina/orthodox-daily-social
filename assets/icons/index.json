@@ -60,7 +60,7 @@
   "is_icon": true
  },
  "Hieromartyr Ignatius the Godbearer": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-20",
   "file": null,
   "page": null
  },
@@ -255,7 +255,7 @@
   "page": null
  },
  "Holy Ten Martyrs of Crete": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-20",
   "file": null,
   "page": null
  },
@@ -399,7 +399,7 @@
   "page": null
  },
  "Our Father among the Saints Basil the Great (379).": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-20",
   "file": null,
   "page": null
  },
@@ -439,7 +439,7 @@
   "page": null
  },
  "Our Holy Father Constantine of Synnada (7th c.)": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-20",
   "file": null,
   "page": null
  },
@@ -483,7 +483,7 @@
   "is_icon": true
  },
  "Our Holy Father Nahum of Ochrid, Wonderworker and Enlightener of the Slavs (ca. 900)": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-20",
   "file": null,
   "page": null
  },
@@ -627,7 +627,7 @@
   "page": null
  },
  "Our Venerable Father Marcellus, Abbot of the Monastery of the Unsleeping Ones (485)": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-20",
   "file": null,
   "page": null
  },
@@ -640,7 +640,7 @@
   "is_icon": false
  },
  "Our Venerable Father Paul, Archbishop of Neocaesarea (4th c.)": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-20",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Paul_of_Neocaesarea"
  },
@@ -925,13 +925,21 @@
   "file": null,
   "page": null
  },
+ "Synaxis of Seventy Apostles": {
+  "checked": "2026-12-20",
+  "file": "assets/icons/synaxis-of-seventy-apostles.jpg",
+  "page": "https://en.wikipedia.org/wiki/Seventy_disciples",
+  "credit": "Icon: Wikimedia Commons · CC BY-SA 4.0",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Ikon%C3%AB_e_t%C3%AB_Shtat%C3%ABdhjet%C3%AB_Apostujve.jpg",
+  "is_icon": true
+ },
  "Synaxis of the Chief Captains of the Heavenly Host, Michael and Gabriel, and of the other Bodiless Powers of Heaven": {
   "checked": "2026-11-06",
   "file": null,
   "page": null
  },
  "Synaxis of the Most Holy Theotokos.": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-20",
   "file": null,
   "page": null
  },
@@ -952,6 +960,14 @@
   "checked": "2026-11-21",
   "file": null,
   "page": null
+ },
+ "The Ethiopian Eunuch of Queen Candace": {
+  "checked": "2026-12-20",
+  "file": "assets/icons/the-ethiopian-eunuch-of-queen-candace.jpg",
+  "page": "https://en.wikipedia.org/wiki/Ethiopian_eunuch",
+  "credit": "Icon: Wikimedia Commons · CC0",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Icon_of_Djan_Darada.jpg",
+  "is_icon": true
  },
  "The Flight into Egypt of the Holy Family": {
   "checked": "2026-12-11",
@@ -1038,6 +1054,11 @@
  },
  "Ven. Patapius of Thebes": {
   "checked": "2026-12-06",
+  "file": null,
+  "page": null
+ },
+ "Venerable Apollinaria (5th c.)": {
+  "checked": "2026-12-20",
   "file": null,
   "page": null
  },

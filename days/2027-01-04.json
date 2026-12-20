@@ -1,0 +1,206 @@
+{
+ "pascha_distance": 267,
+ "julian_day_number": 2461410,
+ "year": 2027,
+ "month": 1,
+ "day": 4,
+ "weekday": 1,
+ "tone": 6,
+ "titles": [
+  "Monday of the 32nd week after Pentecost"
+ ],
+ "summary_title": "Forefeast of Theophany",
+ "feast_level": 0,
+ "feast_level_description": "Liturgy",
+ "feasts": [
+  "Forefeast of Theophany"
+ ],
+ "fast_level": 0,
+ "fast_level_desc": "No Fast",
+ "fast_exception": 11,
+ "fast_exception_desc": "Fast Free",
+ "fast_abstentions": [],
+ "saints": [
+  "Synaxis of Seventy Apostles",
+  "Our Righteous Father Theoctistus, Abbot of Cucomo in Sicily",
+  "Nikephoros the Leper",
+  "New Martyr Onuphrios",
+  "Righteous Euthymios of Vatopedi",
+  "Eustathios Archbishop of Serbia",
+  "The Ethiopian Eunuch of Queen Candace",
+  "Venerable Apollinaria (5th c.)"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  0,
+  1
+ ],
+ "readings": [
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "James 2.14-26",
+   "short_display": "Jas 2.14-26",
+   "passage": [
+    {
+     "book": "JAS",
+     "chapter": 2,
+     "verse": 14,
+     "content": "What good is it, my brothers, if a man says he has faith, but has no works? Can faith save him?",
+     "paragraph_start": true
+    },
+    {
+     "book": "JAS",
+     "chapter": 2,
+     "verse": 15,
+     "content": "And if a brother or sister is naked and in lack of daily food,",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 2,
+     "verse": 16,
+     "content": "and one of you tells them, “Go in peace. Be warmed and filled;” yet you didn’t give them the things the body needs, what good is it?",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 2,
+     "verse": 17,
+     "content": "Even so faith, if it has no works, is dead in itself.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 2,
+     "verse": 18,
+     "content": "Yes, a man will say, “You have faith, and I have works.” Show me your faith without works, and I will show you my faith by my works.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 2,
+     "verse": 19,
+     "content": "You believe that God is one. You do well. The demons also believe—and shudder.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JAS",
+     "chapter": 2,
+     "verse": 20,
+     "content": "But do you want to know, vain man, that faith apart from works is dead?",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 2,
+     "verse": 21,
+     "content": "Wasn’t Abraham our father justified by works, in that he offered up Isaac his son on the altar?",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 2,
+     "verse": 22,
+     "content": "You see that faith worked with his works, and by works faith was perfected.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 2,
+     "verse": 23,
+     "content": "So the Scripture was fulfilled which says, “Abraham believed God, and it was accounted to him as righteousness,” and he was called the friend of God.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 2,
+     "verse": 24,
+     "content": "You see then that by works a man is justified, and not only by faith.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 2,
+     "verse": 25,
+     "content": "In the same way, wasn’t Rahab the prostitute also justified by works when she received the messengers and sent them out another way?",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 2,
+     "verse": 26,
+     "content": "For as the body apart from the spirit is dead, even so faith apart from works is dead.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Luke",
+   "description": "",
+   "display": "Luke 17.20-25",
+   "short_display": "Luke 17.20-25",
+   "passage": [
+    {
+     "book": "LUK",
+     "chapter": 17,
+     "verse": 20,
+     "content": "Being asked by the Pharisees when God’s Kingdom would come, he answered them, “God’s Kingdom doesn’t come with observation;",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 17,
+     "verse": 21,
+     "content": "neither will they say, ‘Look, here!’ or, ‘Look, there!’ for behold, God’s Kingdom is within you.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 17,
+     "verse": 22,
+     "content": "He said to the disciples, “The days will come when you will desire to see one of the days of the Son of Man, and you will not see it.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 17,
+     "verse": 23,
+     "content": "They will tell you, ‘Look, here!’ or ‘Look, there!’ Don’t go away or follow after them,",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 17,
+     "verse": 24,
+     "content": "for as the lightning, when it flashes out of one part under the sky, shines to another part under the sky, so will the Son of Man be in his day.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 17,
+     "verse": 25,
+     "content": "But first, he must suffer many things and be rejected by this generation.",
+     "paragraph_start": false
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Synaxis of Seventy Apostles",
+   "story": "<p>In addition to the Twelve Apostles, our Lord appointed seventy disciples to go forth and bring the Good News to the world (see Luke ch. 10). Others were later added to this company by the Holy Apostles, so that their number in fact exceeds seventy, though all are still referred to as “of the Seventy.”</p>\n<p>On this day we also commemorate the company of those who have been sent forth by the Holy Spirit through the centuries to proclaim the joyous Gospel of Christ.</p>"
+  },
+  {
+   "title": "The Ethiopian Eunuch of Queen Candace",
+   "story": "<p>His baptism by the holy Apostle Philip is told in Acts ch. 8. He was already seeking out the things of God — the story shows him reading the Book of Isaiah, and specifies that he was going to Jerusalem to worship. He returned home (“rejoicing”, say the scriptures) and proclaimed the Gospel of Christ in his native land; the ancient Church of Ethiopia traces its beginnings to his mission. He died a martyr’s death.</p>"
+  },
+  {
+   "title": "Venerable Apollinaria (5th c.)",
+   "story": "<p>She was a maiden of high rank, the daughter of a magistrate named Anthimus in the city of Rome. Filled with love for Christ, she prevailed on her parents to allow her to travel on pilgrimage to the Holy Land. In Jerusalem she dismissed most of her attendants, gave her jewels, fine clothes and money to the poor, and went on to Egypt accompanied only by two trusted servants. Near Alexandria she slipped away from them and fled to a forest, where she lived in ascesis for many years. She then made her way to Sketis, the famous desert monastic colony, and presented herself as a eunuch named Dorotheos. In this guise she was accepted as a monk.</p>\n<p>Anthimus, having lost his elder daughter, was visited with another grief: his younger daughter was afflicted by a demon. He sent this daughter to Sketis, asking the holy fathers there to aid her by their prayers. They put her under the care of “Dorotheos”, who after days of constant prayer effected the complete cure of her (unknowing) sister. When the girl got back home it was discovered that she was pregnant, and Anthimus angrily ordered that the monk who had cared for her be sent to him. He was astonished to find that “Dorotheos” was his own daughter Apollinaria, whom he had abandoned hope of seeing again. After some days the holy woman returned to Sketis, still keeping her identity secret from her fellow-monks. Only at her death was her true story discovered.</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2027/1/4/?translation=lxx2012-web"
+}

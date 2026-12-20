@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-20",
+ "story": {
+  "date_line": "Sunday · December 20",
+  "title": "Sunday before Nativity",
+  "subtitle": "The Lord’s Day · Tone 4",
+  "commemorating": "Hieromartyr Ignatius the Godbearer · St John of Kronstadt",
+  "fasting": "Wine and oil allowed",
+  "readings": [
+   {
+    "label": "Readings of the day",
+    "refs": [
+     "Hebrews 11:9–10, 17–23, 32–40",
+     "Matthew 1:1–25"
+    ]
+   }
+  ],
+  "accent": "feast"
+ },
+ "feed": {
+  "kind": "week_ahead",
+  "accent": "ordinary",
+  "range_line": "December 20 – 26",
+  "rows": [
+   {
+    "day": "Sun 20",
+    "title": "Sunday before Nativity",
+    "fast": "Wine and oil allowed",
+    "fast_kind": "fast"
+   },
+   {
+    "day": "Mon 21",
+    "title": "Virgin Martyr Juliana and Companions",
+    "fast": "Strict fast",
+    "fast_kind": "fast"
+   },
+   {
+    "day": "Tue 22",
+    "title": "Greatmartyr Anastasia and Companions",
+    "fast": "Wine and oil allowed",
+    "fast_kind": "fast"
+   },
+   {
+    "day": "Wed 23",
+    "title": "Holy Ten Martyrs of Crete",
+    "fast": "Strict fast",
+    "fast_kind": "fast"
+   },
+   {
+    "day": "Thu 24",
+    "title": "Eve of Nativity",
+    "fast": "Strict fast",
+    "fast_kind": "fast"
+   },
+   {
+    "day": "Fri 25",
+    "title": "Nativity of Christ",
+    "fast": "No fast",
+    "fast_kind": "none"
+   },
+   {
+    "day": "Sat 26",
+    "title": "Saturday after Nativity",
+    "fast": "No fast",
+    "fast_kind": "none"
+   }
+  ],
+  "banner": "Friday: Nativity of Christ",
+  "end": {
+   "kicker": "Coming next",
+   "title": "Sunday after Nativity",
+   "date": "Sunday, December 27",
+   "line": "A feast of the Church year.",
+   "accent": "feast"
+  },
+  "caption": "The week ahead, December 20 – 26 (New Calendar): feasts, saints and fasting at a glance.\n\nWe begin with the feast of the Sunday before Nativity, remembering also Hieromartyr Ignatius the Godbearer and St John of Kronstadt.\n\nThrough the week we remember Virgin Martyr Juliana, Greatmartyr Anastasia, and the Holy Ten Martyrs of Crete. The Nativity Fast leads to the feast of the Eve of Nativity on Thursday, followed by the feast of the Nativity of Christ on Friday and the feast of the Saturday after Nativity. Fasting is relaxed on Friday and Saturday.\n\nComing next: Sunday after Nativity on Sunday, December 27.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #OrthodoxFeasts #SaintOfTheDay #DailyPrayer"
+ }
+}

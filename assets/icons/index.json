@@ -219,6 +219,11 @@
   "file": null,
   "page": null
  },
+ "Holy Martyrs Theopemptus and Theonas (ca. 290)": {
+  "checked": "2026-12-21",
+  "file": null,
+  "page": null
+ },
  "Holy New Martyr Anastasius of Epirus (1750), and Daniel, whom he converted": {
   "checked": "2026-11-18",
   "file": null,
@@ -230,7 +235,7 @@
   "page": null
  },
  "Holy New Martyr George the Georgian (1770)": {
-  "checked": "2026-12-18",
+  "checked": "2026-12-21",
   "file": null,
   "page": null
  },
@@ -273,7 +278,7 @@
   "page": null
  },
  "Holy Virgin and Martyr Eugenia and her companions (ca. 190)": {
-  "checked": "2026-12-18",
+  "checked": "2026-12-21",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Saint_Eugenia"
  },
@@ -562,7 +567,7 @@
   "is_icon": true
  },
  "Our Righteous Father Theodore the Branded, brother of St Theophanes the Hymnographer": {
-  "checked": "2026-12-18",
+  "checked": "2026-12-21",
   "file": null,
   "page": null
  },
@@ -646,6 +651,11 @@
  },
  "Our Venerable Father Tryphon of Kola, apostle of Laponia (1583), and his disciple the Holy Martyr Jonah (1590)": {
   "checked": "2026-12-15",
+  "file": null,
+  "page": null
+ },
+ "Our Venerable Mother Syncletike (4th c.)": {
+  "checked": "2026-12-21",
   "file": null,
   "page": null
  },
@@ -759,7 +769,7 @@
   "page": null
  },
  "Saint Procopius of Vyatka, Fool for Christ (1627)": {
-  "checked": "2026-12-18",
+  "checked": "2026-12-21",
   "file": null,
   "page": null
  },
@@ -1063,7 +1073,7 @@
   "page": null
  },
  "Venerable Juliana of Lazarevskoye (1604)": {
-  "checked": "2026-12-18",
+  "checked": "2026-12-21",
   "file": null,
   "page": null
  },
@@ -1076,7 +1086,7 @@
   "is_icon": true
  },
  "Virgin Martyr Juliana and Companions": {
-  "checked": "2026-12-18",
+  "checked": "2026-12-21",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Saint_Juliana"
  }

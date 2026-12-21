@@ -1,0 +1,2098 @@
+{
+ "pascha_distance": 268,
+ "julian_day_number": 2461411,
+ "year": 2027,
+ "month": 1,
+ "day": 5,
+ "weekday": 2,
+ "tone": 6,
+ "titles": [
+  "Tuesday of the 32nd week after Pentecost"
+ ],
+ "summary_title": "Eve of Theophany",
+ "feast_level": 0,
+ "feast_level_description": "Liturgy",
+ "feasts": [
+  "Eve of Theophany"
+ ],
+ "fast_level": 1,
+ "fast_level_desc": "Fast",
+ "fast_exception": 9,
+ "fast_exception_desc": "Strict Fast",
+ "fast_abstentions": [
+  "meat",
+  "fish",
+  "dairy",
+  "eggs",
+  "wine",
+  "oil"
+ ],
+ "saints": [
+  "Apollinaria of Egypt",
+  "Holy Martyrs Theopemptus and Theonas (ca. 290)",
+  "Our Venerable Mother Syncletike (4th c.)"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  25,
+  26
+ ],
+ "readings": [
+  {
+   "source": "1st Hour, Prophecy",
+   "book": "OT",
+   "description": "",
+   "display": "Isaiah 35.1-10",
+   "short_display": "Isa 35.1-10",
+   "passage": [
+    {
+     "book": "ISA",
+     "chapter": 35,
+     "verse": 1,
+     "content": "Be glad, you thirsty desert: let the wilderness exult, and flower as the lily.",
+     "paragraph_start": true
+    },
+    {
+     "book": "ISA",
+     "chapter": 35,
+     "verse": 2,
+     "content": "And the desert places of Jordan shall blossom and rejoice; the glory of Libanus has been given to it, and the honor of Carmel; and my people shall see the glory of the Lord, and the majesty of God.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 35,
+     "verse": 3,
+     "content": "Be strong, you⌃ relaxed hands and palsied knees.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 35,
+     "verse": 4,
+     "content": "Comfort one another, you⌃ faint-hearted; be strong, fear not; behold, our God renders judgment, and he will render it; he will come and save us.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 35,
+     "verse": 5,
+     "content": "Then shall the eyes of the blind be opened, and the ears of the deaf shall hear.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 35,
+     "verse": 6,
+     "content": "Then shall the lame man leap as an hart, and the tongue of the stammerers shall speak plainly; for water has burst forth in the desert, and a channel of water in a thirsty land.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 35,
+     "verse": 7,
+     "content": "And the dry land shall become pools, and a fountain of water shall be poured into the thirsty land; there shall there be a joy of birds, ready habitations and marshes.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 35,
+     "verse": 8,
+     "content": "There shall be there a pure way, and it shall be called a holy way; and there shall not pass by there any unclean person, neither shall there be there an unclean way; but the dispersed shall walk on it, and they shall not go astray.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 35,
+     "verse": 9,
+     "content": "And there shall be no lion there, neither shall any evil beast go up upon it, nor at all be found there; but the redeemed and gathered on the Lord's behalf, shall walk in it,",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 35,
+     "verse": 10,
+     "content": "and shall return, and come to Sion with joy, and everlasting joy shall be over their head; for on their head shall be praise and exultation, and joy shall take possession of them: sorrow and pain, and groaning have fled away.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "1st Hour, Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "Acts 13.25-33",
+   "short_display": "Acts 13.25-33",
+   "passage": [
+    {
+     "book": "ACT",
+     "chapter": 13,
+     "verse": 25,
+     "content": "As John was fulfilling his course, he said, ‘What do you suppose that I am? I am not he. But behold, one comes after me, the sandals of whose feet I am not worthy to untie.’",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 13,
+     "verse": 26,
+     "content": "“Brothers, children of the stock of Abraham, and those among you who fear God, the word of this salvation is sent out to you.",
+     "paragraph_start": true
+    },
+    {
+     "book": "ACT",
+     "chapter": 13,
+     "verse": 27,
+     "content": "For those who dwell in Jerusalem, and their rulers, because they didn’t know him, nor the voices of the prophets which are read every Sabbath, fulfilled them by condemning him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 13,
+     "verse": 28,
+     "content": "Though they found no cause for death, they still asked Pilate to have him killed.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 13,
+     "verse": 29,
+     "content": "When they had fulfilled all things that were written about him, they took him down from the tree and laid him in a tomb.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 13,
+     "verse": 30,
+     "content": "But God raised him from the dead,",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 13,
+     "verse": 31,
+     "content": "and he was seen for many days by those who came up with him from Galilee to Jerusalem, who are his witnesses to the people.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 13,
+     "verse": 32,
+     "content": "We bring you good news of the promise made to the fathers,",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 13,
+     "verse": 33,
+     "content": "that God has fulfilled this to us, their children, in that he raised up Jesus. As it is also written in the second psalm, ‘You are my Son. Today I have become your father.’",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "1st Hour, Gospel",
+   "book": "Matthew",
+   "description": "",
+   "display": "Matthew 3.1-11",
+   "short_display": "Matt 3.1-11",
+   "passage": [
+    {
+     "book": "MAT",
+     "chapter": 3,
+     "verse": 1,
+     "content": "In those days, John the Baptizer came, preaching in the wilderness of Judea, saying,",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 3,
+     "verse": 2,
+     "content": "“Repent, for the Kingdom of Heaven is at hand!”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 3,
+     "verse": 3,
+     "content": "For this is he who was spoken of by Isaiah the prophet, saying, “The voice of one crying in the wilderness, make the way of the Lord ready! Make his paths straight!”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 3,
+     "verse": 4,
+     "content": "Now John himself wore clothing made of camel’s hair with a leather belt around his waist. His food was locusts and wild honey.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 3,
+     "verse": 5,
+     "content": "Then people from Jerusalem, all of Judea, and all the region around the Jordan went out to him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 3,
+     "verse": 6,
+     "content": "They were baptized by him in the Jordan, confessing their sins.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 3,
+     "verse": 7,
+     "content": "But when he saw many of the Pharisees and Sadducees coming for his baptism, he said to them, “You offspring of vipers, who warned you to flee from the wrath to come?",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 3,
+     "verse": 8,
+     "content": "Therefore produce fruit worthy of repentance!",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 3,
+     "verse": 9,
+     "content": "Don’t think to yourselves, ‘We have Abraham for our father,’ for I tell you that God is able to raise up children to Abraham from these stones.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 3,
+     "verse": 10,
+     "content": "Even now the ax lies at the root of the trees. Therefore every tree that doesn’t produce good fruit is cut down, and cast into the fire.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 3,
+     "verse": 11,
+     "content": "“I indeed baptize you in water for repentance, but he who comes after me is mightier than I, whose sandals I am not worthy to carry. He will baptize you in the Holy Spirit.",
+     "paragraph_start": true
+    }
+   ]
+  },
+  {
+   "source": "3rd Hour, Prophecy",
+   "book": "OT",
+   "description": "",
+   "display": "Isaiah 1.16-20",
+   "short_display": "Isa 1.16-20",
+   "passage": [
+    {
+     "book": "ISA",
+     "chapter": 1,
+     "verse": 16,
+     "content": "Wash you, be clean; remove your iniquities from your souls before my eyes; cease from your iniquities;",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 1,
+     "verse": 17,
+     "content": "learn to do well; diligently seek judgment, deliver him that is suffering wrong, plead for the orphan, and obtain justice for the widow.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 1,
+     "verse": 18,
+     "content": "And come, let us reason together, says the Lord: and though your sins be as purple, I will make them white as snow; and though they be as scarlet, I will make them white as wool.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 1,
+     "verse": 19,
+     "content": "And if you⌃ be willing, and listen to me, you⌃ shall eat the good of the land:",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 1,
+     "verse": 20,
+     "content": "but if you⌃ be not willing, nor listen to me, a sword shall devour you: for the mouth of the Lord has spoken this.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "3rd Hour, Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "Acts 19.1-8",
+   "short_display": "Acts 19.1-8",
+   "passage": [
+    {
+     "book": "ACT",
+     "chapter": 19,
+     "verse": 1,
+     "content": "While Apollos was at Corinth, Paul, having passed through the upper country, came to Ephesus and found certain disciples.",
+     "paragraph_start": true
+    },
+    {
+     "book": "ACT",
+     "chapter": 19,
+     "verse": 2,
+     "content": "He said to them, “Did you receive the Holy Spirit when you believed?” They said to him, “No, we haven’t even heard that there is a Holy Spirit.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "ACT",
+     "chapter": 19,
+     "verse": 3,
+     "content": "He said, “Into what then were you baptized?” They said, “Into John’s baptism.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "ACT",
+     "chapter": 19,
+     "verse": 4,
+     "content": "Paul said, “John indeed baptized with the baptism of repentance, saying to the people that they should believe in the one who would come after him, that is, in Christ Jesus.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "ACT",
+     "chapter": 19,
+     "verse": 5,
+     "content": "When they heard this, they were baptized in the name of the Lord Jesus.",
+     "paragraph_start": true
+    },
+    {
+     "book": "ACT",
+     "chapter": 19,
+     "verse": 6,
+     "content": "When Paul had laid his hands on them, the Holy Spirit came on them and they spoke with other languages and prophesied.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 19,
+     "verse": 7,
+     "content": "They were about twelve men in all.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 19,
+     "verse": 8,
+     "content": "He entered into the synagogue and spoke boldly for a period of three months, reasoning and persuading about the things concerning God’s Kingdom.",
+     "paragraph_start": true
+    }
+   ]
+  },
+  {
+   "source": "3rd Hour, Gospel",
+   "book": "Mark",
+   "description": "",
+   "display": "Mark 1.1-8",
+   "short_display": "Mark 1.1-8",
+   "passage": [
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 1,
+     "content": "The beginning of the Good News of Jesus Christ, the Son of God.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 2,
+     "content": "As it is written in the prophets, “Behold, I send my messenger before your face, who will prepare your way before you:",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 3,
+     "content": "the voice of one crying in the wilderness, ‘Make ready the way of the Lord! Make his paths straight!’”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 4,
+     "content": "John came baptizing in the wilderness and preaching the baptism of repentance for forgiveness of sins.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 5,
+     "content": "All the country of Judea and all those of Jerusalem went out to him. They were baptized by him in the Jordan river, confessing their sins.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 6,
+     "content": "John was clothed with camel’s hair and a leather belt around his waist. He ate locusts and wild honey.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 7,
+     "content": "He preached, saying, “After me comes he who is mightier than I, the strap of whose sandals I am not worthy to stoop down and loosen.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 8,
+     "content": "I baptized you in water, but he will baptize you in the Holy Spirit.”",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "6th Hour, Prophecy",
+   "book": "OT",
+   "description": "",
+   "display": "Isaiah 12.3-6",
+   "short_display": "Isa 12.3-6",
+   "passage": [
+    {
+     "book": "ISA",
+     "chapter": 12,
+     "verse": 3,
+     "content": "Draw you⌃ therefore water with joy out of the wells of salvation.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 12,
+     "verse": 4,
+     "content": "And in that day you shall say, sing to the Lord, call aloud upon his name, proclaim his glorious deeds among the Gentiles; make mention that his name is exalted.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 12,
+     "verse": 5,
+     "content": "Sing praise to the name of the Lord; for he has done great things: declare this in all the earth.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 12,
+     "verse": 6,
+     "content": "Exalt and rejoice, you⌃ that dwell in Sion: for the Holy One of Israel is exalted in the midst of her.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "6th Hour, Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "Romans 6.3-11",
+   "short_display": "Rom 6.3-11",
+   "passage": [
+    {
+     "book": "ROM",
+     "chapter": 6,
+     "verse": 3,
+     "content": "Or don’t you know that all of us who were baptized into Christ Jesus were baptized into his death?",
+     "paragraph_start": false
+    },
+    {
+     "book": "ROM",
+     "chapter": 6,
+     "verse": 4,
+     "content": "We were buried therefore with him through baptism into death, that just as Christ was raised from the dead through the glory of the Father, so we also might walk in newness of life.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ROM",
+     "chapter": 6,
+     "verse": 5,
+     "content": "For if we have become united with him in the likeness of his death, we will also be part of his resurrection;",
+     "paragraph_start": true
+    },
+    {
+     "book": "ROM",
+     "chapter": 6,
+     "verse": 6,
+     "content": "knowing this, that our old man was crucified with him, that the body of sin might be done away with, so that we would no longer be in bondage to sin.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ROM",
+     "chapter": 6,
+     "verse": 7,
+     "content": "For he who has died has been freed from sin.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ROM",
+     "chapter": 6,
+     "verse": 8,
+     "content": "But if we died with Christ, we believe that we will also live with him,",
+     "paragraph_start": false
+    },
+    {
+     "book": "ROM",
+     "chapter": 6,
+     "verse": 9,
+     "content": "knowing that Christ, being raised from the dead, dies no more. Death no longer has dominion over him!",
+     "paragraph_start": false
+    },
+    {
+     "book": "ROM",
+     "chapter": 6,
+     "verse": 10,
+     "content": "For the death that he died, he died to sin one time; but the life that he lives, he lives to God.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ROM",
+     "chapter": 6,
+     "verse": 11,
+     "content": "Thus consider yourselves also to be dead to sin, but alive to God in Christ Jesus our Lord.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "6th Hour, Gospel",
+   "book": "Mark",
+   "description": "",
+   "display": "Mark 1.9-15",
+   "short_display": "Mark 1.9-15",
+   "passage": [
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 9,
+     "content": "In those days, Jesus came from Nazareth of Galilee, and was baptized by John in the Jordan.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 10,
+     "content": "Immediately coming up from the water, he saw the heavens parting and the Spirit descending on him like a dove.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 11,
+     "content": "A voice came out of the sky, “You are my beloved Son, in whom I am well pleased.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 12,
+     "content": "Immediately the Spirit drove him out into the wilderness.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 13,
+     "content": "He was there in the wilderness forty days, tempted by Satan. He was with the wild animals; and the angels were serving him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 14,
+     "content": "Now after John was taken into custody, Jesus came into Galilee, preaching the Good News of God’s Kingdom,",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 15,
+     "content": "and saying, “The time is fulfilled, and God’s Kingdom is at hand! Repent, and believe in the Good News.”",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "9th Hour, Prophecy",
+   "book": "OT",
+   "description": "",
+   "display": "Isaiah 49.8-15",
+   "short_display": "Isa 49.8-15",
+   "passage": [
+    {
+     "book": "ISA",
+     "chapter": 49,
+     "verse": 8,
+     "content": "Thus says the Lord, In an acceptable time have I heard you, and in a day of salvation have I succored you: and I have formed you, and given you for a covenant of the nations, to establish the earth, and to cause to inherit the desert heritages:",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 49,
+     "verse": 9,
+     "content": "saying to them that are in bonds, Go forth; and bidding them that are in darkness show themselves. They shall be fed in all the ways, and in all the paths shall be their pasture.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 49,
+     "verse": 10,
+     "content": "They shall not hunger, neither shall they thirst; neither shall the heat nor the sun strike them; but he that has mercy on them shall comfort them, and by fountains of waters shall he lead them.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 49,
+     "verse": 11,
+     "content": "And I will make every mountain a way, and every path a pasture to them.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 49,
+     "verse": 12,
+     "content": "Behold, these shall come from far: and these from the north and the west, and others from the land of the Persians.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 49,
+     "verse": 13,
+     "content": "Rejoice, you⌃ heavens; and let the earth be glad: let the mountains break forth with joy; for the Lard has had mercy on his people, and has comforted the lowly ones of his people.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 49,
+     "verse": 14,
+     "content": "But Sion said, The Lord has forsaken me, and, The Lord has forgotten me.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 49,
+     "verse": 15,
+     "content": "Will a woman forget her child, so as not to have compassion upon the offspring of her womb? but if a woman should even forget these, yet I will not forget you, says the Lord.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "9th Hour, Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "Titus 2.11-14, 3.4-7",
+   "short_display": "Titus 2.11-14, 3.4-7",
+   "passage": [
+    {
+     "book": "TIT",
+     "chapter": 2,
+     "verse": 11,
+     "content": "For the grace of God has appeared, bringing salvation to all men,",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 2,
+     "verse": 12,
+     "content": "instructing us to the intent that, denying ungodliness and worldly lusts, we would live soberly, righteously, and godly in this present age;",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 2,
+     "verse": 13,
+     "content": "looking for the blessed hope and appearing of the glory of our great God and Savior, Jesus Christ,",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 2,
+     "verse": 14,
+     "content": "who gave himself for us, that he might redeem us from all iniquity and purify for himself a people for his own possession, zealous for good works.",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 3,
+     "verse": 4,
+     "content": "But when the kindness of God our Savior and his love toward mankind appeared,",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 3,
+     "verse": 5,
+     "content": "not by works of righteousness which we did ourselves, but according to his mercy, he saved us through the washing of regeneration and renewing by the Holy Spirit,",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 3,
+     "verse": 6,
+     "content": "whom he poured out on us richly through Jesus Christ our Savior;",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 3,
+     "verse": 7,
+     "content": "that being justified by his grace, we might be made heirs according to the hope of eternal life.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "9th Hour, Gospel",
+   "book": "Matthew",
+   "description": "",
+   "display": "Matthew 3.13-17",
+   "short_display": "Matt 3.13-17",
+   "passage": [
+    {
+     "book": "MAT",
+     "chapter": 3,
+     "verse": 13,
+     "content": "Then Jesus came from Galilee to the Jordan to John, to be baptized by him.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 3,
+     "verse": 14,
+     "content": "But John would have hindered him, saying, “I need to be baptized by you, and you come to me?”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 3,
+     "verse": 15,
+     "content": "But Jesus, answering, said to him, “Allow it now, for this is the fitting way for us to fulfill all righteousness.” Then he allowed him.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 3,
+     "verse": 16,
+     "content": "Jesus, when he was baptized, went up directly from the water: and behold, the heavens were opened to him. He saw the Spirit of God descending as a dove, and coming on him.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 3,
+     "verse": 17,
+     "content": "Behold, a voice out of the heavens said, “This is my beloved Son, with whom I am well pleased.”",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Genesis 1.1-13",
+   "short_display": "Gen 1.1-13",
+   "passage": [
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 1,
+     "content": "In the beginning God made the heaven and the earth.",
+     "paragraph_start": true
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 2,
+     "content": "But the earth was unsightly and unfurnished, and darkness was over the deep, and the Spirit of God moved over the water.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 3,
+     "content": "And God said, Let there be light, and there was light.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 4,
+     "content": "And God saw the light that it was good, and God divided between the light and the darkness.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 5,
+     "content": "And God called the light Day, and the darkness he called Night, and there was evening and there was morning, the first day.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 6,
+     "content": "And God said, Let there be a firmament in the midst of the water, and let it be a division between water and water, and it was so.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 7,
+     "content": "And God made the firmament, and God divided between the water which was under the firmament and the water which was above the firmament.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 8,
+     "content": "And God called the firmament Heaven, and God saw that it was good, and there was evening and there was morning, the second day.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 9,
+     "content": "And God said, Let the water which is under the heaven be collected into one place, and let the dry land appear, and it was so. And the water which was under the heaven was collected into its places, and the dry land appeared.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 10,
+     "content": "And God called the dry land Earth, and the gatherings of the waters he called Seas, and God saw that it was good.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 11,
+     "content": "And God said, Let the earth bring forth the herb of grass bearing seed according to its kind and according to its likeness, and the fruit tree bearing fruit whose seed is in it, according to its kind on the earth, and it was so.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 12,
+     "content": "And the earth brought forth the herb of grass bearing seed according to its kind and according to its likeness, and the fruit tree bearing fruit whose seed is in it, according to its kind on the earth, and God saw that it was good.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 1,
+     "verse": 13,
+     "content": "And there was evening and there was morning, the third day.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Exodus 14.15-18, 21-23, 27-29",
+   "short_display": "Exod 14.15-18, 21-23, 27-29",
+   "passage": [
+    {
+     "book": "EXO",
+     "chapter": 14,
+     "verse": 15,
+     "content": "and the Lord said to Moses, Why do you cry to me? speak to the children of Israel, and let them proceed.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EXO",
+     "chapter": 14,
+     "verse": 16,
+     "content": "And do you lift up your rod, and stretch forth your hand over the sea, and divide it, and let the children of Israel enter into the midst of the sea on the dry land.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EXO",
+     "chapter": 14,
+     "verse": 17,
+     "content": "And behold! I will harden the heart of Pharao and of all the Egyptians, and they shall go in after them; and I will be glorified upon Pharao, and on all his host, and on his chariots and his horses.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EXO",
+     "chapter": 14,
+     "verse": 18,
+     "content": "And all the Egyptians shall know that I am the Lord, when I am glorified upon Pharao and upon his chariots and his horses.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EXO",
+     "chapter": 14,
+     "verse": 21,
+     "content": "And Moses stretched forth his hand over the sea, and the Lord carried back the sea with a strong south wind all the night, and made the sea dry, and the water was divided.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EXO",
+     "chapter": 14,
+     "verse": 22,
+     "content": "And the children of Israel went into the midst of the sea on the dry land, and the water of it was a wall on the right hand and a wall on the left.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EXO",
+     "chapter": 14,
+     "verse": 23,
+     "content": "And the Egyptians pursued them and went in after them, and every horse of Pharao, and his chariots, and his horsemen, into the midst of the sea.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EXO",
+     "chapter": 14,
+     "verse": 27,
+     "content": "And Moses stretched forth his hand over the sea, and the water returned to its place toward day; and the Egyptians fled from the water, and the Lord shook off the Egyptians in the midst of the sea.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EXO",
+     "chapter": 14,
+     "verse": 28,
+     "content": "and the water returned and covered the chariots and the riders, and all the forces of Pharao, who entered after them into the sea: and there was not left of them even one.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EXO",
+     "chapter": 14,
+     "verse": 29,
+     "content": "But the children of Israel went along dry land in the midst of the sea, and the water was to them a wall on the right hand, and a wall on the left.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Exodus 15.22-16.1",
+   "short_display": "Exod 15.22-16.1",
+   "passage": [
+    {
+     "book": "EXO",
+     "chapter": 15,
+     "verse": 22,
+     "content": "So Moses brought up the children of Israel from the Red Sea, and brought them into the wilderness of Sur; and they went three days in the wilderness, and found no water to drink.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EXO",
+     "chapter": 15,
+     "verse": 23,
+     "content": "and they came to Merrha, and could not drink of Merrha, for it was bitter; therefore he named the name of that place, Bitterness.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EXO",
+     "chapter": 15,
+     "verse": 24,
+     "content": "And the people murmured against Moses, saying, What shall we drink?",
+     "paragraph_start": false
+    },
+    {
+     "book": "EXO",
+     "chapter": 15,
+     "verse": 25,
+     "content": "And Moses cried to the Lord, and the Lord showed him a tree, and he cast it into the water, and the water was sweetened: there he established to him ordinances and judgments, and there he proved him,",
+     "paragraph_start": false
+    },
+    {
+     "book": "EXO",
+     "chapter": 15,
+     "verse": 26,
+     "content": "and said, If you will indeed hear the voice of the Lord your God, and do things pleasing before him, and will listen to his commands, and keep all his ordinances, no disease which I have brought upon the Egyptians will I bring upon you, for I am the Lord your God that heals you.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EXO",
+     "chapter": 15,
+     "verse": 27,
+     "content": "And they came to Aelim, and there were there twelve fountains of water, and seventy stems of palm-trees; and they encamped there by the waters.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EXO",
+     "chapter": 16,
+     "verse": 1,
+     "content": "And they departed from Aelim, and all the congregation of the children of Israel came to the wilderness of Sin, which is between Aelim and Sina; and on the fifteenth day, in the second month after their departure from the land of Egypt,",
+     "paragraph_start": true
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Joshua 3.7-8, 15-17",
+   "short_display": "Josh 3.7-8, 15-17",
+   "passage": [
+    {
+     "book": "JOS",
+     "chapter": 3,
+     "verse": 7,
+     "content": "And the Lord said to Joshua, This day do I begin to exalt you before all the children of Israel, that they may know that as I was with Moses, so will I also be with you.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JOS",
+     "chapter": 3,
+     "verse": 8,
+     "content": "And now charge the priests that bear the ark of the covenant, saying, As soon as you⌃ shall enter on a part of the water of Jordan, then you⌃ shall stand in Jordan.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JOS",
+     "chapter": 3,
+     "verse": 15,
+     "content": "And when the priests that bore the ark of the covenant of the Lord entered upon Jordan, and the feet of the priests that bore the ark of the covenant of the Lord were dipped in part of the water of Jordan; (now Jordan overflowed all its banks about the time of wheat harvest:)",
+     "paragraph_start": false
+    },
+    {
+     "book": "JOS",
+     "chapter": 3,
+     "verse": 16,
+     "content": "then the waters that came down from above stopped; there stood one solid heap very far off, as far as the region of Kariathiarim, and the lower part came down to the sea of Araba, the salt sea, till it completely failed; and the people stood opposite Jericho.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JOS",
+     "chapter": 3,
+     "verse": 17,
+     "content": "And the priests that bore the ark of the covenant of the Lord stood on dry land in the midst of Jordan; and all the children of Israel went through on dry land, until all the people had completely gone over Jordan.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "4[2] Kings 2.6-14",
+   "short_display": "4 Kgs 2.6-14",
+   "passage": [
+    {
+     "book": "2KI",
+     "chapter": 2,
+     "verse": 6,
+     "content": "And Eliu said to him, Stay here, I pray you, for the Lord has sent me to Jordan. And Elisaie said, As the Lord lives and your soul lives, I will not leave you: and they both went on.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2KI",
+     "chapter": 2,
+     "verse": 7,
+     "content": "And fifty men of the sons of the prophets went also, and they stood opposite afar off: and both stood on the bank of Jordan.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2KI",
+     "chapter": 2,
+     "verse": 8,
+     "content": "And Eliu took his mantle, and wrapped it together, and struck the water: and the water was divided on this side and on that side, and they both went over on dry ground.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2KI",
+     "chapter": 2,
+     "verse": 9,
+     "content": "And it came to pass while they were crossing over, that Eliu said to Elisaie, Ask what I shall do for you before I am taken up from you. And Elisaie said, Let there be, I pray you, a double portion of your spirit upon me.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2KI",
+     "chapter": 2,
+     "verse": 10,
+     "content": "And Eliu said, You have asked a hard thing: if you shall see me when I am taken up from you, then shall it be so to you; and if not, it shall not be so.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2KI",
+     "chapter": 2,
+     "verse": 11,
+     "content": "And it came to pass as they were going, they went on talking; and, behold, a chariot of fire, and horses of fire, and it separated between them both; and Eliu was taken up in a whirlwind as it were into heaven.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2KI",
+     "chapter": 2,
+     "verse": 12,
+     "content": "And Elisaie saw, and cried, Father, father, the chariot of Israel, and the horseman thereof! And he saw him no more: and he took hold of his garments, and tore them into two pieces.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2KI",
+     "chapter": 2,
+     "verse": 13,
+     "content": "And Elisaie took up the mantle of Eliu, which fell from off him upon Elisaie; and Elisaie returned, and stood upon the brink of Jordan;",
+     "paragraph_start": false
+    },
+    {
+     "book": "2KI",
+     "chapter": 2,
+     "verse": 14,
+     "content": "and he took the mantle of Eliu, which fell from off him, and struck the water, and said, Where is the Lord God of Eliu? and he struck the waters, and they were divided hither and there; and Elisaie went over.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "4[2] Kings 5.9-14",
+   "short_display": "4 Kgs 5.9-14",
+   "passage": [
+    {
+     "book": "2KI",
+     "chapter": 5,
+     "verse": 9,
+     "content": "So Naiman came with horse and chariot, and stood at the door of the house of Elisaie.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2KI",
+     "chapter": 5,
+     "verse": 10,
+     "content": "And Elisaie sent a messenger to him, saying, Go and wash seven times in Jordan, and your flesh shall return to you, and you shall be cleansed.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2KI",
+     "chapter": 5,
+     "verse": 11,
+     "content": "And Naiman was angry, and departed, and said, Behold, I said, He will by all means come out to me, and stand, and call on the name of his God, and lay his hand upon the place, and recover the leper.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2KI",
+     "chapter": 5,
+     "verse": 12,
+     "content": "Are not the Abana and Pharphar, rivers of Damascus, better than all the waters of Israel? may I not go and wash in them, and be cleansed? and he turned and went away in a rage.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2KI",
+     "chapter": 5,
+     "verse": 13,
+     "content": "And his servants came near and said to him, Suppose the prophet had spoken a great thing to you, would you not perform it? yet he has but said to you, Wash, and be cleansed.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2KI",
+     "chapter": 5,
+     "verse": 14,
+     "content": "So Naiman went down, and dipped himself seven times in Jordan, according to the word of Elisaie: and his flesh returned to him as the flesh of a little child, and he was cleansed.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Isaiah 1.16-20",
+   "short_display": "Isa 1.16-20",
+   "passage": [
+    {
+     "book": "ISA",
+     "chapter": 1,
+     "verse": 16,
+     "content": "Wash you, be clean; remove your iniquities from your souls before my eyes; cease from your iniquities;",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 1,
+     "verse": 17,
+     "content": "learn to do well; diligently seek judgment, deliver him that is suffering wrong, plead for the orphan, and obtain justice for the widow.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 1,
+     "verse": 18,
+     "content": "And come, let us reason together, says the Lord: and though your sins be as purple, I will make them white as snow; and though they be as scarlet, I will make them white as wool.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 1,
+     "verse": 19,
+     "content": "And if you⌃ be willing, and listen to me, you⌃ shall eat the good of the land:",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 1,
+     "verse": 20,
+     "content": "but if you⌃ be not willing, nor listen to me, a sword shall devour you: for the mouth of the Lord has spoken this.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Genesis 32.1-10",
+   "short_display": "Gen 32.1-10",
+   "passage": [
+    {
+     "book": "GEN",
+     "chapter": 32,
+     "verse": 1,
+     "content": "And Jacob departed for his journey; and having looked up, he saw the host of God encamped; and the angels of God met him.",
+     "paragraph_start": true
+    },
+    {
+     "book": "GEN",
+     "chapter": 32,
+     "verse": 2,
+     "content": "And Jacob said, when he saw them, This is the Camp of God; and he called the name of that place, Encampments.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 32,
+     "verse": 3,
+     "content": "And Jacob sent messengers before him to Esau his brother to the land of Seir, to the country of Edom.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 32,
+     "verse": 4,
+     "content": "And he charged them, saying, Thus shall you⌃ say to my lord Esau: Thus says your servant Jacob; I have sojourned with Laban and tarried until now.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 32,
+     "verse": 5,
+     "content": "And there were born to me oxen, and asses, and sheep, and menservants and women-servants; and I sent to tell my lord Esau, that your servant might find grace in your sight.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 32,
+     "verse": 6,
+     "content": "And the messengers returned to Jacob, saying, We came to your brother Esau, and behold! he comes to meet you, and four hundred men with him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 32,
+     "verse": 7,
+     "content": "And Jacob was greatly terrified, and was perplexed; and he divided the people that was with him, and the cows, and the camels, and the sheep, into two camps.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 32,
+     "verse": 8,
+     "content": "And Jacob said, If Esau should come to one camp, and strike it, the other camp shall be in safety.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 32,
+     "verse": 9,
+     "content": "And Jacob said, God of my father Abraam, and God of my father Isaac, O Lord, you are he that said to me, Depart quickly to the land of your birth, and I will do you good.",
+     "paragraph_start": false
+    },
+    {
+     "book": "GEN",
+     "chapter": 32,
+     "verse": 10,
+     "content": "Let there be to me a sufficiency of all the justice and all the truth which you have wrought with your servant; for with this my staff I passed over this Jordan, and now I am become two camps.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Exodus 2.5-10",
+   "short_display": "Exod 2.5-10",
+   "passage": [
+    {
+     "book": "EXO",
+     "chapter": 2,
+     "verse": 5,
+     "content": "And the daughter of Pharao came down to the river to bathe; and her maids walked by the river's side, and having seen the ark in the ooze, she sent her maid, and took it up.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EXO",
+     "chapter": 2,
+     "verse": 6,
+     "content": "And having opened it, she sees the babe weeping in the ark: and the daughter of Pharao had compassion on it, and said, This is one of the Hebrew's children.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EXO",
+     "chapter": 2,
+     "verse": 7,
+     "content": "And his sister said to the daughter of Pharao, Will you that I call to you a nurse of the Hebrews, and shall she suckle the child for you?",
+     "paragraph_start": false
+    },
+    {
+     "book": "EXO",
+     "chapter": 2,
+     "verse": 8,
+     "content": "And the daughter of Pharao said, Go: and the young woman went, and called the mother of the child.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EXO",
+     "chapter": 2,
+     "verse": 9,
+     "content": "And the daughter of Pharao said to her, Take care of this child, and suckled it for me, and I will give you the wages; and the woman took the child, and suckled it.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EXO",
+     "chapter": 2,
+     "verse": 10,
+     "content": "And when the boy was grown, she brought him to the daughter of Pharao, and he became her son; and she called his name, Moses, saying, I took him out of the water.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Judges 6.36-40",
+   "short_display": "Judges 6.36-40",
+   "passage": [
+    {
+     "book": "JDG",
+     "chapter": 6,
+     "verse": 36,
+     "content": "And Gedeon said to God, If you will save Israel by my hand, as you have said,",
+     "paragraph_start": false
+    },
+    {
+     "book": "JDG",
+     "chapter": 6,
+     "verse": 37,
+     "content": "behold, I put the fleece of wool in the threshing floor: if there be dew on the fleece only, and drought on all the ground, I shall know that you will save Israel by my hand, as you have said.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JDG",
+     "chapter": 6,
+     "verse": 38,
+     "content": "And it was so: and he rose up early in the morning, and wrung the fleece, and dew dropped from the fleece, a bowl full of water.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JDG",
+     "chapter": 6,
+     "verse": 39,
+     "content": "And Gedeon said to God, Let not, I pray you, your anger be kindled with me, and I will speak yet once; I will even yet make one trial more with the fleece: let now the drought be upon the fleece only, and let there be dew on all the ground.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JDG",
+     "chapter": 6,
+     "verse": 40,
+     "content": "And God did so in that night; and there was drought on the fleece only, and on all the ground there was dew.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "3[1] Kings 18.30-39",
+   "short_display": "3 Kgs 18.30-39",
+   "passage": [
+    {
+     "book": "1KI",
+     "chapter": 18,
+     "verse": 30,
+     "content": "And Eliu said to the people, Come near to me. And all the people came near to him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1KI",
+     "chapter": 18,
+     "verse": 31,
+     "content": "And Eliu took twelve stones, according to the number of the tribes of Israel, as the Lord spoke to him, saying, Israel shall be your name.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1KI",
+     "chapter": 18,
+     "verse": 32,
+     "content": "And he built up the stones in the name of the Lord, and repaired the altar that had been broken down; and he made a trench that would hold two measures of seed round about the altar.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1KI",
+     "chapter": 18,
+     "verse": 33,
+     "content": "And he piled the cleft wood on the altar which he had made, and divided the whole burnt offering, and laid it on the wood, and laid it in order on the altar, and said, Fetch me four pitchers of water, and pour it on the whole burnt offering, and on the wood. And they did so.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1KI",
+     "chapter": 18,
+     "verse": 34,
+     "content": "And he said, Do it the second time. And they did it the second time. And he said, Do it the third time. And they did it the third time.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1KI",
+     "chapter": 18,
+     "verse": 35,
+     "content": "And the water ran round about the altar, and they filled the trench with water.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1KI",
+     "chapter": 18,
+     "verse": 36,
+     "content": "And Eliu cried aloud to the heaven, and said, Lord God of Abraam, and Isaac, and Israel, answer me, O Lord, answer me this day by fire, and let all this people know that you are the Lord, the God of Israel, and I am your servant, and for your sake I have wrought these works.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1KI",
+     "chapter": 18,
+     "verse": 37,
+     "content": "Hear me, O Lord, hear me, and let this people know that you are the Lord God, and you have turned back the heart of this people.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1KI",
+     "chapter": 18,
+     "verse": 38,
+     "content": "Then fire fell from the Lord out of heaven, and devoured the whole burnt offerings, and the wood and the water that was in the trench, and the fire licked up the stones and the earth.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1KI",
+     "chapter": 18,
+     "verse": 39,
+     "content": "And all the people fell upon their faces, and said, Truly the Lord is God; he is God.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "4[2] Kings 2.19-22",
+   "short_display": "4 Kgs 2.19-22",
+   "passage": [
+    {
+     "book": "2KI",
+     "chapter": 2,
+     "verse": 19,
+     "content": "And the men of the city said to Elisaie, Behold, the situation of the city is good, as our lord sees; but the waters are bad, and the ground barren.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2KI",
+     "chapter": 2,
+     "verse": 20,
+     "content": "And Elisaie said, Bring me a new pitcher, and put salt in it. And they took one, and brought it to him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2KI",
+     "chapter": 2,
+     "verse": 21,
+     "content": "And Elisaie went out to the spring of the waters, and cast salt therein, and says, Thus says the Lord, I have healed these waters; there shall not be any longer death thence or barren land.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2KI",
+     "chapter": 2,
+     "verse": 22,
+     "content": "And the waters were healed until this day, according to the word of Elisaie which he spoke.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Isaiah 49.8-15",
+   "short_display": "Isa 49.8-15",
+   "passage": [
+    {
+     "book": "ISA",
+     "chapter": 49,
+     "verse": 8,
+     "content": "Thus says the Lord, In an acceptable time have I heard you, and in a day of salvation have I succored you: and I have formed you, and given you for a covenant of the nations, to establish the earth, and to cause to inherit the desert heritages:",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 49,
+     "verse": 9,
+     "content": "saying to them that are in bonds, Go forth; and bidding them that are in darkness show themselves. They shall be fed in all the ways, and in all the paths shall be their pasture.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 49,
+     "verse": 10,
+     "content": "They shall not hunger, neither shall they thirst; neither shall the heat nor the sun strike them; but he that has mercy on them shall comfort them, and by fountains of waters shall he lead them.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 49,
+     "verse": 11,
+     "content": "And I will make every mountain a way, and every path a pasture to them.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 49,
+     "verse": 12,
+     "content": "Behold, these shall come from far: and these from the north and the west, and others from the land of the Persians.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 49,
+     "verse": 13,
+     "content": "Rejoice, you⌃ heavens; and let the earth be glad: let the mountains break forth with joy; for the Lard has had mercy on his people, and has comforted the lowly ones of his people.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 49,
+     "verse": 14,
+     "content": "But Sion said, The Lord has forsaken me, and, The Lord has forgotten me.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 49,
+     "verse": 15,
+     "content": "Will a woman forget her child, so as not to have compassion upon the offspring of her womb? but if a woman should even forget these, yet I will not forget you, says the Lord.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "Eve of Theophany",
+   "display": "1 Corinthians 9.19-27",
+   "short_display": "1 Cor 9.19-27",
+   "passage": [
+    {
+     "book": "1CO",
+     "chapter": 9,
+     "verse": 19,
+     "content": "For though I was free from all, I brought myself under bondage to all, that I might gain the more.",
+     "paragraph_start": true
+    },
+    {
+     "book": "1CO",
+     "chapter": 9,
+     "verse": 20,
+     "content": "To the Jews I became as a Jew, that I might gain Jews; to those who are under the law, as under the law, that I might gain those who are under the law;",
+     "paragraph_start": false
+    },
+    {
+     "book": "1CO",
+     "chapter": 9,
+     "verse": 21,
+     "content": "to those who are without law, as without law (not being without law toward God, but under law toward Christ), that I might win those who are without law.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1CO",
+     "chapter": 9,
+     "verse": 22,
+     "content": "To the weak I became as weak, that I might gain the weak. I have become all things to all men, that I may by all means save some.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1CO",
+     "chapter": 9,
+     "verse": 23,
+     "content": "Now I do this for the sake of the Good News, that I may be a joint partaker of it.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1CO",
+     "chapter": 9,
+     "verse": 24,
+     "content": "Don’t you know that those who run in a race all run, but one receives the prize? Run like that, so that you may win.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1CO",
+     "chapter": 9,
+     "verse": 25,
+     "content": "Every man who strives in the games exercises self-control in all things. Now they do it to receive a corruptible crown, but we an incorruptible.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1CO",
+     "chapter": 9,
+     "verse": 26,
+     "content": "I therefore run like that, not aimlessly. I fight like that, not beating the air,",
+     "paragraph_start": false
+    },
+    {
+     "book": "1CO",
+     "chapter": 9,
+     "verse": 27,
+     "content": "but I beat my body and bring it into submission, lest by any means, after I have preached to others, I myself should be disqualified.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Luke",
+   "description": "Eve of Theophany",
+   "display": "Luke 3.1-18",
+   "short_display": "Luke 3.1-18",
+   "passage": [
+    {
+     "book": "LUK",
+     "chapter": 3,
+     "verse": 1,
+     "content": "Now in the fifteenth year of the reign of Tiberius Caesar, Pontius Pilate being governor of Judea, and Herod being tetrarch of Galilee, and his brother Philip tetrarch of the region of Ituraea and Trachonitis, and Lysanias tetrarch of Abilene,",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 3,
+     "verse": 2,
+     "content": "during the high priesthood of Annas and Caiaphas, the word of God came to John, the son of Zacharias, in the wilderness.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 3,
+     "verse": 3,
+     "content": "He came into all the region around the Jordan, preaching the baptism of repentance for remission of sins.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 3,
+     "verse": 4,
+     "content": "As it is written in the book of the words of Isaiah the prophet, “The voice of one crying in the wilderness, ‘Make ready the way of the Lord. Make his paths straight.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 3,
+     "verse": 5,
+     "content": "Every valley will be filled. Every mountain and hill will be brought low. The crooked will become straight, and the rough ways smooth.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 3,
+     "verse": 6,
+     "content": "All flesh will see God’s salvation.’”",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 3,
+     "verse": 7,
+     "content": "He said therefore to the multitudes who went out to be baptized by him, “You offspring of vipers, who warned you to flee from the wrath to come?",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 3,
+     "verse": 8,
+     "content": "Therefore produce fruits worthy of repentance, and don’t begin to say among yourselves, ‘We have Abraham for our father;’ for I tell you that God is able to raise up children to Abraham from these stones!",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 3,
+     "verse": 9,
+     "content": "Even now the ax also lies at the root of the trees. Every tree therefore that doesn’t produce good fruit is cut down and thrown into the fire.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 3,
+     "verse": 10,
+     "content": "The multitudes asked him, “What then must we do?”",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 3,
+     "verse": 11,
+     "content": "He answered them, “He who has two coats, let him give to him who has none. He who has food, let him do likewise.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 3,
+     "verse": 12,
+     "content": "Tax collectors also came to be baptized, and they said to him, “Teacher, what must we do?”",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 3,
+     "verse": 13,
+     "content": "He said to them, “Collect no more than that which is appointed to you.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 3,
+     "verse": 14,
+     "content": "Soldiers also asked him, saying, “What about us? What must we do?” He said to them, “Extort from no one by violence, neither accuse anyone wrongfully. Be content with your wages.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 3,
+     "verse": 15,
+     "content": "As the people were in expectation, and all men reasoned in their hearts concerning John, whether perhaps he was the Christ,",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 3,
+     "verse": 16,
+     "content": "John answered them all, “I indeed baptize you with water, but he comes who is mightier than I, the strap of whose sandals I am not worthy to loosen. He will baptize you in the Holy Spirit and fire.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 3,
+     "verse": 17,
+     "content": "His winnowing fan is in his hand, and he will thoroughly cleanse his threshing floor, and will gather the wheat into his barn; but he will burn up the chaff with unquenchable fire.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 3,
+     "verse": 18,
+     "content": "Then with many other exhortations he preached good news to the people,",
+     "paragraph_start": true
+    }
+   ]
+  },
+  {
+   "source": "Great Blessing of Waters",
+   "book": "OT",
+   "description": "",
+   "display": "Isaiah 35.1-10",
+   "short_display": "Isa 35.1-10",
+   "passage": [
+    {
+     "book": "ISA",
+     "chapter": 35,
+     "verse": 1,
+     "content": "Be glad, you thirsty desert: let the wilderness exult, and flower as the lily.",
+     "paragraph_start": true
+    },
+    {
+     "book": "ISA",
+     "chapter": 35,
+     "verse": 2,
+     "content": "And the desert places of Jordan shall blossom and rejoice; the glory of Libanus has been given to it, and the honor of Carmel; and my people shall see the glory of the Lord, and the majesty of God.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 35,
+     "verse": 3,
+     "content": "Be strong, you⌃ relaxed hands and palsied knees.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 35,
+     "verse": 4,
+     "content": "Comfort one another, you⌃ faint-hearted; be strong, fear not; behold, our God renders judgment, and he will render it; he will come and save us.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 35,
+     "verse": 5,
+     "content": "Then shall the eyes of the blind be opened, and the ears of the deaf shall hear.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 35,
+     "verse": 6,
+     "content": "Then shall the lame man leap as an hart, and the tongue of the stammerers shall speak plainly; for water has burst forth in the desert, and a channel of water in a thirsty land.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 35,
+     "verse": 7,
+     "content": "And the dry land shall become pools, and a fountain of water shall be poured into the thirsty land; there shall there be a joy of birds, ready habitations and marshes.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 35,
+     "verse": 8,
+     "content": "There shall be there a pure way, and it shall be called a holy way; and there shall not pass by there any unclean person, neither shall there be there an unclean way; but the dispersed shall walk on it, and they shall not go astray.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 35,
+     "verse": 9,
+     "content": "And there shall be no lion there, neither shall any evil beast go up upon it, nor at all be found there; but the redeemed and gathered on the Lord's behalf, shall walk in it,",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 35,
+     "verse": 10,
+     "content": "and shall return, and come to Sion with joy, and everlasting joy shall be over their head; for on their head shall be praise and exultation, and joy shall take possession of them: sorrow and pain, and groaning have fled away.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Great Blessing of Waters",
+   "book": "OT",
+   "description": "",
+   "display": "Isaiah 55.1-13",
+   "short_display": "Isa 55.1-13",
+   "passage": [
+    {
+     "book": "ISA",
+     "chapter": 55,
+     "verse": 1,
+     "content": "You⌃ that thirst, go to the water, and all that have no money, go and buy; and eat and drink wine and fat without money or price.",
+     "paragraph_start": true
+    },
+    {
+     "book": "ISA",
+     "chapter": 55,
+     "verse": 2,
+     "content": "Therefore do you⌃ value at the price of money, and give your labor for that which will not satisfy? listen to me, and you⌃ shall eat that which is good, and your soul shall feast itself on good things.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 55,
+     "verse": 3,
+     "content": "Give heed with your ears, and follow my ways: listen to me, and your soul shall live in prosperity; and I will make with you an everlasting covenant, the sure mercies of David.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 55,
+     "verse": 4,
+     "content": "Behold I have made him a testimony among the Gentiles, a prince and commander to the Gentiles.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 55,
+     "verse": 5,
+     "content": "Nations which know you not, shall call upon you, and peoples which are not acquainted with you, shall flee to you for refuge, for the sake of the Lord your God, the Holy One of Israel; for he has glorified you.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 55,
+     "verse": 6,
+     "content": "Seek you⌃ the Lord, and when you⌃ find him, call upon him; and when he shall draw near to you,",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 55,
+     "verse": 7,
+     "content": "let the ungodly leave his ways, and the transgressor his counsels: and let him return to the Lord, and he shall find mercy; for he shall abundantly pardon your sins.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 55,
+     "verse": 8,
+     "content": "For my counsels are not as your counsels, nor are my ways as your ways, says the Lord.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 55,
+     "verse": 9,
+     "content": "But as the heaven is distant from the earth, so is my way distant from your ways, and your thoughts from my mind.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 55,
+     "verse": 10,
+     "content": "For as rain shall come down, or snow, from heaven, and shall not return until it have saturated the earth, and it bring forth, and bud, and give seed to the sower, and bread for food:",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 55,
+     "verse": 11,
+     "content": "so shall my word be, whatever shall proceed out of my mouth, it shall by no means turn back, until all the things which I willed shall have been accomplished; and I will make your ways prosperous, and will effect my commands.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 55,
+     "verse": 12,
+     "content": "For you⌃ shall go forth with joy, and shall be taught with gladness: for the mountains and the hills shall exult to welcome you with joy, and all the trees of the field shall applaud with their branches.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 55,
+     "verse": 13,
+     "content": "And instead of the bramble shall come up the cypress, and instead of the nettle shall come up the myrtle: and the Lord shall be for a name, and for an everlasting sign, and shall not fail.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Great Blessing of Waters",
+   "book": "OT",
+   "description": "",
+   "display": "Isaiah 12.3-6",
+   "short_display": "Isa 12.3-6",
+   "passage": [
+    {
+     "book": "ISA",
+     "chapter": 12,
+     "verse": 3,
+     "content": "Draw you⌃ therefore water with joy out of the wells of salvation.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 12,
+     "verse": 4,
+     "content": "And in that day you shall say, sing to the Lord, call aloud upon his name, proclaim his glorious deeds among the Gentiles; make mention that his name is exalted.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 12,
+     "verse": 5,
+     "content": "Sing praise to the name of the Lord; for he has done great things: declare this in all the earth.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ISA",
+     "chapter": 12,
+     "verse": 6,
+     "content": "Exalt and rejoice, you⌃ that dwell in Sion: for the Holy One of Israel is exalted in the midst of her.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Great Blessing of Waters",
+   "book": "Apostol",
+   "description": "Epistle",
+   "display": "1 Corinthians 10.1-4",
+   "short_display": "1 Cor 10.1-4",
+   "passage": [
+    {
+     "book": "1CO",
+     "chapter": 10,
+     "verse": 1,
+     "content": "Now I would not have you ignorant, brothers, that our fathers were all under the cloud, and all passed through the sea;",
+     "paragraph_start": true
+    },
+    {
+     "book": "1CO",
+     "chapter": 10,
+     "verse": 2,
+     "content": "and were all baptized into Moses in the cloud and in the sea;",
+     "paragraph_start": false
+    },
+    {
+     "book": "1CO",
+     "chapter": 10,
+     "verse": 3,
+     "content": "and all ate the same spiritual food;",
+     "paragraph_start": false
+    },
+    {
+     "book": "1CO",
+     "chapter": 10,
+     "verse": 4,
+     "content": "and all drank the same spiritual drink. For they drank of a spiritual rock that followed them, and the rock was Christ.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Great Blessing of Waters",
+   "book": "Mark",
+   "description": "Gospel",
+   "display": "Mark 1.9-11",
+   "short_display": "Mark 1.9-11",
+   "passage": [
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 9,
+     "content": "In those days, Jesus came from Nazareth of Galilee, and was baptized by John in the Jordan.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 10,
+     "content": "Immediately coming up from the water, he saw the heavens parting and the Spirit descending on him like a dove.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MRK",
+     "chapter": 1,
+     "verse": 11,
+     "content": "A voice came out of the sky, “You are my beloved Son, in whom I am well pleased.”",
+     "paragraph_start": false
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Holy Martyrs Theopemptus and Theonas (ca. 290)",
+   "story": "<p>Theopemptus was a bishop (some say in Nicomedia) who contested for Christ during the fierce persecutions of the Emperor Diocletian. For openly confessing the Faith, he was arrested and brought before the Emperor himself, whom he fearlessly convicted for his cruelty and ungodliness. The saint was then subjected to several cruel tortures, from which he miraculously emerged unhurt. He was given a deadly poison to drink, prepared by a sorcerer named Theonas. When Theonas saw that the holy bishop was unharmed by his potion, he was led to confess Christ. Finally, St Theopemptus was beheaded, and Theonas thrown in a pit and buried alive.</p>"
+  },
+  {
+   "title": "Our Venerable Mother Syncletike (4th c.)",
+   "story": "<p>She was the daughter of wealthy and devout parents in Alexandria. Though much desired as a bride for her great beauty, intelligence and wealth, she showed no interest in any worldly attraction and, when her parents died, gave away all of her large fortune. She then fled with her blind sister to the desert, where she became the foundress of monastic life for women in the Egyptian desert, just as St Anthony had for men. At first she attempted to struggle in solitude, hiding her ascetic labors from all and keeping strict silence before all people. But in time her holiness became known, and a company of young women formed around her, seeking to emulate and share in her way of life. At first she kept her silence even with them, but at last was forced out of love to give way to their pleas and reveal to them the wisdom that had been implanted in her. A settled monastic community grew around her, and she became known to all as Amma, the feminine form of the title Abba.</p>\n<p>At the age of eighty-five, she was stricken with an agonizing cancer that slowly destroyed and putrefied her body. She bore these heavy trials with patience and thanksgiving, and told her disciples: “If illness strikes us, let us not be distressed as though physical exhaustion could prevent us from singing God’s praises; for all these things are for our good and for the purification of our desires. Fasting and ascesis are enjoined on us only because of our appetites; so if illness has blunted their edge, there is no longer any need for ascetic labors. To endure illness patiently and to send up thanksgiving to God is the greatest ascesis of all.”</p>\n<p>Eventually her illness deprived her even of the power of speech, but it was said that the sight of her joyful and serene countenance amid her sufferings was better than any other teaching, and the faithful continued to flock to her to receive a blessing. After a three-month martyrdom, she departed this life, having predicted the day of her death.</p>\n<p>It is said that St Syncletike was the virgin who sheltered St Athanasius the Great when he was driven into hiding for more than a year by the Arians. Her biography, which the <i>Synaxarion</i> calls “one of the basic texts of Orthodox spirituality,” is attributed to St Athanasius.</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2027/1/5/?translation=lxx2012-web"
+}

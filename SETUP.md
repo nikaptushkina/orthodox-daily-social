@@ -101,7 +101,8 @@ If the day's branch already exists, because the day was already drafted, the dra
 | --- | --- |
 | Send a missing write-up | Comment `write-up:` and then the text, from a source you trust. The slides are written only from it, rebuilt, and the pull request is marked ready |
 | Send a missing or better icon | Comment `icon:` with a link, or paste the image with the word icon (as before) |
-| Change any text | **Files changed → `posts/<date>/content.json` → ⋯ → Edit file**, commit to the same branch. The images are rebuilt by themselves (*Rebuild a day's images*) |
+| Change any text | Comment `change:` and then what to change, in plain words (`change: slide 2 heading to Who she was`). The AI changes only that, the images are rebuilt, and a comment lists exactly what changed. Without the AI, write an exact swap: `change: "old words" -> "new words"`. Or edit it yourself: **Files changed → `posts/<date>/content.json` → ⋯ → Edit file**, commit to the same branch, and the images are rebuilt by themselves |
+| Several things at once | One command per comment: an `icon:` comment and a `change:` comment, not both in one |
 | Redo the whole day | **Actions → Draft the day's posts → Run workflow** with the date and **replace** ticked (tick **Leave the Reel out** to drop the Reel) |
 | Write a day entirely yourself | Create the branch `posts/<date>` with `posts/<date>/content.json` (copy a past day's and change it). The images are built and the pull request opens by itself |
 

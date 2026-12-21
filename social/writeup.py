@@ -15,7 +15,7 @@ import sys
 
 from . import ai
 from .build import ROOT, load_json
-from .draft import (SYSTEM, check_caption, check_paragraphs, verbatim_paragraphs, words)
+from .draft import (SYSTEM, check_caption, check_paragraphs, heading_guess, verbatim_paragraphs, words)
 
 
 def main():
@@ -71,6 +71,8 @@ def main():
             new = [" ".join(sents[i * k:(i + 1) * k]) for i in range(n)]
             new = [p for p in new if p] + [""] * (n - len([p for p in new if p]))
     feed[field] = new
+    if field == "life":  # he, she or they, now that there is a write-up to tell from
+        feed["heading"] = heading_guess(feed.get("name"), text)
     feed["caption"] = caption
     feed["needs"] = [x for x in feed.get("needs", []) if x != "write-up"]
     with open(path, "w", encoding="utf-8") as f:

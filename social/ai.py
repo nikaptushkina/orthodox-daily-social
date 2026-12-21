@@ -41,7 +41,8 @@ def available():
 def _post(url, headers, body, timeout=180):
     data = json.dumps(body).encode("utf-8")
     last = None
-    for attempt in range(3):
+    waits = [15, 30, 60, 90]   # about 3 minutes in all: a busy AI service often recovers within that
+    for attempt in range(len(waits) + 1):
         req = urllib.request.Request(url, data=data, headers={"Content-Type": "application/json", **headers})
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -53,7 +54,8 @@ def _post(url, headers, body, timeout=180):
                 break
         except (urllib.error.URLError, TimeoutError) as e:
             last = str(e)
-        time.sleep(10 * (attempt + 1))
+        if attempt < len(waits):
+            time.sleep(waits[attempt])
     raise RuntimeError(f"The AI service did not answer ({last})")
 
 

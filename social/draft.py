@@ -358,6 +358,27 @@ def tail(tags):
     return "\n\nFull day at the link in our bio.\n\n" + " ".join(tags)
 
 
+SINGLE_TITLES = ("Evangelist|Confessor|Wonderworker|Martyr|Hieromartyr|Greatmartyr|Great|Bishop|Archbishop|"
+                 "Metropolitan|Patriarch|Prophet|Apostle|Monk|Nun|Virgin|Holy|Righteous|Abbot|Hegumen|Healer|"
+                 "Unmercenary|Theologian|Fool|Companions")
+
+
+def heading_guess(name, text):
+    """'Who he was', 'Who she was' or 'Who they were', used when the AI can't choose.
+    Plural when the name speaks of several people ('Martyrs Thyrsus, Leucius …', 'Holy Ten Martyrs
+    of Crete', 'Righteous Joachim and Anna'); otherwise he or she from the pronouns in the
+    write-up's opening ('Virgin Martyr Juliana and Companions' is about her)."""
+    n = re.sub(r"Equal-to-the-Apostles|among the Saints", "", name or "")
+    if re.search(r"\b(Martyrs|Hieromartyrs|Saints|Sts|Fathers|Apostles|Prophets|Innocents|Youths|Children|"
+                 r"Brothers|Sisters|Virgins|Monks|Elders)\b", n) \
+            or re.search(r"\band\s+(?:(?:his|her)\s|(?!(?:" + SINGLE_TITLES + r")\b)[A-Z0-9])", n):
+        return "Who they were"
+    t = " ".join((text or "").split()[:150]).lower()
+    count = lambda ws: len(re.findall(r"\b(?:" + "|".join(ws) + r")\b", t))
+    return "Who she was" if count(["she", "her", "hers", "herself"]) > count(["he", "him", "his", "himself"]) \
+        else "Who he was"
+
+
 def intercession(name):
     n = re.sub(r"^(The|Our)\s+", "", name)
     if n.startswith("St "):
@@ -602,7 +623,7 @@ class Draft:
             "subtitle": W("title and place, only from the write-up ('Bishop of Colonia, monk of St Sabas'); under 55 characters",
                           "", check_text(55)),
             "dates": f"{short_md(d)} New Calendar · {short_md(old_calendar(d))} Old Calendar",
-            "heading": W("'Who he was', 'Who she was' or 'Who they were'", "Who he was",
+            "heading": W("'Who he was', 'Who she was' or 'Who they were'", heading_guess(name, text),
                          check_choice(["Who he was", "Who she was", "Who they were"])),
             "life": life if life else W(
                 "exactly two short paragraphs of 25–45 words each, written ONLY from this saint's write-up in the "

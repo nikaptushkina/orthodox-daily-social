@@ -24,7 +24,8 @@ jobs:
       github.event.issue.pull_request &&
       github.event.comment.author_association == 'OWNER' &&
       contains(github.event.comment.body, 'icon') &&
-      !startsWith(github.event.comment.body, 'write-up')
+      !startsWith(github.event.comment.body, 'write-up') &&
+      !startsWith(github.event.comment.body, 'change:') && !startsWith(github.event.comment.body, 'change ')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:

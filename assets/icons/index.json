@@ -37,7 +37,7 @@
   "is_icon": true
  },
  "Greatmartyr Anastasia and Companions": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-22",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Saint_Anastasia"
  },
@@ -530,7 +530,7 @@
   "is_icon": true
  },
  "Our Holy Father Simon the Outpourer of Myrrh, Founder of Simonopetra Monastery, Mt Athos (1287)": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-22",
   "file": null,
   "page": null
  },
@@ -678,9 +678,9 @@
   "is_icon": true
  },
  "Prophet Malachi": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-22",
   "file": null,
-  "page": null
+  "page": "https://en.wikipedia.org/wiki/Malachi_Martin"
  },
  "Prophet Nahum": {
   "checked": "2026-11-16",
@@ -787,7 +787,7 @@
   "is_icon": false
  },
  "Saint Zoticus, Cherisher of the Poor and Servant of Lepers (4th c)": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-22",
   "file": null,
   "page": null
  },
@@ -931,7 +931,7 @@
   "page": null
  },
  "St Theophylact, Archbishop of Ochrid (ca. 1126)": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-22",
   "file": null,
   "page": null
  },
@@ -987,6 +987,11 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Flight_into_Egypt_(12_Sinai).jpg",
   "is_icon": true
  },
+ "The Holy Theophany of our Lord, God and Savior Jesus Christ": {
+  "checked": "2026-12-22",
+  "file": null,
+  "page": null
+ },
  "The Martyrs of Africa, who suffered during the Vandal persecution (429 and following)": {
   "checked": "2026-12-07",
   "file": null,
@@ -1001,12 +1006,12 @@
   "is_icon": true
  },
  "The Shepherds who saw the Lord": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-22",
   "file": null,
   "page": null
  },
  "The Veneration of the Magi": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-22",
   "file": null,
   "page": null
  },

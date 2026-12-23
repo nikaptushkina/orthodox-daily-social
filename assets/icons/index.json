@@ -260,7 +260,7 @@
   "page": null
  },
  "Holy Ten Martyrs of Crete": {
-  "checked": "2026-12-20",
+  "checked": "2026-12-23",
   "file": null,
   "page": null
  },
@@ -393,6 +393,11 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Place_of_the_stoning_of_St._Stephen_in_Jerusalem.JPG",
   "is_icon": true
  },
+ "New Martyr Athanasius of Attalia (1700)": {
+  "checked": "2026-12-23",
+  "file": null,
+  "page": "https://en.wikipedia.org/wiki/Athanasius_of_Attalia"
+ },
  "New Martyr Nicholas of Chios (1754)": {
   "checked": "2026-10-31",
   "file": null,
@@ -404,7 +409,7 @@
   "page": null
  },
  "Our Father among the Saints Basil the Great (379).": {
-  "checked": "2026-12-20",
+  "checked": "2026-12-23",
   "file": null,
   "page": null
  },
@@ -444,7 +449,7 @@
   "page": null
  },
  "Our Holy Father Constantine of Synnada (7th c.)": {
-  "checked": "2026-12-20",
+  "checked": "2026-12-23",
   "file": null,
   "page": null
  },
@@ -488,7 +493,7 @@
   "is_icon": true
  },
  "Our Holy Father Nahum of Ochrid, Wonderworker and Enlightener of the Slavs (ca. 900)": {
-  "checked": "2026-12-20",
+  "checked": "2026-12-23",
   "file": null,
   "page": null
  },
@@ -592,6 +597,14 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Arsenios_the_Cappadocian_(%E2%80%A0_1924).jpg",
   "is_icon": true
  },
+ "Our Venerable Father Cedd, Bishop of Essex and Abbot of Lastingham (664)": {
+  "checked": "2026-12-23",
+  "file": "assets/icons/our-venerable-father-cedd-bishop-of-essex-and-abbot-of-lastingham-664.jpg",
+  "page": "https://en.wikipedia.org/wiki/Cedd",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Saint_cedd.jpg",
+  "is_icon": true
+ },
  "Our Venerable Father Demetrius of Basarabov (Romania) (13th c.)": {
   "checked": "2026-10-25",
   "file": null,
@@ -632,7 +645,7 @@
   "page": null
  },
  "Our Venerable Father Marcellus, Abbot of the Monastery of the Unsleeping Ones (485)": {
-  "checked": "2026-12-20",
+  "checked": "2026-12-23",
   "file": null,
   "page": null
  },
@@ -645,7 +658,7 @@
   "is_icon": false
  },
  "Our Venerable Father Paul, Archbishop of Neocaesarea (4th c.)": {
-  "checked": "2026-12-20",
+  "checked": "2026-12-23",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Paul_of_Neocaesarea"
  },
@@ -949,7 +962,7 @@
   "page": null
  },
  "Synaxis of the Most Holy Theotokos.": {
-  "checked": "2026-12-20",
+  "checked": "2026-12-23",
   "file": null,
   "page": null
  },
@@ -1007,6 +1020,11 @@
  },
  "The Shepherds who saw the Lord": {
   "checked": "2026-12-22",
+  "file": null,
+  "page": null
+ },
+ "The Synaxis of the Venerable and Illustrious Prophet, Forerunner and Baptist of the Lord, John.": {
+  "checked": "2026-12-23",
   "file": null,
   "page": null
  },
@@ -1073,7 +1091,7 @@
   "page": null
  },
  "Venerable Apollinaria (5th c.)": {
-  "checked": "2026-12-20",
+  "checked": "2026-12-23",
   "file": null,
   "page": null
  },

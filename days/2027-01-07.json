@@ -1,0 +1,351 @@
+{
+ "pascha_distance": 270,
+ "julian_day_number": 2461413,
+ "year": 2027,
+ "month": 1,
+ "day": 7,
+ "weekday": 4,
+ "tone": 6,
+ "titles": [
+  "Thursday of the 32nd week after Pentecost"
+ ],
+ "summary_title": "Synaxis of St John the Baptist",
+ "feast_level": 3,
+ "feast_level_description": "Red squigg (doxology typikon symbol)",
+ "feasts": [
+  "Synaxis of St John the Baptist"
+ ],
+ "fast_level": 0,
+ "fast_level_desc": "No Fast",
+ "fast_exception": 2,
+ "fast_exception_desc": "Fish, Wine and Oil are Allowed",
+ "fast_abstentions": [],
+ "saints": [
+  "New Martyr Athanasius of Attalia (1700)",
+  "Our Venerable Father Cedd, Bishop of Essex and Abbot of Lastingham (664)"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  0,
+  2
+ ],
+ "readings": [
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "Forerunner",
+   "display": "Acts 19.1-8",
+   "short_display": "Acts 19.1-8",
+   "passage": [
+    {
+     "book": "ACT",
+     "chapter": 19,
+     "verse": 1,
+     "content": "While Apollos was at Corinth, Paul, having passed through the upper country, came to Ephesus and found certain disciples.",
+     "paragraph_start": true
+    },
+    {
+     "book": "ACT",
+     "chapter": 19,
+     "verse": 2,
+     "content": "He said to them, “Did you receive the Holy Spirit when you believed?” They said to him, “No, we haven’t even heard that there is a Holy Spirit.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "ACT",
+     "chapter": 19,
+     "verse": 3,
+     "content": "He said, “Into what then were you baptized?” They said, “Into John’s baptism.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "ACT",
+     "chapter": 19,
+     "verse": 4,
+     "content": "Paul said, “John indeed baptized with the baptism of repentance, saying to the people that they should believe in the one who would come after him, that is, in Christ Jesus.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "ACT",
+     "chapter": 19,
+     "verse": 5,
+     "content": "When they heard this, they were baptized in the name of the Lord Jesus.",
+     "paragraph_start": true
+    },
+    {
+     "book": "ACT",
+     "chapter": 19,
+     "verse": 6,
+     "content": "When Paul had laid his hands on them, the Holy Spirit came on them and they spoke with other languages and prophesied.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 19,
+     "verse": 7,
+     "content": "They were about twelve men in all.",
+     "paragraph_start": false
+    },
+    {
+     "book": "ACT",
+     "chapter": 19,
+     "verse": 8,
+     "content": "He entered into the synagogue and spoke boldly for a period of three months, reasoning and persuading about the things concerning God’s Kingdom.",
+     "paragraph_start": true
+    }
+   ]
+  },
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "James 4.7-5.9",
+   "short_display": "Jas 4.7-5.9",
+   "passage": [
+    {
+     "book": "JAS",
+     "chapter": 4,
+     "verse": 7,
+     "content": "Be subject therefore to God. Resist the devil, and he will flee from you.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 4,
+     "verse": 8,
+     "content": "Draw near to God, and he will draw near to you. Cleanse your hands, you sinners. Purify your hearts, you double-minded.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 4,
+     "verse": 9,
+     "content": "Lament, mourn, and weep. Let your laughter be turned to mourning and your joy to gloom.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 4,
+     "verse": 10,
+     "content": "Humble yourselves in the sight of the Lord, and he will exalt you.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 4,
+     "verse": 11,
+     "content": "Don’t speak against one another, brothers. He who speaks against a brother and judges his brother, speaks against the law and judges the law. But if you judge the law, you are not a doer of the law but a judge.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JAS",
+     "chapter": 4,
+     "verse": 12,
+     "content": "Only one is the lawgiver, who is able to save and to destroy. But who are you to judge another?",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 4,
+     "verse": 13,
+     "content": "Come now, you who say, “Today or tomorrow let’s go into this city and spend a year there, trade, and make a profit.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "JAS",
+     "chapter": 4,
+     "verse": 14,
+     "content": "Yet you don’t know what your life will be like tomorrow. For what is your life? For you are a vapor that appears for a little time and then vanishes away.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 4,
+     "verse": 15,
+     "content": "For you ought to say, “If the Lord wills, we will both live, and do this or that.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 4,
+     "verse": 16,
+     "content": "But now you glory in your boasting. All such boasting is evil.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 4,
+     "verse": 17,
+     "content": "To him therefore who knows to do good and doesn’t do it, to him it is sin.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 5,
+     "verse": 1,
+     "content": "Come now, you rich, weep and howl for your miseries that are coming on you.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JAS",
+     "chapter": 5,
+     "verse": 2,
+     "content": "Your riches are corrupted and your garments are moth-eaten.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 5,
+     "verse": 3,
+     "content": "Your gold and your silver are corroded, and their corrosion will be for a testimony against you and will eat your flesh like fire. You have laid up your treasure in the last days.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 5,
+     "verse": 4,
+     "content": "Behold, the wages of the laborers who mowed your fields, which you have kept back by fraud, cry out; and the cries of those who reaped have entered into the ears of the Lord of Armies.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 5,
+     "verse": 5,
+     "content": "You have lived in luxury on the earth, and taken your pleasure. You have nourished your hearts as in a day of slaughter.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 5,
+     "verse": 6,
+     "content": "You have condemned and you have murdered the righteous one. He doesn’t resist you.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 5,
+     "verse": 7,
+     "content": "Be patient therefore, brothers, until the coming of the Lord. Behold, the farmer waits for the precious fruit of the earth, being patient over it, until it receives the early and late rain.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JAS",
+     "chapter": 5,
+     "verse": 8,
+     "content": "You also be patient. Establish your hearts, for the coming of the Lord is at hand.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JAS",
+     "chapter": 5,
+     "verse": 9,
+     "content": "Don’t grumble, brothers, against one another, so that you won’t be judged. Behold, the judge stands at the door.",
+     "paragraph_start": true
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "John",
+   "description": "Forerunner",
+   "display": "John 1.29-34",
+   "short_display": "John 1.29-34",
+   "passage": [
+    {
+     "book": "JHN",
+     "chapter": 1,
+     "verse": 29,
+     "content": "The next day, he saw Jesus coming to him, and said, “Behold, the Lamb of God, who takes away the sin of the world!",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 1,
+     "verse": 30,
+     "content": "This is he of whom I said, ‘After me comes a man who is preferred before me, for he was before me.’",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 1,
+     "verse": 31,
+     "content": "I didn’t know him, but for this reason I came baptizing in water, that he would be revealed to Israel.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 1,
+     "verse": 32,
+     "content": "John testified, saying, “I have seen the Spirit descending like a dove out of heaven, and it remained on him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 1,
+     "verse": 33,
+     "content": "I didn’t recognize him, but he who sent me to baptize in water said to me, ‘On whomever you will see the Spirit descending and remaining on him is he who baptizes in the Holy Spirit.’",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 1,
+     "verse": 34,
+     "content": "I have seen and have testified that this is the Son of God.”",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Luke",
+   "description": "",
+   "display": "Luke 18.31-34",
+   "short_display": "Luke 18.31-34",
+   "passage": [
+    {
+     "book": "LUK",
+     "chapter": 18,
+     "verse": 31,
+     "content": "He took the twelve aside and said to them, “Behold, we are going up to Jerusalem, and all the things that are written through the prophets concerning the Son of Man will be completed.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 18,
+     "verse": 32,
+     "content": "For he will be delivered up to the Gentiles, will be mocked, treated shamefully, and spit on.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 18,
+     "verse": 33,
+     "content": "They will scourge and kill him. On the third day, he will rise again.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 18,
+     "verse": 34,
+     "content": "They understood none of these things. This saying was hidden from them, and they didn’t understand the things that were said.",
+     "paragraph_start": true
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "The Synaxis of the Venerable and Illustrious Prophet, Forerunner and Baptist of the Lord, John.",
+   "story": "<p>On the day after a great Feast we usually honor the servant of the Mystery; today we honor him who baptized the Lord: the blessed Forerunner, “greatest of the Prophets, most noble of those born of women, voice of the Word, herald of Grace, swallow presaging the spiritual spring, torch and beacon of the divine Light, spiritual dawn announcing the Sun of Righteousness, and as terrestrial angel and celestial man, stationed at the border of heaven and earth, uniting the Old and the New Testaments” (<i>Synaxarion</i>).</p>"
+  },
+  {
+   "title": "New Martyr Athanasius of Attalia (1700)",
+   "story": "<p>A native of Attalia, he lived in Smyrna. Once he unguardedly spoke the opening words of the Muslim confession of faith, “There is no god but God.” Hearing this, some Turks immediately surrounded him and took him to the court, claiming that he had embraced Islam. This he vehemently denied, assuring them that he was a Christian and that the words he had spoken would be unremarkable to any Christian. He was thrown into prison as an apostate and, after a sham trial, beheaded. His body was thrown to the dogs, but the usually voracious animals refused to touch his body, and it was removed by some pious Christians and given honorable burial.</p>"
+  },
+  {
+   "title": "Our Venerable Father Cedd, Bishop of Essex and Abbot of Lastingham (664)",
+   "story": "<p>He and his brother Chad (Mar. 2) were from an English family, educated under Saint Aidan (Aug. 31) of Lindisfarne. Both brothers entered monastic life at Lindisfarne and later became bishops. Cedd travelled as an evangelist among the people of Essex, where Saint Finan (Feb. 17) consecrated him to be their first bishop. He founded two monasteries in Essex, one of whose churches still stands; he built yet another monastery at Lastingham in Yorkshire, where he lived until his repose. He spoke both Irish and Anglo-Saxon, and served as a translator for the Irish at the Synod of Whitby in 664. He reposed at Lastingham not long after the Synod.</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2027/1/7/?translation=lxx2012-web"
+}

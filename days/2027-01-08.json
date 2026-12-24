@@ -1,0 +1,265 @@
+{
+ "pascha_distance": 271,
+ "julian_day_number": 2461414,
+ "year": 2027,
+ "month": 1,
+ "day": 8,
+ "weekday": 5,
+ "tone": 6,
+ "titles": [
+  "Friday of the 32nd week after Pentecost"
+ ],
+ "summary_title": "Our Venerable Mother Domnica (Domnina) (ca. 474); Saint Atticus, Patriarch of Constantinople (425); Saint Severinus (482)",
+ "feast_level": 0,
+ "feast_level_description": "Liturgy",
+ "feasts": null,
+ "fast_level": 1,
+ "fast_level_desc": "Fast",
+ "fast_exception": 0,
+ "fast_exception_desc": "",
+ "fast_abstentions": [
+  "meat",
+  "fish",
+  "dairy",
+  "eggs",
+  "wine",
+  "oil"
+ ],
+ "saints": [
+  "Ven. George the Chozebite",
+  "Gregory of the Kiev Caves",
+  "Emilianos the Confessor, Bishop of Cyzikos",
+  "Our Venerable Mother Domnica (Domnina) (ca. 474)",
+  "Saint Atticus, Patriarch of Constantinople (425)",
+  "Saint Severinus (482)"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  0,
+  1
+ ],
+ "readings": [
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "1 Peter 1.1-2, 10-12, 2.6-10",
+   "short_display": "1 Peter 1.1-2, 10-12, 2.6-10",
+   "passage": [
+    {
+     "book": "1PE",
+     "chapter": 1,
+     "verse": 1,
+     "content": "Peter, an apostle of Jesus Christ, to the chosen ones who are living as foreigners in the Dispersion in Pontus, Galatia, Cappadocia, Asia, and Bithynia,",
+     "paragraph_start": true
+    },
+    {
+     "book": "1PE",
+     "chapter": 1,
+     "verse": 2,
+     "content": "according to the foreknowledge of God the Father, in sanctification of the Spirit, that you may obey Jesus Christ and be sprinkled with his blood: Grace to you and peace be multiplied.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1PE",
+     "chapter": 1,
+     "verse": 10,
+     "content": "Concerning this salvation, the prophets sought and searched diligently. They prophesied of the grace that would come to you,",
+     "paragraph_start": true
+    },
+    {
+     "book": "1PE",
+     "chapter": 1,
+     "verse": 11,
+     "content": "searching for who or what kind of time the Spirit of Christ which was in them pointed to when he predicted the sufferings of Christ and the glories that would follow them.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1PE",
+     "chapter": 1,
+     "verse": 12,
+     "content": "To them it was revealed that they served not themselves, but you, in these things, which now have been announced to you through those who preached the Good News to you by the Holy Spirit sent out from heaven; which things angels desire to look into.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1PE",
+     "chapter": 2,
+     "verse": 6,
+     "content": "Because it is contained in Scripture, “Behold, I lay in Zion a chief cornerstone, chosen and precious. He who believes in him will not be disappointed.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "1PE",
+     "chapter": 2,
+     "verse": 7,
+     "content": "For you who believe therefore is the honor, but for those who are disobedient, “The stone which the builders rejected has become the chief cornerstone,”",
+     "paragraph_start": true
+    },
+    {
+     "book": "1PE",
+     "chapter": 2,
+     "verse": 8,
+     "content": "and, “a stumbling stone and a rock of offense.” For they stumble at the word, being disobedient, to which also they were appointed.",
+     "paragraph_start": true
+    },
+    {
+     "book": "1PE",
+     "chapter": 2,
+     "verse": 9,
+     "content": "But you are a chosen race, a royal priesthood, a holy nation, a people for God’s own possession, that you may proclaim the excellence of him who called you out of darkness into his marvelous light.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1PE",
+     "chapter": 2,
+     "verse": 10,
+     "content": "In the past, you were not a people, but now are God’s people, who had not obtained mercy, but now have obtained mercy.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Luke",
+   "description": "",
+   "display": "Luke 19.12-28",
+   "short_display": "Luke 19.12-28",
+   "passage": [
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 12,
+     "content": "He said therefore, “A certain nobleman went into a far country to receive for himself a kingdom and to return.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 13,
+     "content": "He called ten servants of his and gave them ten mina coins, and told them, ‘Conduct business until I come.’",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 14,
+     "content": "But his citizens hated him, and sent an envoy after him, saying, ‘We don’t want this man to reign over us.’",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 15,
+     "content": "“When he had come back again, having received the kingdom, he commanded these servants, to whom he had given the money, to be called to him, that he might know what they had gained by conducting business.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 16,
+     "content": "The first came before him, saying, ‘Lord, your mina has made ten more minas.’",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 17,
+     "content": "“He said to him, ‘Well done, you good servant! Because you were found faithful with very little, you shall have authority over ten cities.’",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 18,
+     "content": "“The second came, saying, ‘Your mina, Lord, has made five minas.’",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 19,
+     "content": "“So he said to him, ‘And you are to be over five cities.’",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 20,
+     "content": "Another came, saying, ‘Lord, behold, your mina, which I kept laid away in a handkerchief,",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 21,
+     "content": "for I feared you, because you are an exacting man. You take up that which you didn’t lay down, and reap that which you didn’t sow.’",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 22,
+     "content": "“He said to him, ‘Out of your own mouth I will judge you, you wicked servant! You knew that I am an exacting man, taking up that which I didn’t lay down and reaping that which I didn’t sow.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 23,
+     "content": "Then why didn’t you deposit my money in the bank, and at my coming, I might have earned interest on it?’",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 24,
+     "content": "He said to those who stood by, ‘Take the mina away from him and give it to him who has the ten minas.’",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 25,
+     "content": "“They said to him, ‘Lord, he has ten minas!’",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 26,
+     "content": "‘For I tell you that to everyone who has, will more be given; but from him who doesn’t have, even that which he has will be taken away from him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 27,
+     "content": "But bring those enemies of mine who didn’t want me to reign over them here, and kill them before me.’”",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 28,
+     "content": "Having said these things, he went on ahead, going up to Jerusalem.",
+     "paragraph_start": false
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Our Venerable Mother Domnica (Domnina) (ca. 474)",
+   "story": "<p>She was born in Rome and reared in the love of Christ. She secretly left her parents’ house and traveled by ship to Alexandria, where she found lodging with four virtuous pagan maidens. By her example and counsel these four were in time led to abandon idolatry and embrace Domnica’s faith. The five then sailed to Constantinople, where it is said that the Patriarch Nectarius (October 11) was notified of their coming by an angel and met them at the dock. The Patriarch baptized the four maidens himself, giving them the names Dorothea, Evanthia, Nonna and Timothea, then settled them and Domnica in a monastery.</p>\n<p>Soon the fame of Domnica’s pure life, wise teaching, and wondrous healings spread throughout the city, and even the Emperor Theodosius, with the Empress and his court, came to see her. Soon the crowds made it impossible for her and her sisters to live the heavenly life for which they had entered the monastery; so they relocated the monastery to a remote, demon-haunted location where executions had once commonly been performed, since everyone avoided the area. Here a new monastery was built by order of the Emperor, and the sisters found peace.</p>\n<p>Saint Domnica’s fame continued, and she became not only a healer but an oracle for the city of Constantinople, prophesying the death of the Emperor Theodosius and the unrest which followed it. She reposed in peace, having first entrusted the care of the monastery to Dorothea. At the moment of her death, the whole monastery was shaken, and those present saw Saint Domnica dressed as a bride, being borne heavenward escorted by a company of white-clad monks and nuns.</p>"
+  },
+  {
+   "title": "Saint Atticus, Patriarch of Constantinople (425)",
+   "story": "<p>Born in Sebaste in Armenia, he was reared by monks who held to the heresy of Macedonius, which denied the uncreated divinity of the Holy Spirit; but when he came of age he rejected this error and embraced the Orthodox faith. He settled in Constantinople and became a priest in the Great Church. Though he had little formal education, his amazing memory, his zeal for Christ, and his powerful sermons recommended him to all, and he was elected Patriarch in 406, during the reign of the Emperor Arcadius. He served as shepherd to the Church for twenty years, ruling always with wisdom and moderation. Though he was unbending in upholding the Faith exactly, he took a conciliatory, persuasive approach to heretics and schismatics; in this way he was able to restore many to the Church rather than driving them away. His best-known single act is his restoration of the name of St John Chrysostom to the diptychs. Saint John had been unjustly denied commemoration in the Patriarchate since his exile, which had led to a schism; restoration of his commemoration not only corrected a grave injustice but healed a schism. Saint Atticus also presided over the rededication of the Agia Sophia, which had been burned in 404 in the rioting that followed St John Chrysostom’s exile. He reposed in peace in 425.</p>"
+  },
+  {
+   "title": "Saint Severinus (482)",
+   "story": "<p>St. Severinus came to the borderland of present-day Gemany and Austria from the east — possibly the Egyptian desert — to care for the Roman Christians who were endangered by invading barbarians during the collapse of the Roman Empire. He remained there until the end of his life. While he was there he advised both common people and kings to put eternal life first, and taught them to be generous to one another and to lead a true Christian life. He built a monastery and protected from harm those who gathered around him. As he foretold, the monks and other Christians who had followed him escaped to safety in Italy, taking St. Severinus’ incorrupt relics with them. His relics are still honored in Frattamaggiore, Italy (near Naples).</p>\n<p>—from the 2006 <i>Saint Herman Calendar</i></p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2027/1/8/?translation=lxx2012-web"
+}

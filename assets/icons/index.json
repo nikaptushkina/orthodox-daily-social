@@ -220,7 +220,7 @@
   "page": null
  },
  "Holy Martyrs Theopemptus and Theonas (ca. 290)": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-24",
   "file": null,
   "page": null
  },
@@ -235,7 +235,7 @@
   "page": null
  },
  "Holy New Martyr George the Georgian (1770)": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-24",
   "file": null,
   "page": null
  },
@@ -278,7 +278,7 @@
   "page": null
  },
  "Holy Virgin and Martyr Eugenia and her companions (ca. 190)": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-24",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Saint_Eugenia"
  },
@@ -572,7 +572,7 @@
   "is_icon": true
  },
  "Our Righteous Father Theodore the Branded, brother of St Theophanes the Hymnographer": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-24",
   "file": null,
   "page": null
  },
@@ -667,8 +667,13 @@
   "file": null,
   "page": null
  },
+ "Our Venerable Mother Domnica (Domnina) (ca. 474)": {
+  "checked": "2026-12-24",
+  "file": null,
+  "page": null
+ },
  "Our Venerable Mother Syncletike (4th c.)": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-24",
   "file": null,
   "page": null
  },
@@ -761,6 +766,14 @@
   "file": null,
   "page": null
  },
+ "Saint Atticus, Patriarch of Constantinople (425)": {
+  "checked": "2026-12-24",
+  "file": "assets/icons/saint-atticus-patriarch-of-constantinople-425.jpg",
+  "page": "https://en.wikipedia.org/wiki/Atticus_of_Constantinople",
+  "credit": "Image: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Atticus_of_constantinople.jpg",
+  "is_icon": false
+ },
  "Saint Gennadius, Archbishop of Novgorod (1505)": {
   "checked": "2026-12-04",
   "file": null,
@@ -785,6 +798,14 @@
   "checked": "2026-12-21",
   "file": null,
   "page": null
+ },
+ "Saint Severinus (482)": {
+  "checked": "2026-12-24",
+  "file": "assets/icons/saint-severinus-482.jpg",
+  "page": "https://en.wikipedia.org/wiki/Severinus_of_Noricum",
+  "credit": "Image: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Severin_von_Noricum_(um_1470).jpg",
+  "is_icon": false
  },
  "Saint Symeon Metaphrastes (960)": {
   "checked": "2026-11-09",
@@ -1096,7 +1117,7 @@
   "page": null
  },
  "Venerable Juliana of Lazarevskoye (1604)": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-24",
   "file": null,
   "page": null
  },

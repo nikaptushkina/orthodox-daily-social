@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-25",
+ "story": {
+  "date_line": "Friday · December 25",
+  "title": "Nativity of Christ",
+  "week_line": "Friday of the 30th week after Pentecost",
+  "fasting": "No fast",
+  "readings": [
+   {
+    "label": "Readings of the day",
+    "refs": [
+     "Galatians 4:4–7",
+     "Matthew 2:1–12"
+    ]
+   }
+  ],
+  "accent": "feast"
+ },
+ "feed": {
+  "kind": "feast",
+  "accent": "feast",
+  "kicker": "Feast",
+  "name": "Circumcision of Our Lord",
+  "subtitle": "Kept on Friday, January 1.",
+  "date": "Friday, January 1",
+  "second": "Old Calendar: Thursday, January 14",
+  "meaning": [
+   "Write-up needed: comment on the pull request with what this feast celebrates.",
+   "",
+   ""
+  ],
+  "kept": [
+   {
+    "label": "Fasting",
+    "text": "There is no fast on this day."
+   },
+   {
+    "label": "Services",
+    "text": "Kept with an All-night Vigil on the eve."
+   },
+   {
+    "label": "Readings",
+    "text": "Colossians 2:8–12 and Luke 2:20–21, 40–52."
+   }
+  ],
+  "needs": [
+   "write-up"
+  ],
+  "caption": "Coming on Friday, January 1: the feast of Circumcision of Our Lord (New Calendar).\n\nIn keeping with the Law of Moses, the Savior’s parents had Him circumcised eight days after His birth (see Luke ch. 2). On this day, following Jewish custom, he received the name Jesus (Yeshua, a form of Joshua), meaning “God saves.” Thus, on this day, the Covenant of Moses was fulfilled and brought to an end, and the Salvation of God’s people was proclaimed to the world.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #OrthodoxFeasts"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-25",
+ "calendar": "New Calendar",
+ "tradition": "slavic",
+ "items": [
+  {
+   "id": "story",
+   "type": "STORY",
+   "media": [
+    "story.jpg"
+   ]
+  },
+  {
+   "id": "feed",
+   "type": "CAROUSEL",
+   "media": [
+    "feed-slide-1.jpg",
+    "feed-slide-2.jpg",
+    "feed-slide-3.jpg"
+   ],
+   "caption": "Coming on Friday, January 1: the feast of Circumcision of Our Lord (New Calendar).\n\nIn keeping with the Law of Moses, the Savior’s parents had Him circumcised eight days after His birth (see Luke ch. 2). On this day, following Jewish custom, he received the name Jesus (Yeshua, a form of Joshua), meaning “God saves.” Thus, on this day, the Covenant of Moses was fulfilled and brought to an end, and the Salvation of God’s people was proclaimed to the world.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #OrthodoxFeasts"
+  }
+ ]
+}

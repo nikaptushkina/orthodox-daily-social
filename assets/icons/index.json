@@ -69,6 +69,14 @@
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Juvenaly_of_Alaska"
  },
+ "Hieromartyr Philip, Metropolitan of Moscow": {
+  "checked": "2026-12-25",
+  "file": "assets/icons/hieromartyr-philip-metropolitan-of-moscow.jpg",
+  "page": "https://en.wikipedia.org/wiki/Philip_II%2C_Metropolitan_of_Moscow",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Philip_Metropolitan_of_Moscow_(icon).jpg",
+  "is_icon": true
+ },
  "Hieromartyr Zenobius and His Sister Zenobia": {
   "checked": "2026-10-28",
   "file": null,
@@ -321,6 +329,11 @@
   "file": null,
   "page": null
  },
+ "Martyr Polyeuctus of Melitene in Armenia": {
+  "checked": "2026-12-25",
+  "file": null,
+  "page": null
+ },
  "Martyr Sebastian and Companions at Rome": {
   "checked": "2026-12-03",
   "file": "assets/icons/martyr-sebastian-and-companions-at-rome.jpg",
@@ -535,7 +548,7 @@
   "is_icon": true
  },
  "Our Holy Father Simon the Outpourer of Myrrh, Founder of Simonopetra Monastery, Mt Athos (1287)": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-25",
   "file": null,
   "page": null
  },
@@ -696,9 +709,9 @@
   "is_icon": true
  },
  "Prophet Malachi": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-25",
   "file": null,
-  "page": "https://en.wikipedia.org/wiki/Malachi_Martin"
+  "page": "https://en.wikipedia.org/wiki/Book_of_Malachi"
  },
  "Prophet Nahum": {
   "checked": "2026-11-16",
@@ -784,6 +797,11 @@
   "file": null,
   "page": null
  },
+ "Saint Peter II, Bishop of Sebaste (4th c.)": {
+  "checked": "2026-12-25",
+  "file": null,
+  "page": "https://en.wikipedia.org/wiki/Peter_of_Sebaste"
+ },
  "Saint Philaret the Merciful of Constantinople (762)": {
   "checked": "2026-12-01",
   "file": null,
@@ -821,7 +839,7 @@
   "is_icon": false
  },
  "Saint Zoticus, Cherisher of the Poor and Servant of Lepers (4th c)": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-25",
   "file": null,
   "page": null
  },
@@ -965,7 +983,7 @@
   "page": null
  },
  "St Theophylact, Archbishop of Ochrid (ca. 1126)": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-25",
   "file": null,
   "page": null
  },
@@ -1022,7 +1040,7 @@
   "is_icon": true
  },
  "The Holy Theophany of our Lord, God and Savior Jesus Christ": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-25",
   "file": null,
   "page": null
  },
@@ -1040,7 +1058,7 @@
   "is_icon": true
  },
  "The Shepherds who saw the Lord": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-25",
   "file": null,
   "page": null
  },
@@ -1050,7 +1068,7 @@
   "page": null
  },
  "The Veneration of the Magi": {
-  "checked": "2026-12-22",
+  "checked": "2026-12-25",
   "file": null,
   "page": null
  },
@@ -1113,6 +1131,11 @@
  },
  "Venerable Apollinaria (5th c.)": {
   "checked": "2026-12-23",
+  "file": null,
+  "page": null
+ },
+ "Venerable Eustratius the Wonderworker (9th c.)": {
+  "checked": "2026-12-25",
   "file": null,
   "page": null
  },

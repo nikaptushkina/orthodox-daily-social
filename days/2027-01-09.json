@@ -1,0 +1,336 @@
+{
+ "pascha_distance": 272,
+ "julian_day_number": 2461415,
+ "year": 2027,
+ "month": 1,
+ "day": 9,
+ "weekday": 6,
+ "tone": 6,
+ "titles": [
+  "Saturday of the 32nd week after Pentecost"
+ ],
+ "summary_title": "Saturday after Theophany",
+ "feast_level": 4,
+ "feast_level_description": "Red cross (polyeleos typikon symbol)",
+ "feasts": [
+  "Saturday after Theophany"
+ ],
+ "fast_level": 0,
+ "fast_level_desc": "No Fast",
+ "fast_exception": 0,
+ "fast_exception_desc": "",
+ "fast_abstentions": [],
+ "saints": [
+  "Martyr Polyeuctus of Melitene in Armenia",
+  "Hieromartyr Philip, Metropolitan of Moscow",
+  "Saint Peter II, Bishop of Sebaste (4th c.)",
+  "Venerable Eustratius the Wonderworker (9th c.)"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  0,
+  2
+ ],
+ "readings": [
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "Saturday after Theophany",
+   "display": "Ephesians 6.10-17",
+   "short_display": "Eph 6.10-17",
+   "passage": [
+    {
+     "book": "EPH",
+     "chapter": 6,
+     "verse": 10,
+     "content": "Finally, be strong in the Lord and in the strength of his might.",
+     "paragraph_start": true
+    },
+    {
+     "book": "EPH",
+     "chapter": 6,
+     "verse": 11,
+     "content": "Put on the whole armor of God, that you may be able to stand against the wiles of the devil.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EPH",
+     "chapter": 6,
+     "verse": 12,
+     "content": "For our wrestling is not against flesh and blood, but against the principalities, against the powers, against the world’s rulers of the darkness of this age, and against the spiritual forces of wickedness in the heavenly places.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EPH",
+     "chapter": 6,
+     "verse": 13,
+     "content": "Therefore put on the whole armor of God, that you may be able to withstand in the evil day, and having done all, to stand.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EPH",
+     "chapter": 6,
+     "verse": 14,
+     "content": "Stand therefore, having the utility belt of truth buckled around your waist, and having put on the breastplate of righteousness,",
+     "paragraph_start": false
+    },
+    {
+     "book": "EPH",
+     "chapter": 6,
+     "verse": 15,
+     "content": "and having fitted your feet with the preparation of the Good News of peace,",
+     "paragraph_start": false
+    },
+    {
+     "book": "EPH",
+     "chapter": 6,
+     "verse": 16,
+     "content": "above all, taking up the shield of faith, with which you will be able to quench all the fiery darts of the evil one.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EPH",
+     "chapter": 6,
+     "verse": 17,
+     "content": "And take the helmet of salvation, and the sword of the Spirit, which is the word of God;",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "1 Thessalonians 5.14-23",
+   "short_display": "1 Thess 5.14-23",
+   "passage": [
+    {
+     "book": "1TH",
+     "chapter": 5,
+     "verse": 14,
+     "content": "We exhort you, brothers: Admonish the disorderly; encourage the faint-hearted; support the weak; be patient toward all.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1TH",
+     "chapter": 5,
+     "verse": 15,
+     "content": "See that no one returns evil for evil to anyone, but always follow after that which is good for one another and for all.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1TH",
+     "chapter": 5,
+     "verse": 16,
+     "content": "Always rejoice.",
+     "paragraph_start": true
+    },
+    {
+     "book": "1TH",
+     "chapter": 5,
+     "verse": 17,
+     "content": "Pray without ceasing.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1TH",
+     "chapter": 5,
+     "verse": 18,
+     "content": "In everything give thanks, for this is the will of God in Christ Jesus toward you.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1TH",
+     "chapter": 5,
+     "verse": 19,
+     "content": "Don’t quench the Spirit.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1TH",
+     "chapter": 5,
+     "verse": 20,
+     "content": "Don’t despise prophecies.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1TH",
+     "chapter": 5,
+     "verse": 21,
+     "content": "Test all things, and hold firmly that which is good.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1TH",
+     "chapter": 5,
+     "verse": 22,
+     "content": "Abstain from every form of evil.",
+     "paragraph_start": false
+    },
+    {
+     "book": "1TH",
+     "chapter": 5,
+     "verse": 23,
+     "content": "May the God of peace himself sanctify you completely. May your whole spirit, soul, and body be preserved blameless at the coming of our Lord Jesus Christ.",
+     "paragraph_start": true
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Matthew",
+   "description": "Saturday after Theophany",
+   "display": "Matthew 4.1-11",
+   "short_display": "Matt 4.1-11",
+   "passage": [
+    {
+     "book": "MAT",
+     "chapter": 4,
+     "verse": 1,
+     "content": "Then Jesus was led up by the Spirit into the wilderness to be tempted by the devil.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 4,
+     "verse": 2,
+     "content": "When he had fasted forty days and forty nights, he was hungry afterward.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 4,
+     "verse": 3,
+     "content": "The tempter came and said to him, “If you are the Son of God, command that these stones become bread.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 4,
+     "verse": 4,
+     "content": "But he answered, “It is written, ‘Man shall not live by bread alone, but by every word that proceeds out of God’s mouth.’”",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 4,
+     "verse": 5,
+     "content": "Then the devil took him into the holy city. He set him on the pinnacle of the temple,",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 4,
+     "verse": 6,
+     "content": "and said to him, “If you are the Son of God, throw yourself down, for it is written, ‘He will command his angels concerning you,’ and, ‘On their hands they will bear you up, so that you don’t dash your foot against a stone.’”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 4,
+     "verse": 7,
+     "content": "Jesus said to him, “Again, it is written, ‘You shall not test the Lord, your God.’”",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 4,
+     "verse": 8,
+     "content": "Again, the devil took him to an exceedingly high mountain, and showed him all the kingdoms of the world and their glory.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 4,
+     "verse": 9,
+     "content": "He said to him, “I will give you all of these things, if you will fall down and worship me.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 4,
+     "verse": 10,
+     "content": "Then Jesus said to him, “Get behind me, Satan! For it is written, ‘You shall worship the Lord your God, and you shall serve him only.’”",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 4,
+     "verse": 11,
+     "content": "Then the devil left him, and behold, angels came and served him.",
+     "paragraph_start": true
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Luke",
+   "description": "",
+   "display": "Luke 10.16-21",
+   "short_display": "Luke 10.16-21",
+   "passage": [
+    {
+     "book": "LUK",
+     "chapter": 10,
+     "verse": 16,
+     "content": "Whoever listens to you listens to me, and whoever rejects you rejects me. Whoever rejects me rejects him who sent me.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 10,
+     "verse": 17,
+     "content": "The seventy returned with joy, saying, “Lord, even the demons are subject to us in your name!”",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 10,
+     "verse": 18,
+     "content": "He said to them, “I saw Satan having fallen like lightning from heaven.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 10,
+     "verse": 19,
+     "content": "Behold, I give you authority to tread on serpents and scorpions, and over all the power of the enemy. Nothing will in any way hurt you.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 10,
+     "verse": 20,
+     "content": "Nevertheless, don’t rejoice in this, that the spirits are subject to you, but rejoice that your names are written in heaven.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 10,
+     "verse": 21,
+     "content": "In that same hour, Jesus rejoiced in the Holy Spirit, and said, “I thank you, O Father, Lord of heaven and earth, that you have hidden these things from the wise and understanding, and revealed them to little children. Yes, Father, for so it was well-pleasing in your sight.”",
+     "paragraph_start": true
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Martyr Polyeuctus of Melitene in Armenia",
+   "story": "<p>Polyeuctus and Nearchus were fellow-officers and close friends, serving in the Roman army at Miletene in Armenia. Nearchus was a Christian. Polyeuctus, though abundant in virtues, was still imprisoned in idol- worship. When the Emperor Decius’ persecution broke out (239-251), an edict was issued requiring all soldiers to show their loyalty by making public sacrifice to the gods. Nearchus sadly told Polyeuctus that because of the decree they would soon be parted. But Polyeuctus, who had learned about the Christian faith from his friend, answered that Christ had appeared to him in a vision, exchanging his military uniform for a shining garment and giving him a winged horse. Polyeuctus took the vision as a sign that he was to embrace the Faith, and that he, with Nearchus, would soon be lifted up to heaven. Almost immediately, he first tore down the Emperor’s edict in front of a startled crowd, then smashed the idols being carried in a pagan procession. He was quickly arrested and subjected to beating and scourging for sacrilege, but he only proclaimed more forcefully that he was a Christian. When the persecutors saw that Polyeuctus’ patient endurance was bringing other idolaters to the faith, they condemned him to death.</p>\n<p>Polyeuctus walked to the place of execution with the expression of a slave walking toward freedom, calling encouragement to the Christians who accompanied him. Fearlessly extending his neck to receive the sword, he received baptism in his own blood and received the martyr’s crown.</p>"
+  },
+  {
+   "title": "Hieromartyr Philip, Metropolitan of Moscow",
+   "story": "<p>He was born in 1507 to a noble family, and served briefly in the royal court. At the age of thirteen he entered the Solovki Monastery on the White Sea, within the Arctic circle. Here he lived in great austerity and eventually became Abbot. Through his labors and prayers the monastery soon became a center of spirituality and culture throughout the region. His fame reached the attention of Tsar Ivan IV (“the Terrible”), who in 1566 made him Metropolitan of Moscow, much against the Abbot’s desire.</p>\n<p>Tsar Ivan revered Philip (“even as Herod had revered Saint John the Baptist,” says the <i>Great Horologion</i>), and had been a generous benefactor of Solovki Monastery.</p>\n<p>But no sooner was Metropolitan Philip installed than he began to reprimand the Tsar for the brutal reign that he had imposed upon the people. Despite many warnings and threats from the Tsar, the holy bishop refused to be silent in the face of massive injustice, telling Ivan that he had never sought to be Metropolitan, that he had desired only to live quietly in Solovki, but now that he was shepherd of his flock, he was unable to remain silent. “I cannot obey your command rather than God’s. I stand for what is true and right and shall continue to do so, even though I be deprived of my office and suffer the worst of torments; otherwise our faith would be vain, and in vain too would be the apostolic office.”</p>\n<p>Finally the Tsar gathered various false witnesses against the Metropolitan, and called a council against him in 1568. Saint Philip was condemned and imprisoned in Moscow, but soon the Tsar, fearful of the people’s love for their bishop, sent him to a monastery in Tver, where he lived confined and in great hardship.</p>\n<p>“On December 23, 1569, a royal messenger came, asking the Metropolitan’s blessing for the Tsar’s expedition to Novgorod. Saint Philip told him to do that which he came to do, then raised his hands in prayer to God. The Tsar’s messenger fell upon him and suffocated the holy hierarch with a pillow. In 1591 his relics were transferred to Solovki, and in 1652 to the Dormition Cathedral in Moscow; many miracles were wrought through his holy relics.” (<i>Great Horologion</i>)</p>"
+  },
+  {
+   "title": "Saint Peter II, Bishop of Sebaste (4th c.)",
+   "story": "<p>He was the tenth and youngest child of a family of saints, the brother of St Basil the Great, St Macrina and St Gregory of Nyssa. His father died shortly after his birth in 319, and he was reared mostly by his sister St Macrina. He was ordained to the priesthood by his brother St Basil in 370, and consecrated Bishop of Sebaste at the opening of the Second Ecumenical Council (381). Saint Peter took an active part in the Council, oversaw his flock wisely, and reposed in peace.</p>"
+  },
+  {
+   "title": "Venerable Eustratius the Wonderworker (9th c.)",
+   "story": "<p>He was born to pious parents in Tarsia in Bithynia. At the age of twenty he entered monastic life at the Monastery of Agaures near his home. There he became a model of prayer, ascesis and zeal for holiness — he possessed nothing but the cloak he wore, and did not even have his own cell, choosing instead to sleep on the bare ground. When he slept he would not lie on his back or his left side, but always on his right side. In church, he stood repeating ‘Lord, have mercy!’ to himself throughout the services. He was ordained to the priesthood, and in time was made abbot of the community. But just at that time, Leo the Armenian became Emperor and revived the iconoclast heresy. The monks of Agaures, who held to the Orthodox Faith, scattered to caves and forests to escape persecution. Eustratius himself was imprisoned for a time, and was only able to re-gather the community and resume its direction when Leo died and Orthodoxy was restored in 842.</p>\n<p>As abbot, Eustratius continued to live as the humblest of the brethren, spending the day sharing in their manual labor, and most of the night in prayer and prostrations. He often traveled among the dependencies of his large monastery to offer counsel and encouragement to the brethren. While traveling he would often give his coat or even his horse to anyone in need whom he met on the way. Once he gave the monastery’s only ox to a peasant who had lost his own. Once, on a visit to Constantinople, he was given a large sum of money by the Emperor for the monastery; on the way back he distributed all of it to the poor. Once, on the road, he met a man who had despaired because of his sins and was about to hang himself. The Saint took the man’s hand and said ‘My child, may the weight of your sins lie on me from now on. On the day of Judgment, I will answer for them instead of you. Only throw away this rope and hope in God.’</p>\n<p>During his own life, Saint Eustratius performed countless miracles by his prayers: healing the sick, quenching fires, raising the dead. He reposed in peace in Constantinople at the age of ninety-five, having spent seventy-five years in monastic life.</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2027/1/9/?translation=lxx2012-web"
+}

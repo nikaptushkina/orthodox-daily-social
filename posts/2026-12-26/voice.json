@@ -1,0 +1,33 @@
+{
+ "voice": "am_michael",
+ "speed": 0.9,
+ "music": "the-mountain-quiet-documentary.mp3",
+ "total": 59.91,
+ "screens": [
+  {
+   "text": "The reading from the Holy Gospel according to Saint Matthew.",
+   "starts": 1.0,
+   "length": 6.16
+  },
+  {
+   "text": "Jesus, perceiving that, withdrew from there. Great multitudes followed him; and he healed them all, and commanded them that they should not make him known, that it might be fulfilled which was spoken through Isaiah the prophet, saying,",
+   "starts": 6.96,
+   "length": 17.187
+  },
+  {
+   "text": "“Behold, my servant whom I have chosen, my beloved in whom my soul is well pleased. I will put my Spirit on him. He will proclaim justice to the nations.",
+   "starts": 24.148,
+   "length": 12.976
+  },
+  {
+   "text": "He will not strive, nor shout, neither will anyone hear his voice in the streets. He won’t break a bruised reed. He won’t quench a smoking flax, until he leads justice to victory. In his name, the nations will hope.”",
+   "starts": 37.124,
+   "length": 16.831
+  },
+  {
+   "text": "Glory to Thee, O Lord, glory to Thee.",
+   "starts": 53.955,
+   "length": 6.755
+  }
+ ]
+}

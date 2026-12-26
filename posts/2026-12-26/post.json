@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-26",
+ "calendar": "New Calendar",
+ "tradition": "slavic",
+ "items": [
+  {
+   "id": "story",
+   "type": "STORY",
+   "media": [
+    "story.jpg"
+   ]
+  },
+  {
+   "id": "reel",
+   "type": "REEL",
+   "media": [
+    "reel.mp4"
+   ],
+   "cover": "reel-cover.jpg",
+   "caption": "The Gospel for Saturday, December 26 (New Calendar): Matthew 12:15–21, read aloud.\n\n“Behold, my servant whom I have chosen, my beloved in whom my soul is well pleased. I will put my Spirit on him.”\n\n“He won’t break a bruised reed. He won’t quench a smoking flax, until he leads justice to victory. In his name, the nations will hope.”\n\nToday we celebrate the Synaxis of the Most Holy Theotokos, pay homage to the Mother of God, and remember the Hieromartyr Euthymius of Sardis.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #GospelOfTheDay #Scripture #DailyPrayer",
+   "duration": 55.3,
+   "audio": "pending"
+  }
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "pascha_distance": 273,
+ "julian_day_number": 2461416,
+ "year": 2027,
+ "month": 1,
+ "day": 10,
+ "weekday": 0,
+ "tone": 7,
+ "titles": [
+  "32nd Sunday after Pentecost"
+ ],
+ "summary_title": "32nd Sunday after Pentecost",
+ "feast_level": 4,
+ "feast_level_description": "Red cross (polyeleos typikon symbol)",
+ "feasts": [
+  "Sunday after Theophany"
+ ],
+ "fast_level": 0,
+ "fast_level_desc": "No Fast",
+ "fast_exception": 0,
+ "fast_exception_desc": "",
+ "fast_abstentions": [],
+ "saints": [
+  "St Gregory of Nyssa",
+  "Dometian, Bishop of Melitene",
+  "St Theophan the Recluse"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  1,
+  2
+ ],
+ "readings": [
+  {
+   "source": "10th Matins Gospel",
+   "book": "John",
+   "description": "",
+   "display": "John 21.1-14",
+   "short_display": "John 21.1-14",
+   "passage": [
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 1,
+     "content": "After these things, Jesus revealed himself again to the disciples at the sea of Tiberias. He revealed himself this way.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 2,
+     "content": "Simon Peter, Thomas called Didymus, Nathanael of Cana in Galilee, and the sons of Zebedee, and two others of his disciples were together.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 3,
+     "content": "Simon Peter said to them, “I’m going fishing.” They told him, “We are also coming with you.” They immediately went out and entered into the boat. That night, they caught nothing.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 4,
+     "content": "But when day had already come, Jesus stood on the beach; yet the disciples didn’t know that it was Jesus.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 5,
+     "content": "Jesus therefore said to them, “Children, have you anything to eat?” They answered him, “No.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 6,
+     "content": "He said to them, “Cast the net on the right side of the boat, and you will find some.” They cast it therefore, and now they weren’t able to draw it in for the multitude of fish.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 7,
+     "content": "That disciple therefore whom Jesus loved said to Peter, “It’s the Lord!” So when Simon Peter heard that it was the Lord, he wrapped his coat around himself (for he was naked), and threw himself into the sea.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 8,
+     "content": "But the other disciples came in the little boat (for they were not far from the land, but about two hundred cubits away), dragging the net full of fish.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 9,
+     "content": "So when they got out on the land, they saw a fire of coals there, with fish and bread laid on it.",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 10,
+     "content": "Jesus said to them, “Bring some of the fish which you have just caught.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 11,
+     "content": "Simon Peter went up, and drew the net to land, full of one hundred fifty-three great fish. Even though there were so many, the net wasn’t torn.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 12,
+     "content": "Jesus said to them, “Come and eat breakfast!” None of the disciples dared inquire of him, “Who are you?” knowing that it was the Lord.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 13,
+     "content": "Then Jesus came and took the bread, gave it to them, and the fish likewise.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 14,
+     "content": "This is now the third time that Jesus was revealed to his disciples after he had risen from the dead.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "Sunday after Theophany",
+   "display": "Ephesians 4.7-13",
+   "short_display": "Eph 4.7-13",
+   "passage": [
+    {
+     "book": "EPH",
+     "chapter": 4,
+     "verse": 7,
+     "content": "But to each one of us, the grace was given according to the measure of the gift of Christ.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EPH",
+     "chapter": 4,
+     "verse": 8,
+     "content": "Therefore he says, “When he ascended on high, he led captivity captive, and gave gifts to people.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "EPH",
+     "chapter": 4,
+     "verse": 9,
+     "content": "Now this, “He ascended”, what is it but that he also first descended into the lower parts of the earth?",
+     "paragraph_start": true
+    },
+    {
+     "book": "EPH",
+     "chapter": 4,
+     "verse": 10,
+     "content": "He who descended is the one who also ascended far above all the heavens, that he might fill all things.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EPH",
+     "chapter": 4,
+     "verse": 11,
+     "content": "He gave some to be apostles; and some, prophets; and some, evangelists; and some, shepherds and teachers;",
+     "paragraph_start": true
+    },
+    {
+     "book": "EPH",
+     "chapter": 4,
+     "verse": 12,
+     "content": "for the perfecting of the saints, to the work of serving, to the building up of the body of Christ,",
+     "paragraph_start": false
+    },
+    {
+     "book": "EPH",
+     "chapter": 4,
+     "verse": 13,
+     "content": "until we all attain to the unity of the faith and of the knowledge of the Son of God, to a full grown man, to the measure of the stature of the fullness of Christ,",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Matthew",
+   "description": "Sunday after Theophany",
+   "display": "Matthew 4.12-17",
+   "short_display": "Matt 4.12-17",
+   "passage": [
+    {
+     "book": "MAT",
+     "chapter": 4,
+     "verse": 12,
+     "content": "Now when Jesus heard that John was delivered up, he withdrew into Galilee.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 4,
+     "verse": 13,
+     "content": "Leaving Nazareth, he came and lived in Capernaum, which is by the sea, in the region of Zebulun and Naphtali,",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 4,
+     "verse": 14,
+     "content": "that it might be fulfilled which was spoken through Isaiah the prophet, saying,",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 4,
+     "verse": 15,
+     "content": "“The land of Zebulun and the land of Naphtali, toward the sea, beyond the Jordan, Galilee of the Gentiles,",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 4,
+     "verse": 16,
+     "content": "the people who sat in darkness saw a great light; to those who sat in the region and shadow of death, to them light has dawned.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 4,
+     "verse": 17,
+     "content": "From that time, Jesus began to preach, and to say, “Repent! For the Kingdom of Heaven is at hand.”",
+     "paragraph_start": true
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "St Gregory of Nyssa",
+   "story": "<p>“Saint Gregory, the younger brother of Basil the Great, illustrious in speech and a zealot for the Orthodox faith, was born in 331. His brother Basil was encouraged by their elder sister Macrina to prefer the service of God to a secular career (see July 19); Saint Gregory was moved in a similar way by his godly mother Emily, who, when Gregory was still a young man, implored him to attend a service in honour of the holy Forty Martyrs at her retreat at Annesi on the River Iris. Saint Gregory came at his mother’s bidding, but being wearied with the journey, and feeling little zeal, he fell asleep during the service. The Forty Martyrs then appeared to him in a dream, threatening him and reproaching him for his slothfulness. After this he repented and became very diligent in the service of God. He became bishop in 372, and because of his Orthodoxy he was exiled in 374 by Valens, who was on one mind with the Arians. After Valens’ death in 378 he was recalled to his throne by the Emperor Gratian. He attended the Local Council of Antioch, which sent him to visit the churches of Arabia and Palestine, which had been defiled and ravaged by Arianism. He attended the Second Ecumenical Council, which was assembled in Constantinople in 381. Having lived some sixty years and left behind many remarkable writings, he reposed about the year 395. The acts of the Seventh Ecumenical Council call him “Father of Fathers.” (<i>Great Horologion</i>)</p>"
+  },
+  {
+   "title": "St Theophan the Recluse",
+   "story": "<p>This modern-day Church Father was born in Chernavsk in central Russia. The son of a priest, he entered seminary at a young age, then completed the four-year course in theology at the Academy of Kiev. Though he distinguished himself as a student, his heart turned increasingly toward the monastic life, and he was tonsured a monk and ordained a priest upon completion of his studies. During his time at the Academy he often visited the Lavra of the Caves, and there became a spiritual child of Father Parthenius (March 25).</p>\n<p>His desire for monastic life was not fulfilled immediately, for the Church felt need of his intellectual gifts. He served as a professor at the Theological Academy in St Petersburg, then worked for seven years in the Russian Mission to the Near East, mostly in Palestine. During this time he gained a perfect mastery of Greek and studied the works of the Church Fathers in the original languages. Returning to Russia, he was soon consecrated a bishop; but after seven years of episcopal service, he at last achieved his heart’s desire, resigning as bishop and retiring to a small monastery at Yvschen, where he spent the rest of his days.</p>\n<p>After taking full part in the liturgical and communal life of the monastery for several years, he took up the life of a recluse in 1872. He lived in two small rooms, subsisting almost entirely on bread and tea, visited only by his confessor and the abbot of the monastery. He celebrated the Divine Liturgy every day in his cell. All of his time not taken up by inner prayer was devoted to translating the works of the Fathers into Russian and, increasingly, to writings of his own. Most importantly, he prepared a Russian-language edition of the <i>Philokalia</i> which had a deep impact upon Russian spiritual life.</p>\n<p>Though he received no visitors, St Theophan entered into correspondence with many earnest Christians who sought his counsel, and so in time became the spiritual father of many believers throughout Russia. He reposed in peace in 1894.</p>\n<p>In addition to the <i>Philokalia,</i> St Theophan produced (among other works): a <i>Spiritual Psalter</i> of selections from St Ephraim the Syrian; <i>The Path to Salvation</i>, an exposition of Orthodox Spirituality written in clear, plain language for those living in the world; collections of his letters to spiritual children; and <i>Unseen Warfare,</i> a treatise on prayer and the ascetical life. This last has an unusual history. In its original form it was written by Lorenzo Scupoli, an Italian Roman Catholic priest. St Nikodemos of the Holy Mountain, recognizing the book’s merit, produced a Greek edition in which he corrected various deviations from Orthodoxy in the original. St Theophan in turn revised the Greek edition extensively, removing some material and adding passages of his own; so that the Italian, Greek and Russian versions are in fact three substantially different books. Many of St Theophan’s works (including <i>Unseen Warfare</i>) are available in good English translations. They are almost unique in presenting the undiluted hesychastic spirituality of the Orthodox Church in plain, straightforward language accessible to most people.</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2027/1/10/?translation=lxx2012-web"
+}

@@ -407,7 +407,7 @@
   "is_icon": true
  },
  "New Martyr Athanasius of Attalia (1700)": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-26",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Athanasius_of_Attalia"
  },
@@ -422,7 +422,7 @@
   "page": null
  },
  "Our Father among the Saints Basil the Great (379).": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-26",
   "file": null,
   "page": null
  },
@@ -462,7 +462,7 @@
   "page": null
  },
  "Our Holy Father Constantine of Synnada (7th c.)": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-26",
   "file": null,
   "page": null
  },
@@ -658,7 +658,7 @@
   "page": null
  },
  "Our Venerable Father Marcellus, Abbot of the Monastery of the Unsleeping Ones (485)": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-26",
   "file": null,
   "page": null
  },
@@ -884,6 +884,14 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D0%B8%D0%B9_%D0%9F%D0%B0%D0%BB%D0%B0%D0%BC%D0%B0_14%D0%B2.jpg",
   "is_icon": true
  },
+ "St Gregory of Nyssa": {
+  "checked": "2026-12-26",
+  "file": "assets/icons/st-gregory-of-nyssa.jpg",
+  "page": "https://en.wikipedia.org/wiki/Gregory_of_Nyssa",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Gregory_of_Nyssa_(Menologion_of_Basil_II).jpg",
+  "is_icon": true
+ },
  "St Gregory the Wonderworker": {
   "checked": "2026-11-17",
   "file": null,
@@ -982,6 +990,14 @@
   "file": null,
   "page": null
  },
+ "St Theophan the Recluse": {
+  "checked": "2026-12-26",
+  "file": "assets/icons/st-theophan-the-recluse.jpg",
+  "page": "https://en.wikipedia.org/wiki/Theophan_the_Recluse",
+  "credit": "Icon: Wikimedia Commons · CC BY-SA 2.0",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Saint_Theophan_the_Recluse.jpg",
+  "is_icon": true
+ },
  "St Theophylact, Archbishop of Ochrid (ca. 1126)": {
   "checked": "2026-12-25",
   "file": null,
@@ -1001,7 +1017,7 @@
   "page": null
  },
  "Synaxis of the Most Holy Theotokos.": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-26",
   "file": null,
   "page": null
  },
@@ -1063,7 +1079,7 @@
   "page": null
  },
  "The Synaxis of the Venerable and Illustrious Prophet, Forerunner and Baptist of the Lord, John.": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-26",
   "file": null,
   "page": null
  },
@@ -1130,7 +1146,7 @@
   "page": null
  },
  "Venerable Apollinaria (5th c.)": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-26",
   "file": null,
   "page": null
  },

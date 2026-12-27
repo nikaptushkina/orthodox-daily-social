@@ -1,0 +1,582 @@
+{
+ "pascha_distance": 274,
+ "julian_day_number": 2461417,
+ "year": 2027,
+ "month": 1,
+ "day": 11,
+ "weekday": 1,
+ "tone": 7,
+ "titles": [
+  "Monday of the 33rd week after Pentecost"
+ ],
+ "summary_title": "Our Holy Father Theodosius the Cenobiarch (519); The Venerable Vitalis (5th c.); Venerable Michael of Klops, Fool for Christ (1456)",
+ "feast_level": 4,
+ "feast_level_description": "Red cross (polyeleos typikon symbol)",
+ "feasts": null,
+ "fast_level": 0,
+ "fast_level_desc": "No Fast",
+ "fast_exception": 0,
+ "fast_exception_desc": "",
+ "fast_abstentions": [],
+ "saints": [
+  "Our Holy Father Theodosius the Cenobiarch (519)",
+  "The Venerable Vitalis (5th c.)",
+  "Venerable Michael of Klops, Fool for Christ (1456)"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  5,
+  7
+ ],
+ "readings": [
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Wisdom of Solomon 3.1-9",
+   "short_display": "Wis 3.1-9",
+   "passage": [
+    {
+     "book": "WIS",
+     "chapter": 3,
+     "verse": 1,
+     "content": "But the souls of the righteous are in the hand of God, and there shall no torment touch them.",
+     "paragraph_start": true
+    },
+    {
+     "book": "WIS",
+     "chapter": 3,
+     "verse": 2,
+     "content": "In the sight of the unwise they seemed to die: and their departure is taken for misery,",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 3,
+     "verse": 3,
+     "content": "And their going from us to be utter destruction: but they are in peace.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 3,
+     "verse": 4,
+     "content": "For though they be punished in the sight of men, yet is their hope full of immortality.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 3,
+     "verse": 5,
+     "content": "And having been a little chastised, they shall be greatly rewarded: for God proved them, and found them worthy for himself.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 3,
+     "verse": 6,
+     "content": "As gold in the furnace has he tried them, and received them as a burnt offering.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 3,
+     "verse": 7,
+     "content": "And in the time of their visitation they shall shine, and run to and fro like sparks among the stubble.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 3,
+     "verse": 8,
+     "content": "They shall judge the nations, and have dominion over the people, and their Lord shall reign for ever.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 3,
+     "verse": 9,
+     "content": "They that put their trust in him shall understand the truth: and such as be faithful in love shall abide with him: for grace and mercy is to his saints, and he has care for his elect.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Wisdom of Solomon 5.15-6.3",
+   "short_display": "Wis 5.15-6.3",
+   "passage": [
+    {
+     "book": "WIS",
+     "chapter": 5,
+     "verse": 15,
+     "content": "But the righteous live for evermore; their reward also is with the Lord, and the care of them is with the most High.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 5,
+     "verse": 16,
+     "content": "Therefore shall they receive a glorious kingdom, and a beautiful crown from the Lord's hand: for with his right hand shall he cover them, and with his arm shall he protect them.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 5,
+     "verse": 17,
+     "content": "He shall take to him his jealousy for complete armor, and make the creature his weapon for the revenge of his enemies.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 5,
+     "verse": 18,
+     "content": "He shall put on righteousness as a breastplate, and true judgment instead of an helmet.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 5,
+     "verse": 19,
+     "content": "He shall take holiness for an invincible shield.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 5,
+     "verse": 20,
+     "content": "His severe wrath shall he sharpen for a sword, and the world shall fight with him against the unwise.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 5,
+     "verse": 21,
+     "content": "Then shall the right aiming thunderbolts go abroad; and from the clouds, as from a well drawn bow, shall they fly to the mark.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 5,
+     "verse": 22,
+     "content": "And hailstones full of wrath shall be cast as out of a stone bow, and the water of the sea shall rage against them, and the floods shall cruelly drown them.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 5,
+     "verse": 23,
+     "content": "Yes, a mighty wind shall stand up against them, and like a storm shall blow them away: thus iniquity shall lay waste the whole earth, and ill dealing shall overthrow the thrones of the mighty.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 6,
+     "verse": 1,
+     "content": "Hear therefore, O you⌃ kings, and understand; learn, you⌃ that be judges of the ends of the earth.",
+     "paragraph_start": true
+    },
+    {
+     "book": "WIS",
+     "chapter": 6,
+     "verse": 2,
+     "content": "Give ear, you⌃ that rule the people, and glory in the multitude of nations.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 6,
+     "verse": 3,
+     "content": "For power is given you of the Lord, and sovereignty from the Highest, who shall try your works, and search out your counsels.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Wisdom of Solomon 4.7-15",
+   "short_display": "Wis 4.7-15",
+   "passage": [
+    {
+     "book": "WIS",
+     "chapter": 4,
+     "verse": 7,
+     "content": "But though the righteous be prevented with death, yet shall he be in rest.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 4,
+     "verse": 8,
+     "content": "For honorable age is not that which stands in length of time, nor that is measured by number of years.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 4,
+     "verse": 9,
+     "content": "But wisdom is the gray hair to men, and an unspotted life is old age.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 4,
+     "verse": 10,
+     "content": "He pleased God, and was beloved of him: so that living among sinners he was translated.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 4,
+     "verse": 11,
+     "content": "Yes speedily was he taken away, lest that wickedness should alter his understanding, or deceit decieve his soul.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 4,
+     "verse": 12,
+     "content": "For the bewitching of naughtiness does obscure things that are honest; and the wandering of concupiscence does undermine the simple mind.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 4,
+     "verse": 13,
+     "content": "He, being made perfect in a short time, fulfilled a long time:",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 4,
+     "verse": 14,
+     "content": "For his soul pleased the Lord: therefore hasted he to take him away from among the wicked.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 4,
+     "verse": 15,
+     "content": "This the people saw, and understood it not, neither laid they up this in their minds, That his grace and mercy is with his saints, and that he has respect to his chosen.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Matins Gospel",
+   "book": "Luke",
+   "description": "",
+   "display": "Luke 6.17-23",
+   "short_display": "Luke 6.17-23",
+   "passage": [
+    {
+     "book": "LUK",
+     "chapter": 6,
+     "verse": 17,
+     "content": "He came down with them and stood on a level place, with a crowd of his disciples and a great number of the people from all Judea and Jerusalem and the sea coast of Tyre and Sidon, who came to hear him and to be healed of their diseases,",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 6,
+     "verse": 18,
+     "content": "as well as those who were troubled by unclean spirits; and they were being healed.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 6,
+     "verse": 19,
+     "content": "All the multitude sought to touch him, for power came out of him and healed them all.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 6,
+     "verse": 20,
+     "content": "He lifted up his eyes to his disciples, and said: “Blessed are you who are poor, for God’s Kingdom is yours.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 6,
+     "verse": 21,
+     "content": "Blessed are you who hunger now, for you will be filled. Blessed are you who weep now, for you will laugh.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 6,
+     "verse": 22,
+     "content": "Blessed are you when men hate you, and when they exclude and mock you, and throw out your name as evil, for the Son of Man’s sake.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 6,
+     "verse": 23,
+     "content": "Rejoice in that day and leap for joy, for behold, your reward is great in heaven, for their fathers did the same thing to the prophets.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "2 Timothy 2.20-26",
+   "short_display": "2 Tim 2.20-26",
+   "passage": [
+    {
+     "book": "2TI",
+     "chapter": 2,
+     "verse": 20,
+     "content": "Now in a large house there are not only vessels of gold and of silver, but also of wood and of clay. Some are for honor and some for dishonor.",
+     "paragraph_start": true
+    },
+    {
+     "book": "2TI",
+     "chapter": 2,
+     "verse": 21,
+     "content": "If anyone therefore purges himself from these, he will be a vessel for honor, sanctified, and suitable for the master’s use, prepared for every good work.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2TI",
+     "chapter": 2,
+     "verse": 22,
+     "content": "Flee from youthful lusts; but pursue righteousness, faith, love, and peace with those who call on the Lord out of a pure heart.",
+     "paragraph_start": true
+    },
+    {
+     "book": "2TI",
+     "chapter": 2,
+     "verse": 23,
+     "content": "But refuse foolish and ignorant questionings, knowing that they generate strife.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2TI",
+     "chapter": 2,
+     "verse": 24,
+     "content": "The Lord’s servant must not quarrel, but be gentle toward all, able to teach, patient,",
+     "paragraph_start": false
+    },
+    {
+     "book": "2TI",
+     "chapter": 2,
+     "verse": 25,
+     "content": "in gentleness correcting those who oppose him. Perhaps God may give them repentance leading to a full knowledge of the truth,",
+     "paragraph_start": false
+    },
+    {
+     "book": "2TI",
+     "chapter": 2,
+     "verse": 26,
+     "content": "and they may recover themselves out of the devil’s snare, having been taken captive by him to do his will.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "St Theodosius",
+   "display": "2 Corinthians 4.6-15",
+   "short_display": "2 Cor 4.6-15",
+   "passage": [
+    {
+     "book": "2CO",
+     "chapter": 4,
+     "verse": 6,
+     "content": "seeing it is God who said, “Light will shine out of darkness,” who has shone in our hearts to give the light of the knowledge of the glory of God in the face of Jesus Christ.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2CO",
+     "chapter": 4,
+     "verse": 7,
+     "content": "But we have this treasure in clay vessels, that the exceeding greatness of the power may be of God and not from ourselves.",
+     "paragraph_start": true
+    },
+    {
+     "book": "2CO",
+     "chapter": 4,
+     "verse": 8,
+     "content": "We are pressed on every side, yet not crushed; perplexed, yet not to despair;",
+     "paragraph_start": false
+    },
+    {
+     "book": "2CO",
+     "chapter": 4,
+     "verse": 9,
+     "content": "pursued, yet not forsaken; struck down, yet not destroyed;",
+     "paragraph_start": false
+    },
+    {
+     "book": "2CO",
+     "chapter": 4,
+     "verse": 10,
+     "content": "always carrying in the body the putting to death of the Lord Jesus, that the life of Jesus may also be revealed in our body.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2CO",
+     "chapter": 4,
+     "verse": 11,
+     "content": "For we who live are always delivered to death for Jesus’ sake, that the life also of Jesus may be revealed in our mortal flesh.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2CO",
+     "chapter": 4,
+     "verse": 12,
+     "content": "So then death works in us, but life in you.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2CO",
+     "chapter": 4,
+     "verse": 13,
+     "content": "But having the same spirit of faith, according to that which is written, “I believed, and therefore I spoke.” We also believe, and therefore we also speak,",
+     "paragraph_start": true
+    },
+    {
+     "book": "2CO",
+     "chapter": 4,
+     "verse": 14,
+     "content": "knowing that he who raised the Lord Jesus will raise us also through Jesus, and will present us with you.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2CO",
+     "chapter": 4,
+     "verse": 15,
+     "content": "For all things are for your sakes, that the grace, being multiplied through the many, may cause the thanksgiving to abound to the glory of God.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Luke",
+   "description": "",
+   "display": "Luke 19.37-44",
+   "short_display": "Luke 19.37-44",
+   "passage": [
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 37,
+     "content": "As he was now getting near, at the descent of the Mount of Olives, the whole multitude of the disciples began to rejoice and praise God with a loud voice for all the mighty works which they had seen,",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 38,
+     "content": "saying, “Blessed is the King who comes in the name of the Lord! Peace in heaven, and glory in the highest!”",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 39,
+     "content": "Some of the Pharisees from the multitude said to him, “Teacher, rebuke your disciples!”",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 40,
+     "content": "He answered them, “I tell you that if these were silent, the stones would cry out.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 41,
+     "content": "When he came near, he saw the city and wept over it,",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 42,
+     "content": "saying, “If you, even you, had known today the things which belong to your peace! But now, they are hidden from your eyes.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 43,
+     "content": "For the days will come on you when your enemies will throw up a barricade against you, surround you, hem you in on every side,",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 44,
+     "content": "and will dash you and your children within you to the ground. They will not leave in you one stone on another, because you didn’t know the time of your visitation.”",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Matthew",
+   "description": "St Theodosius",
+   "display": "Matthew 11.27-30",
+   "short_display": "Matt 11.27-30",
+   "passage": [
+    {
+     "book": "MAT",
+     "chapter": 11,
+     "verse": 27,
+     "content": "All things have been delivered to me by my Father. No one knows the Son, except the Father; neither does anyone know the Father, except the Son and he to whom the Son desires to reveal him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 11,
+     "verse": 28,
+     "content": "“Come to me, all you who labor and are heavily burdened, and I will give you rest.",
+     "paragraph_start": true
+    },
+    {
+     "book": "MAT",
+     "chapter": 11,
+     "verse": 29,
+     "content": "Take my yoke upon you and learn from me, for I am gentle and humble in heart; and you will find rest for your souls.",
+     "paragraph_start": false
+    },
+    {
+     "book": "MAT",
+     "chapter": 11,
+     "verse": 30,
+     "content": "For my yoke is easy, and my burden is light.”",
+     "paragraph_start": false
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Our Holy Father Theodosius the Cenobiarch (519)",
+   "story": "<p>“This Saint had Cappadocia as his homeland. He lived during the years of Leo of Thrace, who reigned from 457 to 474. The Saint established in the Holy Land a great communal monastery wherein he was the shepherd of many monks. While Saint Sabbas was the head of the hermits of Palestine, Saint Theodosius was governor of those living the cenobitic life, for which reason he is called the Cenobiarch. Together with Saint Sabbas, towards whom he cherished a deep brotherly love in Christ, he defended the whole land of Palestine from the heresy of the Monophysites, which was championed by the Emperor Anastasius and might very well have triumphed in the Holy Land without the opposition of these two great monastic fathers and their zealous defence of the holy Council of Chalcedon. Having lived for 103 years, he reposed in peace.” (<i>Great Horologion</i>)</p>"
+  },
+  {
+   "title": "The Venerable Vitalis (5th c.)",
+   "story": "<p>He lived for many years as a monk in Palestine, then went to Alexandria to labor for the salvation of women living as prostitutes. He worked with his hands by day, keeping only a tenth of his earnings for himself. By night, he would take the rest of his earnings to the prostitutes’ quarter and offer his money to one of them, on condition that she would not give herself up to sin that night, but instead stay with him, praying all night for his salvation. When he left her, he would make her promise to tell no one of this arrangement. Not surprisingly, complaints soon reached the Patriarch, St John the Merciful (November 12) about this monk who was causing scandal by his immoral life; but the Patriarch, discerning Vitalis’ heart, did nothing. When St Vitalis died, a writing tablet was found near his body, on which was written: “Inhabitants of Alexandria, judge not before the time, until the coming of the Day of the Lord.” Then many women who had been converted from an immoral life by the Saint came forward and told of his good deeds. The people of Alexandria honored him with a lavish funeral.</p>\n<p>Saint Vitalis shows us in at least two ways that the wisdom of the holy is foolishness to the world: He never sought to justify himself in the eyes of the world, but on the contrary did everything he could to hide his virtues; and, for all his holiness, he counted himself more sinful than the “fallen,” asking them to pray for his salvation.</p>"
+  },
+  {
+   "title": "Venerable Michael of Klops, Fool for Christ (1456)",
+   "story": "<p>In 1412, the monks of the Monastery of Klops (near Novgorod) found an unknown man, dressed as a monk, in the church, reading from the Epistles by candle-light. After the service they found him writing in one of the cells. He would not identify himself, but only repeated the questions that they asked him. They were about to eject him from the monastery, but the abbot, who was gifted with spiritual discernment, ordered that he be given a cell and allowed to remain. From that day on he lived in strict obedience and ascesis — he would eat only bread and water on Sundays, keeping a complete fast the rest of the week — but would never reveal his name or background.</p>\n<p>In 1419 Prince Constantine Dimitrievitch, brother of Basil I, Grand Prince of Moscow, visited the monastery. During the meal, the still-unknown monk was assigned to read from the Lives of the Saints, and Prince Constantine immediately recognized him as Michael, son of his cousin Maxim, who had disappeared without a trace many years earlier. Constantine revealed his identity to the abbot; this same Constantine later became a monk himself.</p>\n<p>Monk Michael lived for many more years at the monastery. In later years he was granted gifts of prophecy: once, meeting a young boy in the street, he accurately predicted that the boy would become Archbishop Jonas; he foretold the deaths of princes and archbishops, and predicted, years before the fact, that Novgorod would lose its independence. He reposed in peace in 1456.</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2027/1/11/?translation=lxx2012-web"
+}

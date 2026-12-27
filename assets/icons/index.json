@@ -228,7 +228,7 @@
   "page": null
  },
  "Holy Martyrs Theopemptus and Theonas (ca. 290)": {
-  "checked": "2026-12-24",
+  "checked": "2026-12-27",
   "file": null,
   "page": null
  },
@@ -243,7 +243,7 @@
   "page": null
  },
  "Holy New Martyr George the Georgian (1770)": {
-  "checked": "2026-12-24",
+  "checked": "2026-12-27",
   "file": null,
   "page": null
  },
@@ -552,6 +552,14 @@
   "file": null,
   "page": null
  },
+ "Our Holy Father Theodosius the Cenobiarch (519)": {
+  "checked": "2026-12-27",
+  "file": "assets/icons/our-holy-father-theodosius-the-cenobiarch-519.jpg",
+  "page": "https://en.wikipedia.org/wiki/Theodosius_the_Cenobiarch",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Theodosius_the_Cenobiarch.jpg",
+  "is_icon": true
+ },
  "Our Holy Mother Genevieve of Paris (ca. 502)": {
   "checked": "2026-12-19",
   "file": "assets/icons/our-holy-mother-genevieve-of-paris-ca-502.jpg",
@@ -585,7 +593,7 @@
   "is_icon": true
  },
  "Our Righteous Father Theodore the Branded, brother of St Theophanes the Hymnographer": {
-  "checked": "2026-12-24",
+  "checked": "2026-12-27",
   "file": null,
   "page": null
  },
@@ -681,12 +689,12 @@
   "page": null
  },
  "Our Venerable Mother Domnica (Domnina) (ca. 474)": {
-  "checked": "2026-12-24",
+  "checked": "2026-12-27",
   "file": null,
   "page": null
  },
  "Our Venerable Mother Syncletike (4th c.)": {
-  "checked": "2026-12-24",
+  "checked": "2026-12-27",
   "file": null,
   "page": null
  },
@@ -1083,6 +1091,11 @@
   "file": null,
   "page": null
  },
+ "The Venerable Vitalis (5th c.)": {
+  "checked": "2026-12-27",
+  "file": null,
+  "page": "https://en.wikipedia.org/wiki/Saint_Vitalis"
+ },
  "The Veneration of the Magi": {
   "checked": "2026-12-25",
   "file": null,
@@ -1156,7 +1169,12 @@
   "page": null
  },
  "Venerable Juliana of Lazarevskoye (1604)": {
-  "checked": "2026-12-24",
+  "checked": "2026-12-27",
+  "file": null,
+  "page": null
+ },
+ "Venerable Michael of Klops, Fool for Christ (1456)": {
+  "checked": "2026-12-27",
   "file": null,
   "page": null
  },

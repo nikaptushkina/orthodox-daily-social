@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-27",
+ "story": {
+  "date_line": "Sunday · December 27",
+  "title": "Sunday after Nativity",
+  "subtitle": "The Lord’s Day · Tone 5",
+  "commemorating": "Protomartyr Stephen · St Theodore the Branded",
+  "fasting": "No fast",
+  "readings": [
+   {
+    "label": "Readings of the day",
+    "refs": [
+     "Galatians 1:11–19"
+    ]
+   },
+   {
+    "label": "Readings of the day",
+    "refs": [
+     "Acts 6:8–7:5, 47–60",
+     "Matthew 2:13–23",
+     "Matthew 21:33–42"
+    ]
+   }
+  ],
+  "accent": "feast"
+ },
+ "feed": {
+  "kind": "week_ahead",
+  "accent": "ordinary",
+  "range_line": "December 27 – January 2",
+  "rows": [
+   {
+    "day": "Sun 27",
+    "title": "Sunday after Nativity",
+    "fast": "No fast",
+    "fast_kind": "none"
+   },
+   {
+    "day": "Mon 28",
+    "title": "20,000 Martyrs of Nicomedia",
+    "fast": "No fast",
+    "fast_kind": "none"
+   },
+   {
+    "day": "Tue 29",
+    "title": "Holy Innocents Slain by Herod",
+    "fast": "No fast",
+    "fast_kind": "none"
+   },
+   {
+    "day": "Wed 30",
+    "title": "Virgin Martyr Anysia",
+    "fast": "No fast",
+    "fast_kind": "none"
+   },
+   {
+    "day": "Thu 31",
+    "title": "Leavetaking of the Nativity",
+    "fast": "No fast",
+    "fast_kind": "none"
+   },
+   {
+    "day": "Fri 1",
+    "title": "Circumcision of Our Lord",
+    "fast": "No fast",
+    "fast_kind": "none"
+   },
+   {
+    "day": "Sat 2",
+    "title": "Saturday before Theophany",
+    "fast": "No fast",
+    "fast_kind": "none"
+   }
+  ],
+  "banner": "Friday: Circumcision of Our Lord",
+  "end": {
+   "kicker": "Coming next",
+   "title": "Sunday before Theophany",
+   "date": "Sunday, January 3",
+   "line": "A feast of the Church year.",
+   "accent": "feast"
+  },
+  "caption": "The week ahead, December 27 – January 2 (New Calendar): feasts, saints and fasting at a glance.\n\nWe begin with the feast of the Sunday after Nativity, remembering also Protomartyr Stephen.\n\nThrough the week we remember the 20,000 Martyrs of Nicomedia, the Holy Innocents Slain by Herod, and Virgin Martyr Anysia. The week includes the feast of the Leavetaking of the Nativity on Thursday, the feast of the Circumcision of Our Lord on Friday, and the feast of the Saturday before Theophany. There is no fast throughout the week.\n\nComing next: Sunday before Theophany on Sunday, January 3.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #OrthodoxFeasts #SaintOfTheDay #DailyPrayer"
+ }
+}

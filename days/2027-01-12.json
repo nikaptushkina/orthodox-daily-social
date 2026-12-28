@@ -1,0 +1,133 @@
+{
+ "pascha_distance": 275,
+ "julian_day_number": 2461418,
+ "year": 2027,
+ "month": 1,
+ "day": 12,
+ "weekday": 2,
+ "tone": 7,
+ "titles": [
+  "Tuesday of the 33rd week after Pentecost"
+ ],
+ "summary_title": "St Sava, Archbishop of Serbia; Holy Martyr Tatiana (ca. 230); Venerable Benedict Biscop, Abbot of Wearmouth (689-690)",
+ "feast_level": 3,
+ "feast_level_description": "Red squigg (doxology typikon symbol)",
+ "feasts": null,
+ "fast_level": 0,
+ "fast_level_desc": "No Fast",
+ "fast_exception": 0,
+ "fast_exception_desc": "",
+ "fast_abstentions": [],
+ "saints": [
+  "St Sava, Archbishop of Serbia",
+  "Martyr Mertios",
+  "Holy Martyr Tatiana (ca. 230)",
+  "Venerable Benedict Biscop, Abbot of Wearmouth (689-690)"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  0,
+  1
+ ],
+ "readings": [
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "2 Timothy 3.16-4.4",
+   "short_display": "2 Tim 3.16-4.4",
+   "passage": [
+    {
+     "book": "2TI",
+     "chapter": 3,
+     "verse": 16,
+     "content": "Every Scripture is God-breathed and profitable for teaching, for reproof, for correction, and for instruction in righteousness,",
+     "paragraph_start": false
+    },
+    {
+     "book": "2TI",
+     "chapter": 3,
+     "verse": 17,
+     "content": "that each person who belongs to God may be complete, thoroughly equipped for every good work.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2TI",
+     "chapter": 4,
+     "verse": 1,
+     "content": "I command you therefore before God and the Lord Jesus Christ, who will judge the living and the dead at his appearing and his Kingdom:",
+     "paragraph_start": true
+    },
+    {
+     "book": "2TI",
+     "chapter": 4,
+     "verse": 2,
+     "content": "preach the word; be urgent in season and out of season; reprove, rebuke, and exhort with all patience and teaching.",
+     "paragraph_start": false
+    },
+    {
+     "book": "2TI",
+     "chapter": 4,
+     "verse": 3,
+     "content": "For the time will come when they will not listen to the sound doctrine, but having itching ears, will heap up for themselves teachers after their own lusts,",
+     "paragraph_start": false
+    },
+    {
+     "book": "2TI",
+     "chapter": 4,
+     "verse": 4,
+     "content": "and will turn away their ears from the truth, and turn away to fables.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Luke",
+   "description": "",
+   "display": "Luke 19.45-48",
+   "short_display": "Luke 19.45-48",
+   "passage": [
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 45,
+     "content": "He entered into the temple and began to drive out those who bought and sold in it,",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 46,
+     "content": "saying to them, “It is written, ‘My house is a house of prayer,’ but you have made it a ‘den of robbers’!”",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 47,
+     "content": "He was teaching daily in the temple, but the chief priests, the scribes, and the leading men among the people sought to destroy him.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 19,
+     "verse": 48,
+     "content": "They couldn’t find what they might do, for all the people hung on to every word that he said.",
+     "paragraph_start": false
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Holy Martyr Tatiana (ca. 230)",
+   "story": "<p>She was the daughter of a wealthy Roman consul. She became a deaconess in Rome, and was seized as a Christian during the reign of Alexander Severus. Before the tribunal she fearlessly confessed Christ and, when she was taken to the temple in an effort to force her to make sacrifice, she cast down the idols by the power of her prayer. At this, the soldiers seized her and subjected her to many indignities and tortures, finally throwing her into a raging furnace. When this did not harm her, she was thrown to the wild beasts, but they refused to harm her. At last she was beheaded and thus gained her crown.</p>"
+  },
+  {
+   "title": "Venerable Benedict Biscop, Abbot of Wearmouth (689-690)",
+   "story": "<p>He came from a noble Northumbrian family in Britain, and was tonsured a monk in 653 at Lerins in Gaul. In 669 he was made Abbot of the Monastery of Saints Peter and Paul in Canterbury. He traveled to Rome in 671 to be instructed in monastic practice according to the <i>Rule of Saint Benedict</i> (of Nursia). Returning to Northumbria he established two new monasteries, the first to follow St Benedict’s <i>Rule</i> in the British Isles. He went to Rome once again in 678-679, this time bringing back the archcantor of St Peter’s, who taught the monks of St Benedict’s monasteries the chant and liturgical practices used in Rome.</p>\n<p>Under the holy abbot’s guidance, these monasteries became flourishing centers of Christian worship, scholarship and art. The Venerable Bede (May 26) was one of his disciples. Saint Benedict reposed in peace in 689 or 690, having greatly strengthened the Church and the Christian faith in Britain.</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2027/1/12/?translation=lxx2012-web"
+}

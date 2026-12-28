@@ -214,6 +214,14 @@
   "file": null,
   "page": null
  },
+ "Holy Martyr Tatiana (ca. 230)": {
+  "checked": "2026-12-28",
+  "file": "assets/icons/holy-martyr-tatiana-ca-230.jpg",
+  "page": "https://en.wikipedia.org/wiki/Tatiana_of_Rome",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Tatiana.jpg",
+  "is_icon": true
+ },
  "Holy Martyrs Cecilia, Valerian, Tiburtius and Maximus, at Rome (3rd c.)": {
   "checked": "2026-11-07",
   "file": "assets/icons/holy-martyrs-cecilia-valerian-tiburtius-and-maximus-at-rome-3rd-c.jpg",
@@ -330,9 +338,12 @@
   "page": null
  },
  "Martyr Polyeuctus of Melitene in Armenia": {
-  "checked": "2026-12-25",
-  "file": null,
-  "page": null
+  "checked": "2026-12-28",
+  "file": "assets/icons/martyr-polyeuctus-of-melitene-in-armenia.jpg",
+  "page": "https://en.wikipedia.org/wiki/Polyeuctus",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Polyeuctus_of_Meletine_in_Armenia_(Menologion_of_Basil_II).jpg",
+  "is_icon": true
  },
  "Martyr Sebastian and Companions at Rome": {
   "checked": "2026-12-03",
@@ -548,7 +559,7 @@
   "is_icon": true
  },
  "Our Holy Father Simon the Outpourer of Myrrh, Founder of Simonopetra Monastery, Mt Athos (1287)": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-28",
   "file": null,
   "page": null
  },
@@ -717,7 +728,7 @@
   "is_icon": true
  },
  "Prophet Malachi": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-28",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Book_of_Malachi"
  },
@@ -806,7 +817,7 @@
   "page": null
  },
  "Saint Peter II, Bishop of Sebaste (4th c.)": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-28",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Peter_of_Sebaste"
  },
@@ -847,7 +858,7 @@
   "is_icon": false
  },
  "Saint Zoticus, Cherisher of the Poor and Servant of Lepers (4th c)": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-28",
   "file": null,
   "page": null
  },
@@ -1007,7 +1018,7 @@
   "is_icon": true
  },
  "St Theophylact, Archbishop of Ochrid (ca. 1126)": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-28",
   "file": null,
   "page": null
  },
@@ -1064,7 +1075,7 @@
   "is_icon": true
  },
  "The Holy Theophany of our Lord, God and Savior Jesus Christ": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-28",
   "file": null,
   "page": null
  },
@@ -1163,10 +1174,15 @@
   "file": null,
   "page": null
  },
- "Venerable Eustratius the Wonderworker (9th c.)": {
-  "checked": "2026-12-25",
+ "Venerable Benedict Biscop, Abbot of Wearmouth (689-690)": {
+  "checked": "2026-12-28",
   "file": null,
-  "page": null
+  "page": "https://en.wikipedia.org/wiki/Benedict_Biscop"
+ },
+ "Venerable Eustratius the Wonderworker (9th c.)": {
+  "checked": "2026-12-28",
+  "file": null,
+  "page": "https://en.wikipedia.org/wiki/Saint_Eustratius"
  },
  "Venerable Juliana of Lazarevskoye (1604)": {
   "checked": "2026-12-27",

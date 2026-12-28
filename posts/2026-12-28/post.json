@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-28",
+ "calendar": "New Calendar",
+ "tradition": "slavic",
+ "items": [
+  {
+   "id": "story",
+   "type": "STORY",
+   "media": [
+    "story.jpg"
+   ]
+  },
+  {
+   "id": "feed",
+   "type": "CAROUSEL",
+   "media": [
+    "feed-slide-1.jpg",
+    "feed-slide-2.jpg",
+    "feed-slide-3.jpg"
+   ],
+   "caption": "Today (December 28, New Calendar) the Church remembers the 20,000 Martyrs of Nicomedia.\n\nDuring a fierce persecution by the Emperor Maximian, a large company of Christians gathered in the church in Nicomedia to commemorate Christ’s Nativity. The Emperor sent troops to surround the building with heaps of timber and demanded they sacrifice to idols.\n\nFilled with zeal, the deacon Agapius urged the congregation to offer themselves to a temporary death for love of Christ. Saint Anthimus baptized the catechumens and served the divine Liturgy before all present communicated.\n\nAs flames filled the church, the martyrs sang the Song of the Three Young Men until the last suffocated and gave up his soul. Afterwards, a heavenly scent pervaded the smouldering ruins.\n\nHoly 20,000 Martyrs of Nicomedia, pray to God for us.\n\nFull day at the link in our bio.\n\n#OrthodoxChristian #OrthodoxChurch #SaintOfTheDay #DailyPrayer"
+  }
+ ]
+}

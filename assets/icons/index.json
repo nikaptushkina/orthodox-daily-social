@@ -236,7 +236,7 @@
   "page": null
  },
  "Holy Martyrs Theopemptus and Theonas (ca. 290)": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-30",
   "file": null,
   "page": null
  },
@@ -251,7 +251,7 @@
   "page": null
  },
  "Holy New Martyr George the Georgian (1770)": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-30",
   "file": null,
   "page": null
  },
@@ -576,6 +576,14 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Proclus_of_constantinople.jpg",
   "is_icon": true
  },
+ "Our Holy Father Sava (Sabbas), Enlightener and first Archbishop of Serbia (1236)": {
+  "checked": "2026-12-30",
+  "file": "assets/icons/our-holy-father-sava-sabbas-enlightener-and-first-archbishop-of-serbia-1236.jpg",
+  "page": "https://en.wikipedia.org/wiki/Saint_Sava",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Saint_Sava,_Patriarchate_of_Pe%C4%87_(2).jpg",
+  "is_icon": true
+ },
  "Our Holy Father Simon the Outpourer of Myrrh, Founder of Simonopetra Monastery, Mt Athos (1287)": {
   "checked": "2026-12-28",
   "file": null,
@@ -718,12 +726,12 @@
   "page": null
  },
  "Our Venerable Mother Domnica (Domnina) (ca. 474)": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-30",
   "file": null,
   "page": null
  },
  "Our Venerable Mother Syncletike (4th c.)": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-30",
   "file": null,
   "page": null
  },
@@ -988,6 +996,14 @@
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Nilus_the_Myrrh-streamer"
  },
+ "St Nino of Georgia": {
+  "checked": "2026-12-30",
+  "file": "assets/icons/st-nino-of-georgia.jpg",
+  "page": "https://en.wikipedia.org/wiki/Saint_Nino",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:St._Nino_Icon1.jpg",
+  "is_icon": true
+ },
  "St Paul the Confessor of Constantinople": {
   "checked": "2026-10-25",
   "file": "assets/icons/st-paul-the-confessor-of-constantinople.jpg",
@@ -1092,6 +1108,11 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Flight_into_Egypt_(12_Sinai).jpg",
   "is_icon": true
  },
+ "The Holy Fathers slain at Sinai and Raithu (4th – 5th c.)": {
+  "checked": "2026-12-30",
+  "file": null,
+  "page": null
+ },
  "The Holy Theophany of our Lord, God and Savior Jesus Christ": {
   "checked": "2026-12-28",
   "file": null,
@@ -1121,7 +1142,7 @@
   "page": null
  },
  "The Venerable Vitalis (5th c.)": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-30",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Saint_Vitalis"
  },
@@ -1203,12 +1224,12 @@
   "page": "https://en.wikipedia.org/wiki/Saint_Eustratius"
  },
  "Venerable Juliana of Lazarevskoye (1604)": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-30",
   "file": null,
   "page": null
  },
  "Venerable Michael of Klops, Fool for Christ (1456)": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-30",
   "file": null,
   "page": null
  },

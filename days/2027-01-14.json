@@ -1,0 +1,229 @@
+{
+ "pascha_distance": 277,
+ "julian_day_number": 2461420,
+ "year": 2027,
+ "month": 1,
+ "day": 14,
+ "weekday": 4,
+ "tone": 7,
+ "titles": [
+  "Thursday of the 33rd week after Pentecost"
+ ],
+ "summary_title": "Leavetaking of Theophany",
+ "feast_level": 4,
+ "feast_level_description": "Red cross (polyeleos typikon symbol)",
+ "feasts": [
+  "Leavetaking of Theophany"
+ ],
+ "fast_level": 0,
+ "fast_level_desc": "No Fast",
+ "fast_exception": 0,
+ "fast_exception_desc": "",
+ "fast_abstentions": [],
+ "saints": [
+  "St Nino of Georgia",
+  "Our Holy Father Sava (Sabbas), Enlightener and first Archbishop of Serbia (1236)",
+  "The Holy Fathers slain at Sinai and Raithu (4th – 5th c.)"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  0,
+  1
+ ],
+ "readings": [
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "Titus 1.5-2.1",
+   "short_display": "Titus 1.5-2.1",
+   "passage": [
+    {
+     "book": "TIT",
+     "chapter": 1,
+     "verse": 5,
+     "content": "I left you in Crete for this reason, that you would set in order the things that were lacking and appoint elders in every city, as I directed you—",
+     "paragraph_start": true
+    },
+    {
+     "book": "TIT",
+     "chapter": 1,
+     "verse": 6,
+     "content": "if anyone is blameless, the husband of one wife, having children who believe, who are not accused of loose or unruly behavior.",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 1,
+     "verse": 7,
+     "content": "For the overseer must be blameless, as God’s steward, not self-pleasing, not easily angered, not given to wine, not violent, not greedy for dishonest gain;",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 1,
+     "verse": 8,
+     "content": "but given to hospitality, a lover of good, sober minded, fair, holy, self-controlled,",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 1,
+     "verse": 9,
+     "content": "holding to the faithful word which is according to the teaching, that he may be able to exhort in the sound doctrine, and to convict those who contradict him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 1,
+     "verse": 10,
+     "content": "For there are also many unruly men, vain talkers and deceivers, especially those of the circumcision,",
+     "paragraph_start": true
+    },
+    {
+     "book": "TIT",
+     "chapter": 1,
+     "verse": 11,
+     "content": "whose mouths must be stopped: men who overthrow whole houses, teaching things which they ought not, for dishonest gain’s sake.",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 1,
+     "verse": 12,
+     "content": "One of them, a prophet of their own, said, “Cretans are always liars, evil beasts, and idle gluttons.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 1,
+     "verse": 13,
+     "content": "This testimony is true. For this cause, reprove them sharply, that they may be sound in the faith,",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 1,
+     "verse": 14,
+     "content": "not paying attention to Jewish fables and commandments of men who turn away from the truth.",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 1,
+     "verse": 15,
+     "content": "To the pure, all things are pure, but to those who are defiled and unbelieving, nothing is pure; but both their mind and their conscience are defiled.",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 1,
+     "verse": 16,
+     "content": "They profess that they know God, but by their deeds they deny him, being abominable, disobedient, and unfit for any good work.",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 2,
+     "verse": 1,
+     "content": "But say the things which fit sound doctrine,",
+     "paragraph_start": true
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Luke",
+   "description": "",
+   "display": "Luke 20.9-18",
+   "short_display": "Luke 20.9-18",
+   "passage": [
+    {
+     "book": "LUK",
+     "chapter": 20,
+     "verse": 9,
+     "content": "He began to tell the people this parable: “A man planted a vineyard and rented it out to some farmers, and went into another country for a long time.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 20,
+     "verse": 10,
+     "content": "At the proper season, he sent a servant to the farmers to collect his share of the fruit of the vineyard. But the farmers beat him and sent him away empty.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 20,
+     "verse": 11,
+     "content": "He sent yet another servant, and they also beat him and treated him shamefully, and sent him away empty.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 20,
+     "verse": 12,
+     "content": "He sent yet a third, and they also wounded him and threw him out.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 20,
+     "verse": 13,
+     "content": "The lord of the vineyard said, ‘What shall I do? I will send my beloved son. It may be that seeing him, they will respect him.’",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 20,
+     "verse": 14,
+     "content": "“But when the farmers saw him, they reasoned among themselves, saying, ‘This is the heir. Come, let’s kill him, that the inheritance may be ours.’",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 20,
+     "verse": 15,
+     "content": "Then they threw him out of the vineyard and killed him. What therefore will the lord of the vineyard do to them?",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 20,
+     "verse": 16,
+     "content": "He will come and destroy these farmers, and will give the vineyard to others.” When they heard that, they said, “May that never be!”",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 20,
+     "verse": 17,
+     "content": "But he looked at them and said, “Then what is this that is written, ‘The stone which the builders rejected was made the chief cornerstone’?",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 20,
+     "verse": 18,
+     "content": "Everyone who falls on that stone will be broken to pieces, but it will crush whomever it falls on to dust.”",
+     "paragraph_start": false
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "St Nino of Georgia",
+   "story": "<p>She is called “Nino” in many accounts. This holy maiden was a Cappadocian, the only daughter of Zabullon, a kinsman of the Great Martyr George. She was captured and enslaved by the Iberians (later called the Georgians) and taken away to their homeland. In captivity, she lived a sober and pious life, devoting every free moment day and night to prayer. Her exceptional virtue attracted the attention of many, especially those hungry for Truth, and she simply and boldly proclaimed the Gospel to all who inquired of her.</p>\n<p>Once she healed a woman’s sick child by her prayers, and the report of this wonder reached the Queen of Georgia, who was herself suffering from an incurable disease. She asked the slave to come to her, but Nina refused out of humility, so the Queen had her servants take her to Nina’s dwelling. The Saint prayed and the Queen was healed instantly. Returning home in joy, the Queen praised Nina and her faith to the King, whose name was Mirian. The king payed her little heed, but later, while hunting, he was suddenly engulfed by a dark cloud, so that he lost his way and was stricken by fear. Remembering his wife’s report, he prayed “to the god whom Nina worships,” and vowed that if he were delivered he would worship Him alone. Immediately the cloud vanished and the King received the light of faith. Hastening home, he found Nina and, King though he was, cast himself at the feet of the slave and told her that he had resolved that he and his whole nation should be baptized. He sent emissaries to Constantine the Great, who quickly dispatched bishops and priests to the barbarian kingdom.</p>\n<p>When the conversion of the country was well under way, Nina, though now freed, determined to stay in Georgia, where she withdrew to the wilderness and prayed fervently that the people would be confirmed in the Faith of Christ. Saint Nina reposed in peace, surrounded by the King, his court and the clergy. Thus did a powerless slave woman, by the power of God, convert an entire nation.</p>"
+  },
+  {
+   "title": "Our Holy Father Sava (Sabbas), Enlightener and first Archbishop of Serbia (1236)",
+   "story": "<p>This best-loved Saint of the Serbian people was born in 1169, the son of Stephen Nemanja, Grand Prince of Serbia. He was named Rastko by his parents. At the age of fifteen he was appointed governor of the province of Herzegovina, but worldly power was of no interest to him, and he began to wish to give himself more fully to God. He secretly left home and traveled to Mount Athos, where he became a novice at the Monastery of St Panteleimon. His father learned where he had gone and sent soldiers to bring him back, but before the soldiers could claim him, he was tonsured a monk with the name of Sabbas (Sava), after St Sabbas the Sanctified (December 5).</p>\n<p>In time, under the influence of his son, Stephen Nemanja abdicated his kingship, and in 1196 he became a monk under the name of Symeon, traveling to the Holy Mountain to join his son. Symeon was quite old, and unable to endure all the ascetic labors of long-time monks, so his son redoubled his own ascetical struggle, telling his father, “I am your ascesis.” The two monks together founded the Chilander Monastery, which became the center of Serbian piety and culture. Saint Symeon reposed in 1200, and his body soon began to exude a miracle-working myrrh; thus he is commemorated as St Symeon the Myrrh-streaming (February 13).</p>\n<p>Saint Sava retired to a hermit’s life in a cell on the Holy Mountain, but was compelled to return to the world: his two brothers were at war with one another, causing much bloodshed in Serbia. The Saint returned home with his father’s holy relics, mediated between his brothers, and persuaded them to make peace with one another over their father’s tomb, restoring peace the Serbian land. At the pleas of the people, St Sava remained in Serbia thereafter. He persuaded the Emperor and the Patriarch of Constantinople to grant autocephaly to the Church in Serbia. Against his will, he was ordained first Archbishop of his land in 1219. He labored tirelessly to establish the Orthodox Faith, for, though his father had been a Christian, many of the people were still pagan. In old age he resigned the episcopal throne and went on pilgrimage to the Holy Land. While returning from his pilgrimage, he fell asleep in peace in 1236.</p>"
+  },
+  {
+   "title": "The Holy Fathers slain at Sinai and Raithu (4th – 5th c.)",
+   "story": "<p>The <i>Holy Fathers at Mount Sinai</i> lived in the wilderness around the holy mountain before the Emperor Justinian built the famous Monastery there in 527. The brethren were attacked by a band of Saracen barbarians who massacred Doulas, the superior of the community, and most of the other monks. They only stopped when a pillar of fire rose to the sky from the summit of Sinai, causing them to flee in fear.</p>\n<p>The <i>Forty-three Holy Fathers at Raithu</i> were massacred on December 22, but are commemorated together with the fathers of Sinai. They lived the monastic life on the shores of the Red Sea. One day about three hundred Ethiopian barbarians raided the area, killing many Christians and enslaving their wives and children. They attacked the church at Raithu, where forty-three fathers had taken shelter. Their abbot Paul enjoined them to persist in prayer to the end, putting no stock in the passing life of this world, which they had renounced when they came to the desert. No sooner had he finished his prayer than the barbarians broke in, slaughtering all the monks but one, who escaped to bring news of the attack to Mt Sinai. When the barbarians returned to their ships they found that the Christians had run their vessels onto the rocks. Enraged, they killed all their prisoners. They themselves were massacred by a band of armed Christians who arrived soon afterward.</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2027/1/14/?translation=lxx2012-web"
+}

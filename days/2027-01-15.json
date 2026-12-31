@@ -1,0 +1,214 @@
+{
+ "pascha_distance": 278,
+ "julian_day_number": 2461421,
+ "year": 2027,
+ "month": 1,
+ "day": 15,
+ "weekday": 5,
+ "tone": 7,
+ "titles": [
+  "Friday of the 33rd week after Pentecost"
+ ],
+ "summary_title": "Ven. Paul of Thebes and John Calabytes; Our Holy Father John Kalyvites (the hut-dweller) (ca. 450); Saint Ita of Kileedy, Ireland (570)",
+ "feast_level": 2,
+ "feast_level_description": "Black squigg (6-stich typikon symbol)",
+ "feasts": null,
+ "fast_level": 1,
+ "fast_level_desc": "Fast",
+ "fast_exception": 0,
+ "fast_exception_desc": "",
+ "fast_abstentions": [
+  "meat",
+  "fish",
+  "dairy",
+  "eggs",
+  "wine",
+  "oil"
+ ],
+ "saints": [
+  "Ven. Paul of Thebes and John Calabytes",
+  "Ven. Pansophius of Alexandria, the Martyr",
+  "Our Holy Father John Kalyvites (the hut-dweller) (ca. 450)",
+  "Saint Ita of Kileedy, Ireland (570)"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  0,
+  1
+ ],
+ "readings": [
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "Titus 1.15-2.10",
+   "short_display": "Titus 1.15-2.10",
+   "passage": [
+    {
+     "book": "TIT",
+     "chapter": 1,
+     "verse": 15,
+     "content": "To the pure, all things are pure, but to those who are defiled and unbelieving, nothing is pure; but both their mind and their conscience are defiled.",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 1,
+     "verse": 16,
+     "content": "They profess that they know God, but by their deeds they deny him, being abominable, disobedient, and unfit for any good work.",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 2,
+     "verse": 1,
+     "content": "But say the things which fit sound doctrine,",
+     "paragraph_start": true
+    },
+    {
+     "book": "TIT",
+     "chapter": 2,
+     "verse": 2,
+     "content": "that older men should be temperate, sensible, sober minded, sound in faith, in love, and in perseverance,",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 2,
+     "verse": 3,
+     "content": "and that older women likewise be reverent in behavior, not slanderers nor enslaved to much wine, teachers of that which is good,",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 2,
+     "verse": 4,
+     "content": "that they may train the young wives to love their husbands, to love their children,",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 2,
+     "verse": 5,
+     "content": "to be sober minded, chaste, workers at home, kind, being in subjection to their own husbands, that God’s word may not be blasphemed.",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 2,
+     "verse": 6,
+     "content": "Likewise, exhort the younger men to be sober minded.",
+     "paragraph_start": true
+    },
+    {
+     "book": "TIT",
+     "chapter": 2,
+     "verse": 7,
+     "content": "In all things show yourself an example of good works. In your teaching, show integrity, seriousness, incorruptibility,",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 2,
+     "verse": 8,
+     "content": "and soundness of speech that can’t be condemned, that he who opposes you may be ashamed, having no evil thing to say about us.",
+     "paragraph_start": false
+    },
+    {
+     "book": "TIT",
+     "chapter": 2,
+     "verse": 9,
+     "content": "Exhort servants to be in subjection to their own masters and to be well-pleasing in all things, not contradicting,",
+     "paragraph_start": true
+    },
+    {
+     "book": "TIT",
+     "chapter": 2,
+     "verse": 10,
+     "content": "not stealing, but showing all good fidelity, that they may adorn the doctrine of God, our Savior, in all things.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Luke",
+   "description": "",
+   "display": "Luke 20.19-26",
+   "short_display": "Luke 20.19-26",
+   "passage": [
+    {
+     "book": "LUK",
+     "chapter": 20,
+     "verse": 19,
+     "content": "The chief priests and the scribes sought to lay hands on him that very hour, but they feared the people—for they knew he had spoken this parable against them.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 20,
+     "verse": 20,
+     "content": "They watched him and sent out spies, who pretended to be righteous, that they might trap him in something he said, so as to deliver him up to the power and authority of the governor.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 20,
+     "verse": 21,
+     "content": "They asked him, “Teacher, we know that you say and teach what is right, and aren’t partial to anyone, but truly teach the way of God.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 20,
+     "verse": 22,
+     "content": "Is it lawful for us to pay taxes to Caesar, or not?”",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 20,
+     "verse": 23,
+     "content": "But he perceived their craftiness, and said to them, “Why do you test me?",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 20,
+     "verse": 24,
+     "content": "Show me a denarius. Whose image and inscription are on it?” They answered, “Caesar’s.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 20,
+     "verse": 25,
+     "content": "He said to them, “Then give to Caesar the things that are Caesar’s, and to God the things that are God’s.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 20,
+     "verse": 26,
+     "content": "They weren’t able to trap him in his words before the people. They marveled at his answer and were silent.",
+     "paragraph_start": true
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Ven. Paul of Thebes and John Calabytes",
+   "story": "<p>He was born in Egypt in the reign of the Emperor Decius. Though his parents left him a large inheritance, he abandoned it and fled into the desert around the year 250 to escape the bloody persecution of Christians raging at that time. After walking for several days, he found an isolated cave with a large palm tree and a spring of fresh water nearby. Settling here in solitude, he gave himself up to constant prayer.</p>\n<p>Many years passed. Saint Anthony the Great, having reached the age of ninety (in about the year 342) was tempted by the thought that no one else had ever lived a life so dedicated to God as his. That night, he was told in a dream that there was another hermit in the desert more perfect than himself, who had reached the age of 113 years. Anthony rose, took up his staff, and walked straight into the desert, trusting God to lead him where he should go. He was threatened by various beasts sent by the Devil, but he tamed them with the sign of the Cross, and they showed him the way he should go. Finally a wolf brought him to St Paul’s cave. They embraced as brothers in Christ and spent the night in prayer. The next day Paul confided to Anthony that he was about to die, and that God had brought Anthony thence to give him honorable burial. As he had said, St Paul reposed the next day and, with many tears, St Anthony buried him in a cloak given him by St Athanasius the Great, assisted by two lions who dug out the grave with their paws.</p>"
+  },
+  {
+   "title": "Our Holy Father John Kalyvites (the hut-dweller) (ca. 450)",
+   "story": "<p>He was the son of Eutropius, a prominent senator, and Theodora, who lived in Constantinople. At the age of twelve, he secretly fled his home, taking nothing but a Gospel book with him. Entering the Monastery of the Unsleeping Ones in the City, he gave himself up with fervor to a life of prayer, self-denial and obedience. For three years he ate only on Sundays after taking communion, and became so thin and haggard that he bore no resemblance to the young nobleman who had entered the monastery.</p>\n<p>Tormented by longing to see his parents, but unwilling to give up the ascetic struggle, he left the monastery with his Abbot’s blessing, dressed in beggar’s rags, and took up residence in a poor hut near the gate of his parents’ house. Here he lived, mocked by those who had once been his servants and despised by his own parents, who no longer recognized him.</p>\n<p>After three years, Christ appeared to him and told him that his end was drawing near, and that in three days angels would come to take him home. John sent a message to his parents, asking them to visit his hut. In perplexity, they came, and John, showing them the Gospel book that they had given him as a child, revealed to them that he was their son, and that he was about to die. They embraced him, rejoicing at their reunion but weeping for his departure from this life. Immediately, he gave back his soul to God.</p>\n<p>The whole City of Constantinople was stirred by the story, and great crowds came to John’s burial service. A church was later built on the site of his hut, and many miracles were wrought there through the Saint’s prayers.</p>"
+  },
+  {
+   "title": "Saint Ita of Kileedy, Ireland (570)",
+   "story": "<p>The gentle and motherly St. Ita was descended from the high kings of Tara. From her youth she loved God ardently and shone with the radiance of a soul that loves virtue. Because of her purity of heart she was able to hear the voice of God and communicate it to others. Despite her father’s opposition she embraced the monastic life in her youth. In obedience to the revelation of an angel she went to the people of Ui Conaill in the southwestern part of Ireland. While she was there, the foundation of a convent was laid. It soon grew into a monastic school for the education of boys, quickly becoming known for its high level of learning and moral purity. The most famous of her many students was St. Brendan of Clonfert (May 16). She went to the other world in great holiness to dwell forever with the risen Lord in the year 570.</p>\n<p>—from the 2003 <i>Saint Herman Calendar</i></p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2027/1/15/?translation=lxx2012-web"
+}

@@ -513,6 +513,11 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Innocent_of_Irkutsk.jpg",
   "is_icon": true
  },
+ "Our Holy Father John Kalyvites (the hut-dweller) (ca. 450)": {
+  "checked": "2026-12-31",
+  "file": null,
+  "page": null
+ },
  "Our Holy Father Longinus (4th or 5th c.)": {
   "checked": "2026-11-02",
   "file": "assets/icons/our-holy-father-longinus-4th-or-5th-c.jpg",
@@ -754,7 +759,7 @@
   "is_icon": true
  },
  "Prophet Malachi": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-31",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Book_of_Malachi"
  },
@@ -837,13 +842,18 @@
   "file": null,
   "page": null
  },
+ "Saint Ita of Kileedy, Ireland (570)": {
+  "checked": "2026-12-31",
+  "file": null,
+  "page": null
+ },
  "Saint Nikon the Dry of the Kiev Caves (1101)": {
   "checked": "2026-12-09",
   "file": null,
   "page": null
  },
  "Saint Peter II, Bishop of Sebaste (4th c.)": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-31",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Peter_of_Sebaste"
  },
@@ -884,7 +894,7 @@
   "is_icon": false
  },
  "Saint Zoticus, Cherisher of the Poor and Servant of Lepers (4th c)": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-31",
   "file": null,
   "page": null
  },
@@ -1052,7 +1062,7 @@
   "is_icon": true
  },
  "St Theophylact, Archbishop of Ochrid (ca. 1126)": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-31",
   "file": null,
   "page": null
  },
@@ -1114,7 +1124,7 @@
   "page": null
  },
  "The Holy Theophany of our Lord, God and Savior Jesus Christ": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-31",
   "file": null,
   "page": null
  },
@@ -1208,18 +1218,23 @@
   "file": null,
   "page": null
  },
+ "Ven. Paul of Thebes and John Calabytes": {
+  "checked": "2026-12-31",
+  "file": null,
+  "page": null
+ },
  "Venerable Apollinaria (5th c.)": {
   "checked": "2026-12-29",
   "file": null,
   "page": null
  },
  "Venerable Benedict Biscop, Abbot of Wearmouth (689-690)": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-31",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Benedict_Biscop"
  },
  "Venerable Eustratius the Wonderworker (9th c.)": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-31",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Saint_Eustratius"
  },

@@ -1,0 +1,175 @@
+{
+ "pascha_distance": 279,
+ "julian_day_number": 2461422,
+ "year": 2027,
+ "month": 1,
+ "day": 16,
+ "weekday": 6,
+ "tone": 7,
+ "titles": [
+  "Saturday of the 33rd week after Pentecost"
+ ],
+ "summary_title": "Veneration of Chains of Apostle Peter",
+ "feast_level": 2,
+ "feast_level_description": "Black squigg (6-stich typikon symbol)",
+ "feasts": null,
+ "fast_level": 0,
+ "fast_level_desc": "No Fast",
+ "fast_exception": 0,
+ "fast_exception_desc": "",
+ "fast_abstentions": [],
+ "saints": [
+  "Veneration of Chains of Apostle Peter"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  0,
+  1
+ ],
+ "readings": [
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "Ephesians 1.16-23",
+   "short_display": "Eph 1.16-23",
+   "passage": [
+    {
+     "book": "EPH",
+     "chapter": 1,
+     "verse": 16,
+     "content": "don’t cease to give thanks for you, making mention of you in my prayers,",
+     "paragraph_start": false
+    },
+    {
+     "book": "EPH",
+     "chapter": 1,
+     "verse": 17,
+     "content": "that the God of our Lord Jesus Christ, the Father of glory, may give to you a spirit of wisdom and revelation in the knowledge of him,",
+     "paragraph_start": false
+    },
+    {
+     "book": "EPH",
+     "chapter": 1,
+     "verse": 18,
+     "content": "having the eyes of your hearts enlightened, that you may know what is the hope of his calling, and what are the riches of the glory of his inheritance in the saints,",
+     "paragraph_start": false
+    },
+    {
+     "book": "EPH",
+     "chapter": 1,
+     "verse": 19,
+     "content": "and what is the exceeding greatness of his power toward us who believe, according to that working of the strength of his might",
+     "paragraph_start": false
+    },
+    {
+     "book": "EPH",
+     "chapter": 1,
+     "verse": 20,
+     "content": "which he worked in Christ when he raised him from the dead and made him to sit at his right hand in the heavenly places,",
+     "paragraph_start": false
+    },
+    {
+     "book": "EPH",
+     "chapter": 1,
+     "verse": 21,
+     "content": "far above all rule, authority, power, dominion, and every name that is named, not only in this age, but also in that which is to come.",
+     "paragraph_start": false
+    },
+    {
+     "book": "EPH",
+     "chapter": 1,
+     "verse": 22,
+     "content": "He put all things in subjection under his feet, and gave him to be head over all things for the assembly,",
+     "paragraph_start": false
+    },
+    {
+     "book": "EPH",
+     "chapter": 1,
+     "verse": 23,
+     "content": "which is his body, the fullness of him who fills all in all.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Luke",
+   "description": "",
+   "display": "Luke 12.32-40",
+   "short_display": "Luke 12.32-40",
+   "passage": [
+    {
+     "book": "LUK",
+     "chapter": 12,
+     "verse": 32,
+     "content": "“Don’t be afraid, little flock, for it is your Father’s good pleasure to give you the Kingdom.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 12,
+     "verse": 33,
+     "content": "Sell what you have and give gifts to the needy. Make for yourselves purses which don’t grow old, a treasure in the heavens that doesn’t fail, where no thief approaches and no moth destroys.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 12,
+     "verse": 34,
+     "content": "For where your treasure is, there will your heart be also.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 12,
+     "verse": 35,
+     "content": "“Let your waist be dressed and your lamps burning.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 12,
+     "verse": 36,
+     "content": "Be like men watching for their lord when he returns from the wedding feast, that when he comes and knocks, they may immediately open to him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 12,
+     "verse": 37,
+     "content": "Blessed are those servants whom the lord will find watching when he comes. Most certainly I tell you that he will dress himself, make them recline, and will come and serve them.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 12,
+     "verse": 38,
+     "content": "They will be blessed if he comes in the second or third watch and finds them so.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 12,
+     "verse": 39,
+     "content": "But know this, that if the master of the house had known in what hour the thief was coming, he would have watched and not allowed his house to be broken into.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 12,
+     "verse": 40,
+     "content": "Therefore be ready also, for the Son of Man is coming in an hour that you don’t expect him.”",
+     "paragraph_start": false
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Veneration of Chains of Apostle Peter",
+   "story": "<p>The story of St Peter’s imprisonment and miraculous release by an Angel of God is told in Acts ch. 12. The chains which fell from his hands were collected by Christians and passed down through the generations as precious relics, finally coming to Constantinople and being placed in the Church of St Peter, where they worked many miracles and healings.</p>\n<p>There is nothing superstitious about the veneration of clothing and other objects belonging to the Saints; the Acts of the Apostles describes how handkerchiefs or aprons that had touched the Apostle Paul would heal the sick (ch. 19), and that even the shadow of the Apostle Peter healed those on whom it fell (ch. 5). In the twentieth century, a shirt worn by St Nektarios on his death-bed healed a paralyzed man. The sanctity of those united to God extends not only to their bodies but at times to their garments.</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2027/1/16/?translation=lxx2012-web"
+}

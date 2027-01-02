@@ -1,0 +1,611 @@
+{
+ "pascha_distance": 280,
+ "julian_day_number": 2461423,
+ "year": 2027,
+ "month": 1,
+ "day": 17,
+ "weekday": 0,
+ "tone": 8,
+ "titles": [
+  "33rd Sunday after Pentecost"
+ ],
+ "summary_title": "33rd Sunday after Pentecost",
+ "feast_level": 5,
+ "feast_level_description": "Red cross half-circle (vigil typikon symbol)",
+ "feasts": [
+  "Ven. Godbearing Anthony the Great"
+ ],
+ "fast_level": 0,
+ "fast_level_desc": "No Fast",
+ "fast_exception": 2,
+ "fast_exception_desc": "Fish, Wine and Oil are Allowed",
+ "fast_abstentions": [],
+ "saints": [
+  "Pious Emperor Theodosius the Great (395)",
+  "Our Holy Father Makarios (Kalogeras) of Patmos (1737)"
+ ],
+ "service_notes": null,
+ "abbreviated_reading_indices": [
+  4,
+  6
+ ],
+ "readings": [
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Wisdom of Solomon 5.15-6.3",
+   "short_display": "Wis 5.15-6.3",
+   "passage": [
+    {
+     "book": "WIS",
+     "chapter": 5,
+     "verse": 15,
+     "content": "But the righteous live for evermore; their reward also is with the Lord, and the care of them is with the most High.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 5,
+     "verse": 16,
+     "content": "Therefore shall they receive a glorious kingdom, and a beautiful crown from the Lord's hand: for with his right hand shall he cover them, and with his arm shall he protect them.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 5,
+     "verse": 17,
+     "content": "He shall take to him his jealousy for complete armor, and make the creature his weapon for the revenge of his enemies.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 5,
+     "verse": 18,
+     "content": "He shall put on righteousness as a breastplate, and true judgment instead of an helmet.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 5,
+     "verse": 19,
+     "content": "He shall take holiness for an invincible shield.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 5,
+     "verse": 20,
+     "content": "His severe wrath shall he sharpen for a sword, and the world shall fight with him against the unwise.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 5,
+     "verse": 21,
+     "content": "Then shall the right aiming thunderbolts go abroad; and from the clouds, as from a well drawn bow, shall they fly to the mark.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 5,
+     "verse": 22,
+     "content": "And hailstones full of wrath shall be cast as out of a stone bow, and the water of the sea shall rage against them, and the floods shall cruelly drown them.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 5,
+     "verse": 23,
+     "content": "Yes, a mighty wind shall stand up against them, and like a storm shall blow them away: thus iniquity shall lay waste the whole earth, and ill dealing shall overthrow the thrones of the mighty.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 6,
+     "verse": 1,
+     "content": "Hear therefore, O you⌃ kings, and understand; learn, you⌃ that be judges of the ends of the earth.",
+     "paragraph_start": true
+    },
+    {
+     "book": "WIS",
+     "chapter": 6,
+     "verse": 2,
+     "content": "Give ear, you⌃ that rule the people, and glory in the multitude of nations.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 6,
+     "verse": 3,
+     "content": "For power is given you of the Lord, and sovereignty from the Highest, who shall try your works, and search out your counsels.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Wisdom of Solomon 3.1-9",
+   "short_display": "Wis 3.1-9",
+   "passage": [
+    {
+     "book": "WIS",
+     "chapter": 3,
+     "verse": 1,
+     "content": "But the souls of the righteous are in the hand of God, and there shall no torment touch them.",
+     "paragraph_start": true
+    },
+    {
+     "book": "WIS",
+     "chapter": 3,
+     "verse": 2,
+     "content": "In the sight of the unwise they seemed to die: and their departure is taken for misery,",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 3,
+     "verse": 3,
+     "content": "And their going from us to be utter destruction: but they are in peace.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 3,
+     "verse": 4,
+     "content": "For though they be punished in the sight of men, yet is their hope full of immortality.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 3,
+     "verse": 5,
+     "content": "And having been a little chastised, they shall be greatly rewarded: for God proved them, and found them worthy for himself.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 3,
+     "verse": 6,
+     "content": "As gold in the furnace has he tried them, and received them as a burnt offering.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 3,
+     "verse": 7,
+     "content": "And in the time of their visitation they shall shine, and run to and fro like sparks among the stubble.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 3,
+     "verse": 8,
+     "content": "They shall judge the nations, and have dominion over the people, and their Lord shall reign for ever.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 3,
+     "verse": 9,
+     "content": "They that put their trust in him shall understand the truth: and such as be faithful in love shall abide with him: for grace and mercy is to his saints, and he has care for his elect.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Vespers",
+   "book": "OT",
+   "description": "",
+   "display": "Wisdom of Solomon 4.7-15",
+   "short_display": "Wis 4.7-15",
+   "passage": [
+    {
+     "book": "WIS",
+     "chapter": 4,
+     "verse": 7,
+     "content": "But though the righteous be prevented with death, yet shall he be in rest.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 4,
+     "verse": 8,
+     "content": "For honorable age is not that which stands in length of time, nor that is measured by number of years.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 4,
+     "verse": 9,
+     "content": "But wisdom is the gray hair to men, and an unspotted life is old age.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 4,
+     "verse": 10,
+     "content": "He pleased God, and was beloved of him: so that living among sinners he was translated.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 4,
+     "verse": 11,
+     "content": "Yes speedily was he taken away, lest that wickedness should alter his understanding, or deceit decieve his soul.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 4,
+     "verse": 12,
+     "content": "For the bewitching of naughtiness does obscure things that are honest; and the wandering of concupiscence does undermine the simple mind.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 4,
+     "verse": 13,
+     "content": "He, being made perfect in a short time, fulfilled a long time:",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 4,
+     "verse": 14,
+     "content": "For his soul pleased the Lord: therefore hasted he to take him away from among the wicked.",
+     "paragraph_start": false
+    },
+    {
+     "book": "WIS",
+     "chapter": 4,
+     "verse": 15,
+     "content": "This the people saw, and understood it not, neither laid they up this in their minds, That his grace and mercy is with his saints, and that he has respect to his chosen.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "11th Matins Gospel",
+   "book": "John",
+   "description": "",
+   "display": "John 21.15-25",
+   "short_display": "John 21.15-25",
+   "passage": [
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 15,
+     "content": "So when they had eaten their breakfast, Jesus said to Simon Peter, “Simon, son of Jonah, do you love me more than these?” He said to him, “Yes, Lord; you know that I have affection for you.” He said to him, “Feed my lambs.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 16,
+     "content": "He said to him again a second time, “Simon, son of Jonah, do you love me?” He said to him, “Yes, Lord; you know that I have affection for you.” He said to him, “Tend my sheep.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 17,
+     "content": "He said to him the third time, “Simon, son of Jonah, do you have affection for me?” Peter was grieved because he asked him the third time, “Do you have affection for me?” He said to him, “Lord, you know everything. You know that I have affection for you.” Jesus said to him, “Feed my sheep.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 18,
+     "content": "Most certainly I tell you, when you were young, you dressed yourself and walked where you wanted to. But when you are old, you will stretch out your hands, and another will dress you and carry you where you don’t want to go.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 19,
+     "content": "Now he said this, signifying by what kind of death he would glorify God. When he had said this, he said to him, “Follow me.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 20,
+     "content": "Then Peter, turning around, saw a disciple following. This was the disciple whom Jesus loved, the one who had also leaned on Jesus’ chest at the supper and asked, “Lord, who is going to betray you?”",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 21,
+     "content": "Peter, seeing him, said to Jesus, “Lord, what about this man?”",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 22,
+     "content": "Jesus said to him, “If I desire that he stay until I come, what is that to you? You follow me.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 23,
+     "content": "This saying therefore went out among the brothers that this disciple wouldn’t die. Yet Jesus didn’t say to him that he wouldn’t die, but, “If I desire that he stay until I come, what is that to you?”",
+     "paragraph_start": false
+    },
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 24,
+     "content": "This is the disciple who testifies about these things, and wrote these things. We know that his witness is true.",
+     "paragraph_start": true
+    },
+    {
+     "book": "JHN",
+     "chapter": 21,
+     "verse": 25,
+     "content": "There are also many other things which Jesus did, which if they would all be written, I suppose that even the world itself wouldn’t have room for the books that would be written.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "",
+   "display": "Colossians 1.12-18",
+   "short_display": "Col 1.12-18",
+   "passage": [
+    {
+     "book": "COL",
+     "chapter": 1,
+     "verse": 12,
+     "content": "giving thanks to the Father, who made us fit to be partakers of the inheritance of the saints in light,",
+     "paragraph_start": false
+    },
+    {
+     "book": "COL",
+     "chapter": 1,
+     "verse": 13,
+     "content": "who delivered us out of the power of darkness, and translated us into the Kingdom of the Son of his love,",
+     "paragraph_start": false
+    },
+    {
+     "book": "COL",
+     "chapter": 1,
+     "verse": 14,
+     "content": "in whom we have our redemption, the forgiveness of our sins.",
+     "paragraph_start": false
+    },
+    {
+     "book": "COL",
+     "chapter": 1,
+     "verse": 15,
+     "content": "He is the image of the invisible God, the firstborn of all creation.",
+     "paragraph_start": true
+    },
+    {
+     "book": "COL",
+     "chapter": 1,
+     "verse": 16,
+     "content": "For by him all things were created in the heavens and on the earth, visible things and invisible things, whether thrones or dominions or principalities or powers. All things have been created through him and for him.",
+     "paragraph_start": false
+    },
+    {
+     "book": "COL",
+     "chapter": 1,
+     "verse": 17,
+     "content": "He is before all things, and in him all things are held together.",
+     "paragraph_start": false
+    },
+    {
+     "book": "COL",
+     "chapter": 1,
+     "verse": 18,
+     "content": "He is the head of the body, the assembly, who is the beginning, the firstborn from the dead, that in all things he might have the preeminence.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Epistle",
+   "book": "Apostol",
+   "description": "St Anthony",
+   "display": "Hebrews 13.17-21",
+   "short_display": "Heb 13.17-21",
+   "passage": [
+    {
+     "book": "HEB",
+     "chapter": 13,
+     "verse": 17,
+     "content": "Obey your leaders and submit to them, for they watch on behalf of your souls, as those who will give account, that they may do this with joy and not with groaning, for that would be unprofitable for you.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 13,
+     "verse": 18,
+     "content": "Pray for us, for we are persuaded that we have a good conscience, desiring to live honorably in all things.",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 13,
+     "verse": 19,
+     "content": "I strongly urge you to do this, that I may be restored to you sooner.",
+     "paragraph_start": false
+    },
+    {
+     "book": "HEB",
+     "chapter": 13,
+     "verse": 20,
+     "content": "Now may the God of peace, who brought again from the dead the great shepherd of the sheep with the blood of an eternal covenant, our Lord Jesus,",
+     "paragraph_start": true
+    },
+    {
+     "book": "HEB",
+     "chapter": 13,
+     "verse": 21,
+     "content": "make you complete in every good work to do his will, working in you that which is well pleasing in his sight, through Jesus Christ, to whom be the glory forever and ever. Amen.",
+     "paragraph_start": false
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Luke",
+   "description": "",
+   "display": "Luke 18.18-27",
+   "short_display": "Luke 18.18-27",
+   "passage": [
+    {
+     "book": "LUK",
+     "chapter": 18,
+     "verse": 18,
+     "content": "A certain ruler asked him, saying, “Good Teacher, what shall I do to inherit eternal life?”",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 18,
+     "verse": 19,
+     "content": "Jesus asked him, “Why do you call me good? No one is good, except one: God.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 18,
+     "verse": 20,
+     "content": "You know the commandments: ‘Don’t commit adultery,’ ‘Don’t murder,’ ‘Don’t steal,’ ‘Don’t give false testimony,’ ‘Honor your father and your mother.’”",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 18,
+     "verse": 21,
+     "content": "He said, “I have observed all these things from my youth up.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 18,
+     "verse": 22,
+     "content": "When Jesus heard these things, he said to him, “You still lack one thing. Sell all that you have and distribute it to the poor. Then you will have treasure in heaven; then come, follow me.”",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 18,
+     "verse": 23,
+     "content": "But when he heard these things, he became very sad, for he was very rich.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 18,
+     "verse": 24,
+     "content": "Jesus, seeing that he became very sad, said, “How hard it is for those who have riches to enter into God’s Kingdom!",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 18,
+     "verse": 25,
+     "content": "For it is easier for a camel to enter in through a needle’s eye than for a rich man to enter into God’s Kingdom.”",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 18,
+     "verse": 26,
+     "content": "Those who heard it said, “Then who can be saved?”",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 18,
+     "verse": 27,
+     "content": "But he said, “The things which are impossible with men are possible with God.”",
+     "paragraph_start": true
+    }
+   ]
+  },
+  {
+   "source": "Gospel",
+   "book": "Luke",
+   "description": "St Anthony",
+   "display": "Luke 6.17-23",
+   "short_display": "Luke 6.17-23",
+   "passage": [
+    {
+     "book": "LUK",
+     "chapter": 6,
+     "verse": 17,
+     "content": "He came down with them and stood on a level place, with a crowd of his disciples and a great number of the people from all Judea and Jerusalem and the sea coast of Tyre and Sidon, who came to hear him and to be healed of their diseases,",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 6,
+     "verse": 18,
+     "content": "as well as those who were troubled by unclean spirits; and they were being healed.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 6,
+     "verse": 19,
+     "content": "All the multitude sought to touch him, for power came out of him and healed them all.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 6,
+     "verse": 20,
+     "content": "He lifted up his eyes to his disciples, and said: “Blessed are you who are poor, for God’s Kingdom is yours.",
+     "paragraph_start": true
+    },
+    {
+     "book": "LUK",
+     "chapter": 6,
+     "verse": 21,
+     "content": "Blessed are you who hunger now, for you will be filled. Blessed are you who weep now, for you will laugh.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 6,
+     "verse": 22,
+     "content": "Blessed are you when men hate you, and when they exclude and mock you, and throw out your name as evil, for the Son of Man’s sake.",
+     "paragraph_start": false
+    },
+    {
+     "book": "LUK",
+     "chapter": 6,
+     "verse": 23,
+     "content": "Rejoice in that day and leap for joy, for behold, your reward is great in heaven, for their fathers did the same thing to the prophets.",
+     "paragraph_start": false
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "title": "Our Holy Godbearing Father Anthony the Great (356).",
+   "story": "<p>‘Saint Anthony, the Father of monks, was born in Egypt in 251 of pious parents who departed this life while he was yet young. On hearing the words of the Gospel: “If thou wilt be perfect, go and sell what thou hast, and give to the poor” (Matt. 19:21), he immediately put it into action. Distributing to the poor all he had, and fleeing from all the turmoil of the world, he departed to the desert. The manifold temptations he endured continually for the space of twenty years are incredible. His ascetical struggles by day and by night, whereby he mortified the uprisings of the passions and attained to the height of dispassion, surpass the bounds of nature; and the report of his deeds of virtue drew such a multitude to follow him, that the desert was transformed into a city, while he became, so to speak, the governor, lawgiver, and master-trainer of all the citizens of this newly-formed city. But the cities of the world also enjoyed the fruit of his virtue. When the Christians were being persecuted and put to death under Maximinus in 312, he hastened to their aid and consolation. When the Church was troubled by the Arians, he went with zeal to Alexandria in 335 and struggled against them in behalf of Orthodoxy. During this time, by the grace of his words, he also turned many unbelievers to Christ.</p>\n<p>‘He began his ascetical life outside his village of Coma in Upper Egypt, studying the ways of the ascetics and holy men there, and perfecting himself in the virtues of each until he surpassed them all. Desiring to increase his labours, he departed into the desert, and finding an abandoned fortress in the mountain, he made his dwelling in it, training himself in extreme fasting, unceasing prayer, and fierce conflicts with the demons. Here he remained, as mentioned above, about twenty years. Saint Athanasius the Great, who knew him personally and wrote his life, says that he came forth from the fortress “initiated in the mysteries and filled with the Spirit of God.” Afterwards, because of the press of the faithful, who deprived him of his solitude, he was enlightened by God to journey with certain Bedouins, until he came to a mountain in the desert near the Red Sea, where he passed the remaining part of his life. Saint Athanasius says of him that “his countenance had a great and wonderful grace. This gift also he had from the Saviour. For if he were present in a great company of monks, and any one who did not know him previously wished to see him, immediately coming forward he passed by the rest, and hurried to Anthony, as though attracted by his appearance. Yet neither in height nor breadth was he conspicuous above others, but in the serenity of his manner and the purity of his soul.”</p>\n<p>‘So passing his life, and becoming an example of virtue and a rule for monastics, he reposed on January 17 in the year 356, having lived together some 105 years.’ <i>(Great Horologion)</i></p>\n<p>Speaking of the demonic temptations and struggles with the passions that beset those who seek their salvation, St Anthony said: “All these trials are to your advantage. Do away with temptation and no one will be saved.”</p>"
+  },
+  {
+   "title": "Pious Emperor Theodosius the Great (395)",
+   "story": "<p>He was born in Spain, became a general in the Imperial Army, and was crowned Emperor of the East in 379. He quickly made his Orthodoxy clear by decisively rejecting Arianism, which had divided Christians, troubled the Church, and confused previous emperors, for many years. He summoned the Second Ecumenical Council at Constantinople in 381, which reaffirmed the doctrine of Nicaea and proclaimed the divinity of the Holy Spirit. While Constantine had outlawed the persecution of Christians and made Christianity the religion of the state, Theodosius outlawed the worship of idols within the Empire.</p>\n<p>Theodosius was several times guilty of anger and bloodshed during his reign, but, when corrected, always expressed sincere repentance and submitted himself to the authority and discipline of the Church. He endured a long excommunication and penance from Ambrose, bishop of Milan (December 7), for a massacre perpetrated at his order. Once he was about to enact bloody punishment of the people of Antioch for a rebellion, but relented when St Placilla (September 14) and Patriarch Flavian enjoined him to be merciful. In this, he showed a humility and submission to the Church almost unknown in Christian rulers before or since.</p>\n<p>Having reigned for sixteen years, the Emperor Theodosius reposed in peace in 395 at the age of sixty.</p>"
+  },
+  {
+   "title": "Our Holy Father Makarios (Kalogeras) of Patmos (1737)",
+   "story": "<p>He was born to a prosperous family on the island of Patmos. As soon as he was old enough to leave home, he attended the Patriarchal School in Constantinople, where he distinguished himself. He became a monk, then a deacon, but always refused to be ordained to the priesthood, though the Metropolitan of Nikomedia wished Makarios to be his successor. Instead, he returned to Patmos in 1713 and entered the Monastery of St John the Theologian, where he remained until his death.</p>\n<p>Though he lived in great asceticism and constant prayer, Saint Makarios was moved by a concern for the salvation and education of the Orthodox people, who often lived in great ignorance, even of their own faith, under Ottoman rule. He established a school in a building adjacent to the monastery, and offered courses free of charge to any who could come. Modeling the curriculum on that of the Patriarchal School, he served more as a spiritual father than a worldly professor. The school grew steadily, partly due to generous contributions from a few wealthy Greek families and trade guilds in Constantinople. But students, many of them very poor, still had to pay for their own needs, and Saint Makarios used his own funds to aid the poorest of them. In addition, he secretly distributed any money that came to him personally to the poor on Patmos. The school at Patmos became famous throughout the Greek Church, and its head became a spiritual father not only to his students but througout the Greek nation. Bishops often asked him to write homilies; about sixty of these were published in book form as <i>The Trumpet of the Gospel</i>, which is still widely read today by the faithful. Having greatly edified thousands while laboring tirelessly for the salvation of his soul, Saint Makarios reposed in peace in 1737.</p>"
+  }
+ ],
+ "_source": "https://orthocal.info/api/slavic/gregorian/2027/1/17/?translation=lxx2012-web"
+}

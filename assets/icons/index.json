@@ -236,7 +236,7 @@
   "page": null
  },
  "Holy Martyrs Theopemptus and Theonas (ca. 290)": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-02",
   "file": null,
   "page": null
  },
@@ -251,7 +251,7 @@
   "page": null
  },
  "Holy New Martyr George the Georgian (1770)": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-02",
   "file": null,
   "page": null
  },
@@ -534,6 +534,11 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Macarius_of_Moscow_(19-20th_c.,_Atheism_museum).jpg",
   "is_icon": true
  },
+ "Our Holy Father Makarios (Kalogeras) of Patmos (1737)": {
+  "checked": "2027-01-02",
+  "file": null,
+  "page": null
+ },
  "Our Holy Father Maximos Kavsokalybites (the Hut-burner) (1365)": {
   "checked": "2027-01-01",
   "file": null,
@@ -601,6 +606,11 @@
   "credit": "Icon: Wikimedia Commons · Public domain",
   "file_page": "https://commons.wikimedia.org/wiki/File:Theodosius_the_Cenobiarch.jpg",
   "is_icon": true
+ },
+ "Our Holy Godbearing Father Anthony the Great (356).": {
+  "checked": "2027-01-02",
+  "file": null,
+  "page": null
  },
  "Our Holy Mother Genevieve of Paris (ca. 502)": {
   "checked": "2026-12-19",
@@ -731,12 +741,12 @@
   "page": null
  },
  "Our Venerable Mother Domnica (Domnina) (ca. 474)": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-02",
   "file": null,
   "page": null
  },
  "Our Venerable Mother Syncletike (4th c.)": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-02",
   "file": null,
   "page": null
  },
@@ -747,6 +757,11 @@
  },
  "Pious Emperor Justinian and His Wife Theodora (565)": {
   "checked": "2026-11-14",
+  "file": null,
+  "page": null
+ },
+ "Pious Emperor Theodosius the Great (395)": {
+  "checked": "2027-01-02",
   "file": null,
   "page": null
  },
@@ -1119,9 +1134,12 @@
   "is_icon": true
  },
  "The Holy Fathers slain at Sinai and Raithu (4th – 5th c.)": {
-  "checked": "2026-12-30",
-  "file": null,
-  "page": null
+  "checked": "2027-01-02",
+  "file": "assets/icons/the-holy-fathers-slain-at-sinai-and-raithu-4th-5th-c.jpg",
+  "page": "https://en.wikipedia.org/wiki/Holy_fathers_slain_at_Sinai_and_Raithu",
+  "credit": "Icon: Wikimedia Commons · Public domain",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Sinai-saints.jpg",
+  "is_icon": true
  },
  "The Holy Theophany of our Lord, God and Savior Jesus Christ": {
   "checked": "2026-12-31",
@@ -1152,7 +1170,7 @@
   "page": null
  },
  "The Venerable Vitalis (5th c.)": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-02",
   "file": null,
   "page": "https://en.wikipedia.org/wiki/Saint_Vitalis"
  },
@@ -1239,12 +1257,12 @@
   "page": "https://en.wikipedia.org/wiki/Saint_Eustratius"
  },
  "Venerable Juliana of Lazarevskoye (1604)": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-02",
   "file": null,
   "page": null
  },
  "Venerable Michael of Klops, Fool for Christ (1456)": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-02",
   "file": null,
   "page": null
  },
